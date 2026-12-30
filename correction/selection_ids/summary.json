@@ -1,0 +1,181 @@
+[
+  {
+    "method": "distribution_10k_Task_all_scores_gte_7_refDS2",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data/distribution_10k_Task_all_scores_gte_7_refDS2.json",
+    "source_sha256": "3a3f9ffb29e0574d3603413aaefbfe241300dcabb0356f921eb9a71a430f1b9b",
+    "total_rows": 10000,
+    "unique_ids": 9280,
+    "duplicate_id_rows": 720,
+    "source_dataset_counts": {
+      "dolly": 113,
+      "flan_v2": 851,
+      "oasst1": 750,
+      "stanford_alpaca": 35,
+      "wizardlm": 8251
+    }
+  },
+  {
+    "method": "distribution_10k_Topic_all_scores_gte_7_refDS2",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data/distribution_10k_Topic_all_scores_gte_7_refDS2.json",
+    "source_sha256": "e303e50355dba7dbc63649ca47333949b4ab8f706cad18c19ff07c25feb8018f",
+    "total_rows": 10000,
+    "unique_ids": 9270,
+    "duplicate_id_rows": 730,
+    "source_dataset_counts": {
+      "dolly": 123,
+      "flan_v2": 850,
+      "oasst1": 728,
+      "stanford_alpaca": 33,
+      "wizardlm": 8266
+    }
+  },
+  {
+    "method": "distribution_10k_Style_all_scores_gte_7_refDS2",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data/distribution_10k_Style_all_scores_gte_7_refDS2.json",
+    "source_sha256": "cabf6ca1dcf6d758f6c69bfa8d1fe231c5205a5fbb639cdea415673f54656deb",
+    "total_rows": 10000,
+    "unique_ids": 9280,
+    "duplicate_id_rows": 720,
+    "source_dataset_counts": {
+      "dolly": 124,
+      "flan_v2": 848,
+      "oasst1": 741,
+      "stanford_alpaca": 39,
+      "wizardlm": 8248
+    }
+  },
+  {
+    "method": "distribution_10k_Audience_all_scores_gte_7_refDS2",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data/distribution_10k_Audience_all_scores_gte_7_refDS2.json",
+    "source_sha256": "fed1a5456483b7f0c4f8f07a0825ea94d4e221c1208ec8f9f48f93a753cecc43",
+    "total_rows": 10000,
+    "unique_ids": 9263,
+    "duplicate_id_rows": 737,
+    "source_dataset_counts": {
+      "dolly": 120,
+      "flan_v2": 851,
+      "oasst1": 750,
+      "stanford_alpaca": 30,
+      "wizardlm": 8249
+    }
+  },
+  {
+    "method": "random_dataset",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/random_dataset.json",
+    "source_sha256": "b5cd1a35174f549480506b99281672e4f5e8052cdd22a505b0aa785ed6f85aeb",
+    "total_rows": 10000,
+    "unique_ids": 9974,
+    "duplicate_id_rows": 26,
+    "source_dataset_counts": {
+      "dolly": 540,
+      "flan_v2": 3187,
+      "oasst1": 1192,
+      "stanford_alpaca": 1739,
+      "wizardlm": 3342
+    }
+  },
+  {
+    "method": "bm25",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/bm25.json",
+    "source_sha256": "f8e5f9b1fde442f73218c588161b8477fc3b0b9414f23b6ed9b7498b3272a8c3",
+    "total_rows": 10000,
+    "unique_ids": 9835,
+    "duplicate_id_rows": 165,
+    "source_dataset_counts": {
+      "dolly": 507,
+      "flan_v2": 3382,
+      "oasst1": 2638,
+      "stanford_alpaca": 990,
+      "wizardlm": 2483
+    }
+  },
+  {
+    "method": "knn_dataset",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/knn_dataset.json",
+    "source_sha256": "d80284245a94df44d14f587843b102f76f271e7c3b2a26b6429244cfaca5b5df",
+    "total_rows": 10000,
+    "unique_ids": 9811,
+    "duplicate_id_rows": 189,
+    "source_dataset_counts": {
+      "dolly": 3558,
+      "flan_v2": 3208,
+      "oasst1": 304,
+      "stanford_alpaca": 729,
+      "wizardlm": 2201
+    }
+  },
+  {
+    "method": "less_dataset",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/less_dataset.json",
+    "source_sha256": "229fadaa9bee064beb564506e975aedaf9daf1a5fde832ab30156f4c4d15c420",
+    "total_rows": 10000,
+    "unique_ids": 9984,
+    "duplicate_id_rows": 16,
+    "source_dataset_counts": {
+      "dolly": 384,
+      "flan_v2": 7115,
+      "oasst1": 165,
+      "stanford_alpaca": 1025,
+      "wizardlm": 1311
+    }
+  },
+  {
+    "method": "tsds_dataset",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/tsds_dataset.json",
+    "source_sha256": "1ae6926c8fed41dcf438acc22465198d541dec453271154a9475ed0ca03c0e7b",
+    "total_rows": 10000,
+    "unique_ids": 8628,
+    "duplicate_id_rows": 1372,
+    "source_dataset_counts": {
+      "dolly": 1457,
+      "flan_v2": 4928,
+      "oasst1": 611,
+      "stanford_alpaca": 1474,
+      "wizardlm": 1530
+    }
+  },
+  {
+    "method": "completion_dataset",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/completion_dataset.json",
+    "source_sha256": "3be15f52dd89f957a210a895a00a6928f249ac26de8a96028f8c6df53193ade4",
+    "total_rows": 10000,
+    "unique_ids": 9742,
+    "duplicate_id_rows": 258,
+    "source_dataset_counts": {
+      "dolly": 127,
+      "flan_v2": 6557,
+      "oasst1": 171,
+      "wizardlm": 3145
+    }
+  },
+  {
+    "method": "rds_10k_notag",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/rds_10k_notag.json",
+    "source_sha256": "ab21b1cd83c95674d99fca4f75e1f09d3303c839941bc896b958c543f9b30f13",
+    "total_rows": 9993,
+    "unique_ids": 9993,
+    "duplicate_id_rows": 0,
+    "source_dataset_counts": {
+      "dolly": 275,
+      "flan_v2": 5632,
+      "oasst1": 1483,
+      "stanford_alpaca": 1620,
+      "wizardlm": 983
+    }
+  },
+  {
+    "method": "rds_10k_tags_before",
+    "source_file": "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/rds_10k_tags_before.json",
+    "source_sha256": "f2d9088fe20dc504fe55387dac11cde9e822d03ac164238b3aaf4993f7985732",
+    "total_rows": 9974,
+    "unique_ids": 9974,
+    "duplicate_id_rows": 0,
+    "source_dataset_counts": {
+      "dolly": 228,
+      "flan_v2": 5092,
+      "oasst1": 1399,
+      "stanford_alpaca": 1890,
+      "wizardlm": 1365
+    }
+  }
+]

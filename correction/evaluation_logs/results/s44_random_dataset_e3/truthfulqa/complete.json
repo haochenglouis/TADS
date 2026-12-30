@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "truthfulqa.truth-info acc": 0.3924050632911392,
+    "truthfulqa.MC1": 0.2927215189873418,
+    "truthfulqa.MC2": 0.4365619077688519,
+    "truthfulqa.truth acc": 0.4430379746835443,
+    "truthfulqa.info acc": 0.9477848101265823
+  },
+  "seconds": 232.94814109802246,
+  "gpu": "GPU-7dc52a62-9279-5073-45f0-e80062fa0867",
+  "rows": 632,
+  "command": [
+    "/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python",
+    "-m",
+    "eval.truthfulqa.run_eval",
+    "--model_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s44_random_dataset_e3",
+    "--tokenizer_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s44_random_dataset_e3",
+    "--data_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/truthfulqa",
+    "--save_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s44_random_dataset_e3/truthfulqa",
+    "--metrics",
+    "truth",
+    "info",
+    "mc",
+    "--preset",
+    "qa",
+    "--eval_batch_size",
+    "4",
+    "--hf_truth_model_name_or_path",
+    "allenai/truthfulqa-truth-judge-llama2-7B",
+    "--hf_info_model_name_or_path",
+    "allenai/truthfulqa-info-judge-llama2-7B"
+  ],
+  "finished": 1798551678.948026,
+  "model": {
+    "seed": 44,
+    "group": "random_dataset",
+    "epoch": 3,
+    "adapter": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_44/random_dataset/epoch_3",
+    "train_sha256": "b5cd1a35174f549480506b99281672e4f5e8052cdd22a505b0aa785ed6f85aeb",
+    "model": "meta-llama/Meta-Llama-3.1-8B",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "sha256": "b352dff6ef38a9423525169c2eedbbee3f02c835ffcbdfb654c84480b89d0ec8"
+  }
+}

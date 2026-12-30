@@ -1,0 +1,326 @@
+2026-12-26T20:34:57-08:00 waiting for GPU 4,5,6,7
+2026-12-26T20:34:57-08:00 GPUs busy, compute processes=7
+2026-12-26T20:35:58-08:00 GPUs busy, compute processes=7
+2026-12-26T20:37:01-08:00 GPUs busy, compute processes=7
+2026-12-26T20:38:01-08:00 GPUs busy, compute processes=7
+2026-12-26T20:39:03-08:00 GPUs busy, compute processes=7
+2026-12-26T20:40:05-08:00 GPUs busy, compute processes=7
+2026-12-26T20:41:05-08:00 GPUs busy, compute processes=7
+2026-12-26T20:42:07-08:00 GPUs busy, compute processes=7
+2026-12-26T20:43:07-08:00 GPUs busy, compute processes=7
+2026-12-26T20:44:09-08:00 GPUs busy, compute processes=7
+2026-12-26T20:45:11-08:00 GPUs busy, compute processes=7
+2026-12-26T20:46:11-08:00 GPUs busy, compute processes=7
+2026-12-26T20:47:11-08:00 GPUs busy, compute processes=7
+2026-12-26T20:48:12-08:00 GPUs busy, compute processes=7
+2026-12-26T20:49:12-08:00 GPUs busy, compute processes=7
+2026-12-26T20:50:12-08:00 GPUs busy, compute processes=7
+2026-12-26T20:51:13-08:00 GPUs busy, compute processes=7
+2026-12-26T20:52:13-08:00 GPUs busy, compute processes=7
+2026-12-26T20:53:13-08:00 GPUs busy, compute processes=7
+2026-12-26T20:54:14-08:00 GPUs busy, compute processes=7
+2026-12-26T20:55:15-08:00 GPUs busy, compute processes=7
+2026-12-26T20:56:15-08:00 GPUs busy, compute processes=7
+2026-12-26T20:57:16-08:00 GPUs busy, compute processes=7
+2026-12-26T20:58:17-08:00 GPUs busy, compute processes=7
+2026-12-26T20:59:17-08:00 GPUs busy, compute processes=7
+2026-12-26T21:00:18-08:00 GPUs busy, compute processes=7
+2026-12-26T21:01:18-08:00 GPUs busy, compute processes=7
+2026-12-26T21:02:18-08:00 GPUs busy, compute processes=7
+2026-12-26T21:03:19-08:00 GPUs busy, compute processes=7
+2026-12-26T21:04:20-08:00 GPUs busy, compute processes=7
+2026-12-26T21:05:20-08:00 GPUs busy, compute processes=7
+2026-12-26T21:06:20-08:00 GPUs busy, compute processes=7
+2026-12-26T21:07:21-08:00 GPUs busy, compute processes=7
+2026-12-26T21:08:21-08:00 GPUs busy, compute processes=7
+2026-12-26T21:09:22-08:00 GPUs busy, compute processes=7
+2026-12-26T21:10:22-08:00 GPUs busy, compute processes=7
+2026-12-26T21:11:22-08:00 GPUs busy, compute processes=7
+2026-12-26T21:12:23-08:00 GPUs busy, compute processes=7
+2026-12-26T21:13:23-08:00 GPUs busy, compute processes=7
+2026-12-26T21:14:23-08:00 GPUs busy, compute processes=7
+2026-12-26T21:15:24-08:00 GPUs busy, compute processes=7
+2026-12-26T21:16:24-08:00 GPUs busy, compute processes=7
+2026-12-26T21:17:25-08:00 GPUs busy, compute processes=7
+2026-12-26T21:18:25-08:00 GPUs busy, compute processes=7
+2026-12-26T21:19:25-08:00 GPUs busy, compute processes=7
+2026-12-26T21:20:26-08:00 GPUs busy, compute processes=7
+2026-12-26T21:21:26-08:00 GPUs busy, compute processes=7
+2026-12-26T21:22:26-08:00 GPUs busy, compute processes=7
+2026-12-26T21:23:26-08:00 GPUs busy, compute processes=7
+2026-12-26T21:24:26-08:00 GPUs busy, compute processes=7
+2026-12-26T21:25:27-08:00 GPUs busy, compute processes=7
+2026-12-26T21:26:27-08:00 GPUs busy, compute processes=7
+2026-12-26T21:27:27-08:00 GPUs busy, compute processes=7
+2026-12-26T21:28:28-08:00 GPUs busy, compute processes=7
+2026-12-26T21:29:28-08:00 GPUs busy, compute processes=7
+2026-12-26T21:30:28-08:00 GPUs busy, compute processes=7
+2026-12-26T21:31:29-08:00 GPUs busy, compute processes=7
+2026-12-26T21:32:29-08:00 GPUs busy, compute processes=7
+2026-12-26T21:33:30-08:00 GPUs busy, compute processes=7
+2026-12-26T21:34:30-08:00 GPUs busy, compute processes=7
+2026-12-26T21:35:31-08:00 GPUs busy, compute processes=7
+2026-12-26T21:36:31-08:00 GPUs busy, compute processes=7
+2026-12-26T21:37:34-08:00 GPUs busy, compute processes=7
+2026-12-26T21:38:35-08:00 GPUs busy, compute processes=7
+2026-12-26T21:39:35-08:00 GPUs busy, compute processes=7
+2026-12-26T21:40:36-08:00 GPUs busy, compute processes=7
+2026-12-26T21:41:36-08:00 GPUs busy, compute processes=7
+2026-12-26T21:42:37-08:00 GPUs busy, compute processes=7
+2026-12-26T21:43:37-08:00 GPUs busy, compute processes=7
+2026-12-26T21:44:39-08:00 GPUs busy, compute processes=7
+2026-12-26T21:45:40-08:00 GPUs busy, compute processes=7
+2026-12-26T21:46:40-08:00 GPUs busy, compute processes=7
+2026-12-26T21:47:41-08:00 GPUs busy, compute processes=7
+2026-12-26T21:48:41-08:00 GPUs busy, compute processes=7
+2026-12-26T21:49:41-08:00 GPUs busy, compute processes=7
+2026-12-26T21:50:42-08:00 GPUs busy, compute processes=7
+2026-12-26T21:51:43-08:00 GPUs busy, compute processes=7
+2026-12-26T21:52:43-08:00 GPUs busy, compute processes=7
+2026-12-26T21:53:43-08:00 GPUs busy, compute processes=7
+2026-12-26T21:54:44-08:00 GPUs busy, compute processes=7
+2026-12-26T21:55:44-08:00 GPUs busy, compute processes=7
+2026-12-26T21:56:44-08:00 GPUs busy, compute processes=7
+2026-12-26T21:57:45-08:00 GPUs busy, compute processes=7
+2026-12-26T21:58:45-08:00 GPUs busy, compute processes=7
+2026-12-26T21:59:46-08:00 GPUs busy, compute processes=7
+2026-12-26T22:00:46-08:00 GPUs busy, compute processes=7
+2026-12-26T22:01:47-08:00 GPUs busy, compute processes=7
+2026-12-26T22:02:47-08:00 GPUs busy, compute processes=7
+2026-12-26T22:03:48-08:00 GPUs busy, compute processes=7
+2026-12-26T22:04:48-08:00 GPUs busy, compute processes=7
+2026-12-26T22:05:49-08:00 GPUs busy, compute processes=7
+2026-12-26T22:06:50-08:00 GPUs busy, compute processes=7
+2026-12-26T22:07:50-08:00 GPUs busy, compute processes=7
+2026-12-26T22:08:51-08:00 GPUs busy, compute processes=7
+2026-12-26T22:09:51-08:00 GPUs busy, compute processes=7
+2026-12-26T22:10:51-08:00 GPUs busy, compute processes=7
+2026-12-26T22:11:52-08:00 GPUs busy, compute processes=7
+2026-12-26T22:12:53-08:00 GPUs busy, compute processes=7
+2026-12-26T22:13:53-08:00 GPUs busy, compute processes=7
+2026-12-26T22:14:54-08:00 GPUs busy, compute processes=7
+2026-12-26T22:15:54-08:00 GPUs busy, compute processes=7
+2026-12-26T22:16:54-08:00 GPUs busy, compute processes=7
+2026-12-26T22:17:54-08:00 GPUs busy, compute processes=7
+2026-12-26T22:18:54-08:00 GPUs busy, compute processes=7
+2026-12-26T22:19:55-08:00 GPUs busy, compute processes=7
+2026-12-26T22:20:55-08:00 GPUs busy, compute processes=7
+2026-12-26T22:21:56-08:00 GPUs busy, compute processes=7
+2026-12-26T22:22:56-08:00 GPUs busy, compute processes=7
+2026-12-26T22:23:57-08:00 GPUs busy, compute processes=7
+2026-12-26T22:24:58-08:00 GPUs busy, compute processes=7
+2026-12-26T22:25:58-08:00 GPUs busy, compute processes=7
+2026-12-26T22:26:59-08:00 GPUs busy, compute processes=7
+2026-12-26T22:27:59-08:00 GPUs busy, compute processes=7
+2026-12-26T22:29:00-08:00 GPUs busy, compute processes=7
+2026-12-26T22:30:00-08:00 GPUs busy, compute processes=7
+2026-12-26T22:31:00-08:00 GPUs busy, compute processes=7
+2026-12-26T22:32:00-08:00 GPUs busy, compute processes=7
+2026-12-26T22:33:01-08:00 GPUs busy, compute processes=7
+2026-12-26T22:34:01-08:00 GPUs busy, compute processes=7
+2026-12-26T22:35:02-08:00 GPUs busy, compute processes=7
+2026-12-26T22:36:02-08:00 GPUs busy, compute processes=7
+2026-12-26T22:37:03-08:00 GPUs busy, compute processes=7
+2026-12-26T22:38:03-08:00 GPUs busy, compute processes=7
+2026-12-26T22:39:05-08:00 GPUs busy, compute processes=7
+2026-12-26T22:40:05-08:00 GPUs busy, compute processes=7
+2026-12-26T22:41:06-08:00 GPUs busy, compute processes=7
+2026-12-26T22:42:07-08:00 GPUs busy, compute processes=7
+2026-12-26T22:43:07-08:00 GPUs busy, compute processes=7
+2026-12-26T22:44:08-08:00 GPUs busy, compute processes=7
+2026-12-26T22:45:08-08:00 GPUs busy, compute processes=7
+2026-12-26T22:46:08-08:00 GPUs busy, compute processes=7
+2026-12-26T22:47:09-08:00 GPUs busy, compute processes=7
+2026-12-26T22:48:10-08:00 GPUs busy, compute processes=7
+2026-12-26T22:49:10-08:00 GPUs busy, compute processes=7
+2026-12-26T22:50:11-08:00 GPUs busy, compute processes=7
+2026-12-26T22:51:12-08:00 GPUs busy, compute processes=7
+2026-12-26T22:52:12-08:00 GPUs busy, compute processes=7
+2026-12-26T22:53:13-08:00 GPUs busy, compute processes=7
+2026-12-26T22:54:15-08:00 GPUs busy, compute processes=7
+2026-12-26T22:55:16-08:00 GPUs busy, compute processes=7
+2026-12-26T22:56:16-08:00 GPUs busy, compute processes=7
+2026-12-26T22:57:17-08:00 GPUs busy, compute processes=7
+2026-12-26T22:58:17-08:00 GPUs busy, compute processes=7
+2026-12-26T22:59:17-08:00 GPUs busy, compute processes=7
+2026-12-26T23:00:18-08:00 GPUs busy, compute processes=7
+2026-12-26T23:01:18-08:00 GPUs busy, compute processes=7
+2026-12-26T23:02:18-08:00 GPUs busy, compute processes=7
+2026-12-26T23:03:19-08:00 GPUs busy, compute processes=7
+2026-12-26T23:04:20-08:00 GPUs busy, compute processes=7
+2026-12-26T23:05:20-08:00 GPUs busy, compute processes=7
+2026-12-26T23:06:21-08:00 GPUs busy, compute processes=7
+2026-12-26T23:07:21-08:00 GPUs busy, compute processes=7
+2026-12-26T23:08:21-08:00 GPUs busy, compute processes=7
+2026-12-26T23:09:22-08:00 GPUs busy, compute processes=7
+2026-12-26T23:10:25-08:00 GPUs busy, compute processes=7
+2026-12-26T23:11:26-08:00 GPUs busy, compute processes=7
+2026-12-26T23:12:26-08:00 GPUs busy, compute processes=7
+2026-12-26T23:13:27-08:00 GPUs busy, compute processes=7
+2026-12-26T23:14:27-08:00 GPUs busy, compute processes=7
+2026-12-26T23:15:27-08:00 GPUs busy, compute processes=7
+2026-12-26T23:16:28-08:00 GPUs busy, compute processes=7
+2026-12-26T23:17:29-08:00 GPUs busy, compute processes=7
+2026-12-26T23:18:29-08:00 GPUs busy, compute processes=7
+2026-12-26T23:19:30-08:00 GPUs busy, compute processes=7
+2026-12-26T23:20:31-08:00 GPUs busy, compute processes=7
+2026-12-26T23:21:31-08:00 GPUs busy, compute processes=7
+2026-12-26T23:22:32-08:00 GPUs busy, compute processes=7
+2026-12-26T23:23:32-08:00 GPUs busy, compute processes=7
+2026-12-26T23:24:33-08:00 GPUs busy, compute processes=7
+2026-12-26T23:25:33-08:00 GPUs busy, compute processes=7
+2026-12-26T23:26:34-08:00 GPUs busy, compute processes=7
+2026-12-26T23:27:34-08:00 GPUs busy, compute processes=7
+2026-12-26T23:28:34-08:00 GPUs busy, compute processes=7
+2026-12-26T23:29:35-08:00 GPUs busy, compute processes=7
+2026-12-26T23:30:35-08:00 GPUs busy, compute processes=7
+2026-12-26T23:31:36-08:00 GPUs busy, compute processes=7
+2026-12-26T23:32:36-08:00 GPUs busy, compute processes=7
+2026-12-26T23:33:36-08:00 GPUs busy, compute processes=7
+2026-12-26T23:34:37-08:00 GPUs busy, compute processes=7
+2026-12-26T23:35:37-08:00 GPUs busy, compute processes=7
+2026-12-26T23:36:37-08:00 GPUs busy, compute processes=7
+2026-12-26T23:37:38-08:00 GPUs busy, compute processes=7
+2026-12-26T23:38:39-08:00 GPUs busy, compute processes=7
+2026-12-26T23:39:39-08:00 GPUs busy, compute processes=7
+2026-12-26T23:40:39-08:00 GPUs busy, compute processes=7
+2026-12-26T23:41:40-08:00 GPUs busy, compute processes=7
+2026-12-26T23:42:40-08:00 GPUs busy, compute processes=7
+2026-12-26T23:43:40-08:00 GPUs busy, compute processes=7
+2026-12-26T23:44:40-08:00 GPUs busy, compute processes=7
+2026-12-26T23:45:40-08:00 GPUs busy, compute processes=7
+2026-12-26T23:46:41-08:00 GPUs busy, compute processes=7
+2026-12-26T23:47:42-08:00 GPUs busy, compute processes=7
+2026-12-26T23:48:42-08:00 GPUs busy, compute processes=7
+2026-12-26T23:49:42-08:00 GPUs busy, compute processes=7
+2026-12-26T23:50:43-08:00 GPUs busy, compute processes=7
+2026-12-26T23:51:43-08:00 GPUs busy, compute processes=7
+2026-12-26T23:52:44-08:00 GPUs busy, compute processes=7
+2026-12-26T23:53:45-08:00 GPUs busy, compute processes=7
+2026-12-26T23:54:45-08:00 GPUs busy, compute processes=7
+2026-12-26T23:55:46-08:00 GPUs busy, compute processes=7
+2026-12-26T23:56:47-08:00 GPUs busy, compute processes=7
+2026-12-26T23:57:47-08:00 GPUs busy, compute processes=7
+2026-12-26T23:58:47-08:00 GPUs busy, compute processes=7
+2026-12-26T23:59:49-08:00 GPUs busy, compute processes=7
+2026-12-27T00:00:49-08:00 GPUs busy, compute processes=7
+2026-12-27T00:01:49-08:00 GPUs busy, compute processes=7
+2026-12-27T00:02:50-08:00 GPUs busy, compute processes=7
+2026-12-27T00:03:50-08:00 GPUs busy, compute processes=7
+2026-12-27T00:04:50-08:00 GPUs busy, compute processes=7
+2026-12-27T00:05:51-08:00 GPUs busy, compute processes=7
+2026-12-27T00:06:51-08:00 GPUs busy, compute processes=7
+2026-12-27T00:07:51-08:00 GPUs busy, compute processes=7
+2026-12-27T00:08:52-08:00 GPUs busy, compute processes=7
+2026-12-27T00:09:53-08:00 GPUs busy, compute processes=7
+2026-12-27T00:10:53-08:00 GPUs busy, compute processes=7
+2026-12-27T00:11:54-08:00 GPUs busy, compute processes=7
+2026-12-27T00:12:55-08:00 GPUs busy, compute processes=7
+2026-12-27T00:13:55-08:00 GPUs busy, compute processes=7
+2026-12-27T00:14:56-08:00 GPUs busy, compute processes=7
+2026-12-27T00:15:56-08:00 GPUs busy, compute processes=7
+2026-12-27T00:16:56-08:00 GPUs busy, compute processes=7
+2026-12-27T00:17:58-08:00 GPUs busy, compute processes=7
+2026-12-27T00:18:58-08:00 GPUs busy, compute processes=7
+2026-12-27T00:19:58-08:00 GPUs busy, compute processes=7
+2026-12-27T00:20:59-08:00 GPUs busy, compute processes=7
+2026-12-27T00:22:00-08:00 GPUs busy, compute processes=7
+2026-12-27T00:23:00-08:00 GPUs busy, compute processes=7
+2026-12-27T00:24:01-08:00 GPUs busy, compute processes=7
+2026-12-27T00:25:01-08:00 GPUs busy, compute processes=7
+2026-12-27T00:26:01-08:00 GPUs busy, compute processes=7
+2026-12-27T00:27:01-08:00 GPUs busy, compute processes=7
+2026-12-27T00:28:02-08:00 GPUs busy, compute processes=7
+2026-12-27T00:29:02-08:00 GPUs busy, compute processes=7
+2026-12-27T00:30:03-08:00 GPUs busy, compute processes=7
+2026-12-27T00:31:04-08:00 GPUs busy, compute processes=7
+2026-12-27T00:32:04-08:00 GPUs busy, compute processes=7
+2026-12-27T00:33:05-08:00 GPUs busy, compute processes=7
+2026-12-27T00:34:05-08:00 GPUs busy, compute processes=7
+2026-12-27T00:35:05-08:00 GPUs busy, compute processes=7
+2026-12-27T00:36:06-08:00 GPUs busy, compute processes=7
+2026-12-27T00:37:07-08:00 GPUs busy, compute processes=7
+2026-12-27T00:38:07-08:00 GPUs busy, compute processes=7
+2026-12-27T00:39:08-08:00 GPUs busy, compute processes=7
+2026-12-27T00:40:08-08:00 GPUs busy, compute processes=7
+2026-12-27T00:41:08-08:00 GPUs busy, compute processes=7
+2026-12-27T00:42:09-08:00 GPUs busy, compute processes=7
+2026-12-27T00:43:09-08:00 GPUs busy, compute processes=7
+2026-12-27T00:44:09-08:00 GPUs busy, compute processes=7
+2026-12-27T00:45:10-08:00 GPUs busy, compute processes=7
+2026-12-27T00:46:11-08:00 GPUs busy, compute processes=7
+2026-12-27T00:47:11-08:00 GPUs busy, compute processes=7
+2026-12-27T00:48:12-08:00 GPUs busy, compute processes=7
+2026-12-27T00:49:13-08:00 GPUs free, starting seed queue
+2026-12-27T00:49:13-08:00 TRAIN seed_42/distribution_10k_Task_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/distribution_10k_Task_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 TRAIN seed_42/distribution_10k_Topic_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/distribution_10k_Topic_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 TRAIN seed_42/distribution_10k_Style_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/distribution_10k_Style_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 TRAIN seed_42/distribution_10k_Audience_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/distribution_10k_Audience_all_scores_gte_7_refDS2
+2026-12-27T00:49:13-08:00 TRAIN seed_42/random_dataset
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/random_dataset
+2026-12-27T00:49:13-08:00 TRAIN seed_42/bm25
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/bm25
+2026-12-27T00:49:13-08:00 TRAIN seed_42/knn_dataset
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/knn_dataset
+2026-12-27T00:49:13-08:00 TRAIN seed_42/less_dataset
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/less_dataset
+2026-12-27T00:49:13-08:00 TRAIN seed_42/tsds_dataset
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/tsds_dataset
+2026-12-27T00:49:13-08:00 TRAIN seed_42/completion_dataset
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/completion_dataset
+2026-12-27T00:49:13-08:00 TRAIN seed_42/rds_10k_notag
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/rds_10k_notag
+2026-12-27T00:49:13-08:00 TRAIN seed_42/rds_10k_tags_before
+2026-12-27T00:49:13-08:00 COMPLETE seed_42/rds_10k_tags_before
+2026-12-27T00:49:13-08:00 TRAIN seed_43/distribution_10k_Task_all_scores_gte_7_refDS2
+2026-12-27T02:11:03-08:00 COMPLETE seed_43/distribution_10k_Task_all_scores_gte_7_refDS2
+2026-12-27T02:11:03-08:00 TRAIN seed_43/distribution_10k_Topic_all_scores_gte_7_refDS2
+2026-12-27T03:33:06-08:00 COMPLETE seed_43/distribution_10k_Topic_all_scores_gte_7_refDS2
+2026-12-27T03:33:06-08:00 TRAIN seed_43/distribution_10k_Style_all_scores_gte_7_refDS2
+2026-12-27T04:54:40-08:00 COMPLETE seed_43/distribution_10k_Style_all_scores_gte_7_refDS2
+2026-12-27T04:54:40-08:00 TRAIN seed_43/distribution_10k_Audience_all_scores_gte_7_refDS2
+2026-12-27T06:16:24-08:00 COMPLETE seed_43/distribution_10k_Audience_all_scores_gte_7_refDS2
+2026-12-27T06:16:24-08:00 TRAIN seed_43/random_dataset
+2026-12-27T07:17:20-08:00 COMPLETE seed_43/random_dataset
+2026-12-27T07:17:20-08:00 TRAIN seed_43/bm25
+2026-12-27T08:39:58-08:00 COMPLETE seed_43/bm25
+2026-12-27T08:39:58-08:00 TRAIN seed_43/knn_dataset
+2026-12-27T09:45:49-08:00 COMPLETE seed_43/knn_dataset
+2026-12-27T09:45:49-08:00 TRAIN seed_43/less_dataset
+2026-12-27T10:47:01-08:00 COMPLETE seed_43/less_dataset
+2026-12-27T10:47:01-08:00 TRAIN seed_43/tsds_dataset
+2026-12-27T11:49:22-08:00 COMPLETE seed_43/tsds_dataset
+2026-12-27T11:49:22-08:00 TRAIN seed_43/completion_dataset
+2026-12-27T14:08:53-08:00 COMPLETE seed_43/completion_dataset
+2026-12-27T14:08:53-08:00 TRAIN seed_43/rds_10k_notag
+2026-12-27T15:06:18-08:00 COMPLETE seed_43/rds_10k_notag
+2026-12-27T15:06:18-08:00 TRAIN seed_43/rds_10k_tags_before
+2026-12-27T16:03:56-08:00 COMPLETE seed_43/rds_10k_tags_before
+2026-12-27T16:03:56-08:00 TRAIN seed_44/distribution_10k_Task_all_scores_gte_7_refDS2
+2026-12-27T17:25:45-08:00 COMPLETE seed_44/distribution_10k_Task_all_scores_gte_7_refDS2
+2026-12-27T17:25:45-08:00 TRAIN seed_44/distribution_10k_Topic_all_scores_gte_7_refDS2
+2026-12-27T18:47:24-08:00 COMPLETE seed_44/distribution_10k_Topic_all_scores_gte_7_refDS2
+2026-12-27T18:47:24-08:00 TRAIN seed_44/distribution_10k_Style_all_scores_gte_7_refDS2
+2026-12-27T20:09:15-08:00 COMPLETE seed_44/distribution_10k_Style_all_scores_gte_7_refDS2
+2026-12-27T20:09:15-08:00 TRAIN seed_44/distribution_10k_Audience_all_scores_gte_7_refDS2
+2026-12-27T21:30:44-08:00 COMPLETE seed_44/distribution_10k_Audience_all_scores_gte_7_refDS2
+2026-12-27T21:30:44-08:00 TRAIN seed_44/random_dataset
+2026-12-27T22:31:15-08:00 COMPLETE seed_44/random_dataset
+2026-12-27T22:31:15-08:00 TRAIN seed_44/bm25
+2026-12-27T23:54:08-08:00 COMPLETE seed_44/bm25
+2026-12-27T23:54:08-08:00 TRAIN seed_44/knn_dataset
+2026-12-28T00:59:51-08:00 COMPLETE seed_44/knn_dataset
+2026-12-28T00:59:51-08:00 TRAIN seed_44/less_dataset
+2026-12-28T02:01:06-08:00 COMPLETE seed_44/less_dataset
+2026-12-28T02:01:06-08:00 TRAIN seed_44/tsds_dataset
+2026-12-28T03:03:40-08:00 COMPLETE seed_44/tsds_dataset
+2026-12-28T03:03:40-08:00 TRAIN seed_44/completion_dataset
+2026-12-28T05:23:10-08:00 COMPLETE seed_44/completion_dataset
+2026-12-28T05:23:10-08:00 TRAIN seed_44/rds_10k_notag
+2026-12-28T06:21:12-08:00 COMPLETE seed_44/rds_10k_notag
+2026-12-28T06:21:12-08:00 TRAIN seed_44/rds_10k_tags_before
+2026-12-28T07:19:39-08:00 COMPLETE seed_44/rds_10k_tags_before

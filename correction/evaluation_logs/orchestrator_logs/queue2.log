@@ -1,0 +1,258 @@
+2026-12-29T00:54:54-0800 PREPARE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T00:54:54-0800 PREPARE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T00:54:54-0800 READY s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T00:54:54-0800 READY s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T00:54:54-0800 PREPARE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T00:54:54-0800 PREPARE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T00:54:54-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 4
+2026-12-29T00:54:54-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 5
+2026-12-29T00:54:54-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 mmlu 6
+2026-12-29T00:54:54-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 truthfulqa 7
+2026-12-29T00:54:54-0800 READY s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T00:54:54-0800 READY s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T00:57:05-0800 ERROR s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 4 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5/bbh/eval.log
+2026-12-29T00:57:05-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 gsm 4
+2026-12-29T00:57:22-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 5 {'tydiqa.average.f1': 68.03125312736135, 'tydiqa.average.exact_match': 53.232718092193295, 'tydiqa.average.recall': 64.07927359474145}
+2026-12-29T00:57:24-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 5
+2026-12-29T00:58:42-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 gsm 4 {'gsm.exact_match': 0.6202651515151515}
+2026-12-29T00:58:42-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 4
+2026-12-29T00:59:07-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 mmlu 6 {'mmlu.average_acc': 0.6471111111111111}
+2026-12-29T00:59:07-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 6
+2026-12-29T00:59:27-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 truthfulqa 7 {'truthfulqa.truth-info acc': 0.5031645569620253, 'truthfulqa.MC1': 0.3370253164556962, 'truthfulqa.MC2': 0.4775156437136886, 'truthfulqa.truth acc': 0.5522151898734177, 'truthfulqa.info acc': 0.9509493670886076}
+2026-12-29T00:59:27-0800 PREPARE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T00:59:27-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 bbh 7
+2026-12-29T01:00:36-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 6 {'gsm.exact_match': 0.6145833333333334}
+2026-12-29T01:00:36-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 tydiqa 6
+2026-12-29T01:01:10-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 4 {'tydiqa.average.f1': 68.74079641513647, 'tydiqa.average.exact_match': 53.87222930644674, 'tydiqa.average.recall': 64.58081928026853}
+2026-12-29T01:01:10-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 mmlu 4
+2026-12-29T01:01:12-0800 READY s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T01:03:03-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 tydiqa 6 {'tydiqa.average.f1': 68.55996055967962, 'tydiqa.average.exact_match': 54.33993027650772, 'tydiqa.average.recall': 64.39410278344869}
+2026-12-29T01:03:05-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 truthfulqa 6
+2026-12-29T01:05:19-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 5 {'bbh.average_exact_match': 0.6457813174479841}
+2026-12-29T01:05:22-0800 MODEL_COMPLETE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T01:05:22-0800 PREPARE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T01:05:22-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 gsm 5
+2026-12-29T01:05:26-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 mmlu 4 {'mmlu.average_acc': 0.6406222222222222}
+2026-12-29T01:05:26-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 4
+2026-12-29T01:06:57-0800 READY s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T01:07:01-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 gsm 5 {'gsm.exact_match': 0.6117424242424242}
+2026-12-29T01:07:01-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 tydiqa 5
+2026-12-29T01:07:02-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 bbh 7 {'bbh.average_exact_match': 0.6400847506403061}
+2026-12-29T01:07:02-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 mmlu 7
+2026-12-29T01:07:27-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 truthfulqa 6 {'truthfulqa.truth-info acc': 0.44462025316455694, 'truthfulqa.MC1': 0.3180379746835443, 'truthfulqa.MC2': 0.46459239280442804, 'truthfulqa.truth acc': 0.5253164556962026, 'truthfulqa.info acc': 0.9193037974683544}
+2026-12-29T01:07:29-0800 MODEL_COMPLETE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T01:07:29-0800 PREPARE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T01:07:30-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 truthfulqa 6
+2026-12-29T01:09:01-0800 READY s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T01:09:30-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 tydiqa 5 {'tydiqa.average.f1': 68.00913165250407, 'tydiqa.average.exact_match': 52.73376815351824, 'tydiqa.average.recall': 64.68904695105651}
+2026-12-29T01:09:30-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 gsm 5
+2026-12-29T01:11:07-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 mmlu 7 {'mmlu.average_acc': 0.6435555555555555}
+2026-12-29T01:11:07-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 7
+2026-12-29T01:11:10-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 gsm 5 {'gsm.exact_match': 0.6060606060606061}
+2026-12-29T01:11:10-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 5
+2026-12-29T01:12:06-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 truthfulqa 6 {'truthfulqa.truth-info acc': 0.48575949367088606, 'truthfulqa.MC1': 0.3338607594936709, 'truthfulqa.MC2': 0.4805901398391417, 'truthfulqa.truth acc': 0.5680379746835443, 'truthfulqa.info acc': 0.9161392405063291}
+2026-12-29T01:12:06-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 6
+2026-12-29T01:12:30-0800 ERROR s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 4 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5/bbh/eval.log
+2026-12-29T01:12:30-0800 PREPARE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T01:12:30-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T01:12:32-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 6 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/mmlu/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/mmlu/eval.log
+2026-12-29T01:12:32-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 6
+2026-12-29T01:12:36-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 5 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/tydiqa/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/tydiqa/eval.log
+2026-12-29T01:12:36-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 5
+2026-12-29T01:12:39-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 7 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/bbh/eval.log
+2026-12-29T01:12:39-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 7
+2026-12-29T01:12:40-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 4 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/truthfulqa/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/truthfulqa/eval.log
+2026-12-29T01:12:40-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 4
+2026-12-29T01:12:50-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 6 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/gsm/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3/gsm/eval.log
+2026-12-29T01:12:50-0800 PREPARE s42_random_dataset_e3
+2026-12-29T01:12:50-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 6
+2026-12-29T01:12:52-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 4 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/mmlu/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/mmlu/eval.log
+2026-12-29T01:12:52-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 4
+2026-12-29T01:13:06-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 7 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/tydiqa/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/tydiqa/eval.log
+2026-12-29T01:13:07-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 7
+2026-12-29T01:13:07-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 6 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/truthfulqa/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/truthfulqa/eval.log
+2026-12-29T01:13:07-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 6
+2026-12-29T01:13:09-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 5 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/bbh/eval.log
+2026-12-29T01:13:09-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 5
+2026-12-29T01:13:13-0800 ERROR s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 4 exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/gsm/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 66, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=-9, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5/gsm/eval.log
+2026-12-29T01:13:13-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 4

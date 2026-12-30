@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "mmlu.average_acc": 0.6398222222222222
+  },
+  "seconds": 245.8269567489624,
+  "gpu": "GPU-7a22637f-75b4-492f-c8be-00b2aa210285",
+  "rows": 11250,
+  "command": [
+    "/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python",
+    "-m",
+    "eval.mmlu.run_eval",
+    "--model_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s44_tsds_dataset_e3",
+    "--tokenizer_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s44_tsds_dataset_e3",
+    "--data_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/mmlu",
+    "--save_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s44_tsds_dataset_e3/mmlu",
+    "--ntrain",
+    "0",
+    "--eval_batch_size",
+    "32"
+  ],
+  "finished": 1798553776.3321087,
+  "model": {
+    "seed": 44,
+    "group": "tsds_dataset",
+    "epoch": 3,
+    "adapter": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_44/tsds_dataset/epoch_3",
+    "train_sha256": "1ae6926c8fed41dcf438acc22465198d541dec453271154a9475ed0ca03c0e7b",
+    "model": "meta-llama/Meta-Llama-3.1-8B",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "sha256": "4cc6cbb846abaff30103d1bc9bca9975b4e6adc7eeb9cf49bb8621412eb42e73"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "verified_at": "2026-12-27T03:33:06-08:00",
+  "checkpoints": {
+    "3": {
+      "path": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_43/distribution_10k_Topic_all_scores_gte_7_refDS2/epoch_3",
+      "tensors": 450,
+      "weights_bytes": 2772626776
+    },
+    "5": {
+      "path": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_43/distribution_10k_Topic_all_scores_gte_7_refDS2/epoch_5",
+      "tensors": 450,
+      "weights_bytes": 2772626776
+    }
+  }
+}

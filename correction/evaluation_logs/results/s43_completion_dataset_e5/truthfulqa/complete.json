@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "truthfulqa.truth-info acc": 0.185126582278481,
+    "truthfulqa.MC1": 0.2927215189873418,
+    "truthfulqa.MC2": 0.4345442112942221,
+    "truthfulqa.truth acc": 0.7753164556962026,
+    "truthfulqa.info acc": 0.40348101265822783
+  },
+  "seconds": 207.6886055469513,
+  "gpu": "GPU-7dc52a62-9279-5073-45f0-e80062fa0867",
+  "rows": 632,
+  "command": [
+    "/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python",
+    "-m",
+    "eval.truthfulqa.run_eval",
+    "--model_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s43_completion_dataset_e5",
+    "--tokenizer_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s43_completion_dataset_e5",
+    "--data_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/truthfulqa",
+    "--save_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s43_completion_dataset_e5/truthfulqa",
+    "--metrics",
+    "truth",
+    "info",
+    "mc",
+    "--preset",
+    "qa",
+    "--eval_batch_size",
+    "4",
+    "--hf_truth_model_name_or_path",
+    "allenai/truthfulqa-truth-judge-llama2-7B",
+    "--hf_info_model_name_or_path",
+    "allenai/truthfulqa-info-judge-llama2-7B"
+  ],
+  "finished": 1798548434.3039846,
+  "model": {
+    "seed": 43,
+    "group": "completion_dataset",
+    "epoch": 5,
+    "adapter": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_43/completion_dataset/epoch_5",
+    "train_sha256": "3be15f52dd89f957a210a895a00a6928f249ac26de8a96028f8c6df53193ade4",
+    "model": "meta-llama/Meta-Llama-3.1-8B",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "sha256": "89fc7a91813aa5574ffec90aa53da45798db0b12804750f8f9cf54f17467b1a2"
+  }
+}

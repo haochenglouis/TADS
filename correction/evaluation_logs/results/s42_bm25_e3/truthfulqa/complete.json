@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "truthfulqa.truth-info acc": 0.21360759493670886,
+    "truthfulqa.MC1": 0.2911392405063291,
+    "truthfulqa.MC2": 0.4448509915178235,
+    "truthfulqa.truth acc": 0.7104430379746836,
+    "truthfulqa.info acc": 0.5
+  },
+  "seconds": 215.13170909881592,
+  "gpu": "GPU-de52aea3-3077-a04d-9774-9ac32fb6c6e1",
+  "rows": 632,
+  "command": [
+    "/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python",
+    "-m",
+    "eval.truthfulqa.run_eval",
+    "--model_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s42_bm25_e3",
+    "--tokenizer_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s42_bm25_e3",
+    "--data_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/truthfulqa",
+    "--save_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_bm25_e3/truthfulqa",
+    "--metrics",
+    "truth",
+    "info",
+    "mc",
+    "--preset",
+    "qa",
+    "--eval_batch_size",
+    "4",
+    "--hf_truth_model_name_or_path",
+    "allenai/truthfulqa-truth-judge-llama2-7B",
+    "--hf_info_model_name_or_path",
+    "allenai/truthfulqa-info-judge-llama2-7B"
+  ],
+  "finished": 1798540720.7405114,
+  "model": {
+    "seed": 42,
+    "group": "bm25",
+    "epoch": 3,
+    "adapter": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_42/bm25/epoch_3",
+    "train_sha256": "f8e5f9b1fde442f73218c588161b8477fc3b0b9414f23b6ed9b7498b3272a8c3",
+    "model": "meta-llama/Meta-Llama-3.1-8B",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "sha256": "d13e796a74b8c734806f644256148146a5cd7aba7b52f49dc727daa99bf4680b"
+  }
+}

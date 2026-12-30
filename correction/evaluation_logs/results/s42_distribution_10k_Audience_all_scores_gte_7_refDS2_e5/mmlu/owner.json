@@ -1,0 +1,22 @@
+{
+  "pid": 389005,
+  "start": 1798539527.728934,
+  "gpu": "GPU-99d17ad8-ba4d-10e7-1d2b-37a706bb0f7e",
+  "command": [
+    "/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python",
+    "-m",
+    "eval.mmlu.run_eval",
+    "--model_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5",
+    "--tokenizer_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5",
+    "--data_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/mmlu",
+    "--save_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5/mmlu",
+    "--ntrain",
+    "0",
+    "--eval_batch_size",
+    "32"
+  ]
+}

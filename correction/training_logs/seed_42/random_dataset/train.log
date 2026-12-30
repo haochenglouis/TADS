@@ -1,0 +1,688 @@
+COMMAND ["/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python", "-m", "accelerate.commands.launch", "--multi_gpu", "--mixed_precision", "bf16", "--num_machines", "1", "--num_processes", "4", "--num_cpu_threads_per_process", "4", "--main_process_port", "44921", "--dynamo_backend", "no", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py", "--model_name_or_path", "meta-llama/Meta-Llama-3.1-8B", "--model_revision", "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b", "--tokenizer_name", "meta-llama/Meta-Llama-3.1-8B", "--use_slow_tokenizer", "--use_lora", "--lora_rank", "64", "--lora_alpha", "16", "--lora_dropout", "0.1", "--seed", "42", "--torch_dtype", "bfloat16", "--low_cpu_mem_usage", "--gradient_checkpointing", "--use_flash_attn", "--train_file", "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/random_dataset.json", "--max_seq_length", "2048", "--preprocessing_num_workers", "16", "--per_device_train_batch_size", "1", "--gradient_accumulation_steps", "32", "--learning_rate", "1e-4", "--lr_scheduler_type", "linear", "--warmup_ratio", "0.03", "--weight_decay", "0", "--num_train_epochs", "5", "--output_dir", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset", "--checkpoint_epochs", "3,5", "--with_tracking", "--report_to", "tensorboard", "--logging_steps", "1"]
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py", line 9, in <module>
+    import datasets
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/__init__.py", line 17, in <module>
+    from .arrow_dataset import Dataset
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 56, in <module>
+    import pandas as pd
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/api.py", line 9, in <module>
+    from pandas.core.dtypes.dtypes import (
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/dtypes/dtypes.py", line 24, in <module>
+    from pandas._libs import (
+  File "lib.pyx", line 131, in init pandas._libs.lib
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pyarrow/__init__.py", line 65, in <module>
+    import pyarrow.lib as _lib
+  File "pyarrow/types.pxi", line 5247, in init pyarrow.lib
+  File "pyarrow/types.pxi", line 5229, in pyarrow.lib._register_py_extension_type
+  File "pyarrow/error.pxi", line 91, in pyarrow.lib.check_status
+pyarrow.lib.ArrowKeyError: A type extension with name arrow.py_extension_type already defined
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py", line 9, in <module>
+    import datasets
+Traceback (most recent call last):
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/__init__.py", line 17, in <module>
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py", line 9, in <module>
+    from .arrow_dataset import Dataset
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 56, in <module>
+    import datasets
+    import pandas as pd  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/__init__.py", line 17, in <module>
+
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/__init__.py", line 49, in <module>
+    from .arrow_dataset import Dataset
+    from pandas.core.api import (
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 56, in <module>
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/api.py", line 9, in <module>
+Traceback (most recent call last):
+      File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py", line 9, in <module>
+    import pandas as pdfrom pandas.core.dtypes.dtypes import (
+
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/dtypes/dtypes.py", line 24, in <module>
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/__init__.py", line 49, in <module>
+    from pandas._libs import (
+    from pandas.core.api import (  File "lib.pyx", line 131, in init pandas._libs.lib
+
+    import datasets  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/api.py", line 9, in <module>
+
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/__init__.py", line 17, in <module>
+    from pandas.core.dtypes.dtypes import (
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pyarrow/__init__.py", line 65, in <module>
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/dtypes/dtypes.py", line 24, in <module>
+    from .arrow_dataset import Dataset
+    from pandas._libs import (
+      File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/datasets/arrow_dataset.py", line 56, in <module>
+  File "lib.pyx", line 131, in init pandas._libs.lib
+import pyarrow.lib as _lib
+  File "pyarrow/types.pxi", line 5247, in init pyarrow.lib
+    import pandas as pd
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/__init__.py", line 49, in <module>
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pyarrow/__init__.py", line 65, in <module>
+  File "pyarrow/types.pxi", line 5229, in pyarrow.lib._register_py_extension_type
+    from pandas.core.api import (
+      File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/api.py", line 9, in <module>
+  File "pyarrow/error.pxi", line 91, in pyarrow.lib.check_status
+import pyarrow.lib as _lib
+  File "pyarrow/types.pxi", line 5247, in init pyarrow.lib
+    from pandas.core.dtypes.dtypes import (
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pandas/core/dtypes/dtypes.py", line 24, in <module>
+pyarrow.lib.ArrowKeyError: A type extension with name arrow.py_extension_type already defined  File "pyarrow/types.pxi", line 5229, in pyarrow.lib._register_py_extension_type
+
+    from pandas._libs import (
+  File "lib.pyx", line 131, in init pandas._libs.lib
+  File "pyarrow/error.pxi", line 91, in pyarrow.lib.check_status
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/pyarrow/__init__.py", line 65, in <module>
+pyarrow.lib.ArrowKeyError: A type extension with name arrow.py_extension_type already defined
+    import pyarrow.lib as _lib
+  File "pyarrow/types.pxi", line 5247, in init pyarrow.lib
+  File "pyarrow/types.pxi", line 5229, in pyarrow.lib._register_py_extension_type
+  File "pyarrow/error.pxi", line 91, in pyarrow.lib.check_status
+pyarrow.lib.ArrowKeyError: A type extension with name arrow.py_extension_type already defined
+E1226 00:07:18.001000 2085538 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 2085557) of binary: /home/ruizhang/miniconda3/envs/ds2-evolved/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/accelerate/commands/launch.py", line 1223, in <module>
+    main()
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/accelerate/commands/launch.py", line 1219, in main
+    launch_command(args)
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/accelerate/commands/launch.py", line 1204, in launch_command
+    multi_gpu_launcher(args)
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/accelerate/commands/launch.py", line 825, in multi_gpu_launcher
+    distrib_run.run(args)
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-26_00:07:18
+  host      : 8xL40S-lambda-scalar.lan
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 2085558)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-12-26_00:07:18
+  host      : 8xL40S-lambda-scalar.lan
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 2085559)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-12-26_00:07:18
+  host      : 8xL40S-lambda-scalar.lan
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 2085560)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-26_00:07:18
+  host      : 8xL40S-lambda-scalar.lan
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 2085557)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+COMMAND ["/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python", "-m", "accelerate.commands.launch", "--multi_gpu", "--mixed_precision", "bf16", "--num_machines", "1", "--num_processes", "4", "--num_cpu_threads_per_process", "4", "--main_process_port", "40621", "--dynamo_backend", "no", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/finetune.py", "--model_name_or_path", "meta-llama/Meta-Llama-3.1-8B", "--model_revision", "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b", "--tokenizer_name", "meta-llama/Meta-Llama-3.1-8B", "--use_slow_tokenizer", "--use_lora", "--lora_rank", "64", "--lora_alpha", "16", "--lora_dropout", "0.1", "--seed", "42", "--torch_dtype", "bfloat16", "--low_cpu_mem_usage", "--gradient_checkpointing", "--use_flash_attn", "--train_file", "/mnt/data1/ruizhang/DS2/data/modelscope_train_data_1_source/random_dataset.json", "--max_seq_length", "2048", "--preprocessing_num_workers", "16", "--per_device_train_batch_size", "1", "--gradient_accumulation_steps", "32", "--learning_rate", "1e-4", "--lr_scheduler_type", "linear", "--warmup_ratio", "0.03", "--weight_decay", "0", "--num_train_epochs", "5", "--output_dir", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset", "--checkpoint_epochs", "3,5", "--with_tracking", "--report_to", "tensorboard", "--logging_steps", "1"]
+[2026-12-26 05:36:16,059] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-12-26 05:36:16,062] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-12-26 05:36:16,068] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-12-26 05:36:16,071] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[W1226 05:36:18.773011878 CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[W1226 05:36:18.790412163 CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[W1226 05:36:18.806948539 CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[W1226 05:36:18.834720862 CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+12/26/2026 05:36:18 - INFO - __main__ - Distributed environment: DistributedType.MULTI_GPU  Backend: nccl
+Num processes: 4
+Process index: 0
+Local process index: 0
+Device: cuda:0
+
+Mixed precision type: bf16
+
+[rank0]:[W1226 05:36:19.288208702 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+12/26/2026 05:36:19 - INFO - __main__ - Distributed environment: DistributedType.MULTI_GPU  Backend: nccl
+Num processes: 4
+Process index: 2
+Local process index: 2
+Device: cuda:2
+
+Mixed precision type: bf16
+
+12/26/2026 05:36:19 - INFO - __main__ - Distributed environment: DistributedType.MULTI_GPU  Backend: nccl
+Num processes: 4
+Process index: 1
+Local process index: 1
+Device: cuda:1
+
+Mixed precision type: bf16
+
+[rank2]:[W1226 05:36:19.327055166 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 2]  using GPU 2 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+12/26/2026 05:36:19 - INFO - __main__ - Distributed environment: DistributedType.MULTI_GPU  Backend: nccl
+Num processes: 4
+Process index: 3
+Local process index: 3
+Device: cuda:3
+
+Mixed precision type: bf16
+
+[rank1]:[W1226 05:36:19.332741655 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank3]:[W1226 05:36:19.333940171 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 3]  using GPU 3 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 10000 examples [00:00, 154074.34 examples/s]
+Offline mode: forcing local_files_only=True
+loading configuration file config.json from cache at /mnt/data1/ruizhang/hf_cache/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/config.json
+Model config LlamaConfig {
+  "architectures": [
+    "LlamaForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 128000,
+  "eos_token_id": 128001,
+  "head_dim": 128,
+  "hidden_act": "silu",
+  "hidden_size": 4096,
+  "initializer_range": 0.02,
+  "intermediate_size": 14336,
+  "max_position_embeddings": 131072,
+  "mlp_bias": false,
+  "model_type": "llama",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 32,
+  "num_key_value_heads": 8,
+  "pretraining_tp": 1,
+  "rms_norm_eps": 1e-05,
+  "rope_scaling": {
+    "factor": 8.0,
+    "high_freq_factor": 4.0,
+    "low_freq_factor": 1.0,
+    "original_max_position_embeddings": 8192,
+    "rope_type": "llama3"
+  },
+  "rope_theta": 500000.0,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.51.3",
+  "use_cache": true,
+  "vocab_size": 128256
+}
+
+Offline mode: forcing local_files_only=True
+Offline mode: forcing local_files_only=True
+loading file tokenizer.json from cache at /mnt/data1/ruizhang/hf_cache/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/tokenizer.json
+loading file tokenizer.model from cache at None
+loading file added_tokens.json from cache at None
+loading file special_tokens_map.json from cache at /mnt/data1/ruizhang/hf_cache/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/special_tokens_map.json
+loading file tokenizer_config.json from cache at /mnt/data1/ruizhang/hf_cache/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/tokenizer_config.json
+loading file chat_template.jinja from cache at None
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Offline mode: forcing local_files_only=True
+Offline mode: forcing local_files_only=True
+Offline mode: forcing local_files_only=True
+loading weights file model.safetensors from cache at /mnt/data1/ruizhang/hf_cache/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/model.safetensors.index.json
+Instantiating LlamaForCausalLM model under default dtype torch.bfloat16.
+The model was loaded with use_flash_attention_2=True, which is deprecated and may be removed in a future release. Please use `attn_implementation="flash_attention_2"` instead.
+You are attempting to use Flash Attention 2.0 with a model not initialized on GPU. Make sure to move the model to GPU after initializing it on CPU with `model.to('cuda')`.
+Generate config GenerationConfig {
+  "bos_token_id": 128000,
+  "eos_token_id": 128001
+}
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 134.57it/s]
+All model checkpoint weights were used when initializing LlamaForCausalLM.
+
+All the weights of LlamaForCausalLM were initialized from the model checkpoint at meta-llama/Meta-Llama-3.1-8B.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use LlamaForCausalLM for predictions without further training.
+loading configuration file generation_config.json from cache at /mnt/data1/ruizhang/hf_cache/hub/models--meta-llama--Meta-Llama-3.1-8B/snapshots/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/generation_config.json
+Generate config GenerationConfig {
+  "bos_token_id": 128000,
+  "do_sample": true,
+  "eos_token_id": 128001,
+  "temperature": 0.6,
+  "top_p": 0.9
+}
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 136.82it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 133.03it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 136.55it/s]
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+The new lm_head weights will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+12/26/2026 05:37:06 - INFO - __main__ - Initializing LORA model...
+trainable params: 167,772,160 || all params: 8,198,098,944 || trainable%: 2.0465
+trainable params: 167,772,160 || all params: 8,198,098,944 || trainable%: 2.0465
+trainable params: 167,772,160 || all params: 8,198,098,944 || trainable%: 2.0465
+Tokenizing and reformatting instruction data (num_proc=16):   0%|          | 0/10000 [00:00<?, ? examples/s]Tokenizing and reformatting instruction data (num_proc=16):   1%|          | 54/10000 [00:00<02:00, 82.60 examples/s]Tokenizing and reformatting instruction data (num_proc=16):   1%|          | 91/10000 [00:00<01:14, 132.28 examples/s]Tokenizing and reformatting instruction data (num_proc=16):   2%|▏         | 204/10000 [00:00<00:29, 326.55 examples/s]Tokenizing and reformatting instruction data (num_proc=16):   5%|▍         | 498/10000 [00:00<00:10, 884.91 examples/s]Tokenizing and reformatting instruction data (num_proc=16):   9%|▉         | 901/10000 [00:01<00:05, 1592.07 examples/s]trainable params: 167,772,160 || all params: 8,198,098,944 || trainable%: 2.0465
+Tokenizing and reformatting instruction data (num_proc=16):  14%|█▎        | 1358/10000 [00:01<00:03, 2280.20 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  19%|█▉        | 1916/10000 [00:01<00:02, 3126.61 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  26%|██▌       | 2576/10000 [00:01<00:01, 3924.64 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  32%|███▏      | 3153/10000 [00:01<00:01, 4247.29 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  38%|███▊      | 3809/10000 [00:01<00:01, 4691.42 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  45%|████▌     | 4504/10000 [00:01<00:01, 5075.40 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  55%|█████▌    | 5543/10000 [00:01<00:00, 6413.00 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  63%|██████▎   | 6253/10000 [00:01<00:00, 6150.45 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  69%|██████▉   | 6896/10000 [00:02<00:00, 6187.20 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  75%|███████▌  | 7541/10000 [00:02<00:00, 6120.13 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  82%|████████▏ | 8185/10000 [00:02<00:00, 5933.40 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  88%|████████▊ | 8827/10000 [00:02<00:00, 5684.63 examples/s]Tokenizing and reformatting instruction data (num_proc=16):  94%|█████████▍| 9412/10000 [00:02<00:00, 5031.28 examples/s]Tokenizing and reformatting instruction data (num_proc=16): 100%|█████████▉| 9959/10000 [00:02<00:00, 3491.02 examples/s]Tokenizing and reformatting instruction data (num_proc=16): 100%|██████████| 10000/10000 [00:03<00:00, 3201.87 examples/s]
+Filter:   0%|          | 0/10000 [00:00<?, ? examples/s]Filter:  30%|███       | 3000/10000 [00:00<00:00, 26090.96 examples/s]Filter:  70%|███████   | 7000/10000 [00:00<00:00, 32446.25 examples/s]Filter: 100%|██████████| 10000/10000 [00:00<00:00, 32808.96 examples/s]
+12/26/2026 05:37:18 - INFO - __main__ - ***** Running training *****
+12/26/2026 05:37:18 - INFO - __main__ -   Num examples = 9993
+12/26/2026 05:37:18 - INFO - __main__ -   Num Epochs = 5
+12/26/2026 05:37:18 - INFO - __main__ -   Instantaneous batch size per device = 1
+12/26/2026 05:37:18 - INFO - __main__ -   Total train batch size (w. parallel, distributed & accumulation) = 128
+12/26/2026 05:37:18 - INFO - __main__ -   Gradient Accumulation steps = 32
+12/26/2026 05:37:18 - INFO - __main__ -   Total optimization steps = 395
+  0%|          | 0/395 [00:00<?, ?it/s]/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/transformers/data/data_collator.py:741: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at ../torch/csrc/utils/tensor_new.cpp:278.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/transformers/data/data_collator.py:741: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at ../torch/csrc/utils/tensor_new.cpp:278.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/transformers/data/data_collator.py:741: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at ../torch/csrc/utils/tensor_new.cpp:278.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/site-packages/transformers/data/data_collator.py:741: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at ../torch/csrc/utils/tensor_new.cpp:278.)
+  batch["labels"] = torch.tensor(batch["labels"], dtype=torch.int64)
+  0%|          | 1/395 [00:12<1:21:35, 12.43s/it]12/26/2026 05:37:31 - INFO - __main__ -   Step: 1, LR: 9.090909090909091e-06, Loss: 1.6401314735412598
+  1%|          | 2/395 [00:20<1:06:26, 10.14s/it]12/26/2026 05:37:42 - INFO - __main__ -   Step: 2, LR: 1.8181818181818182e-05, Loss: 1.7323408126831055
+  1%|          | 3/395 [00:32<1:09:25, 10.63s/it]12/26/2026 05:37:51 - INFO - __main__ -   Step: 3, LR: 2.7272727272727273e-05, Loss: 1.7316219806671143
+  1%|          | 4/395 [00:41<1:07:01, 10.28s/it]12/26/2026 05:38:00 - INFO - __main__ -   Step: 4, LR: 3.6363636363636364e-05, Loss: 1.4569506645202637
+  1%|▏         | 5/395 [00:50<1:03:06,  9.71s/it]12/26/2026 05:38:09 - INFO - __main__ -   Step: 5, LR: 4.545454545454546e-05, Loss: 1.8182613849639893
+  2%|▏         | 6/395 [00:58<59:55,  9.24s/it]  12/26/2026 05:38:18 - INFO - __main__ -   Step: 6, LR: 5.4545454545454546e-05, Loss: 1.5308630466461182
+  2%|▏         | 7/395 [01:08<1:00:49,  9.41s/it]12/26/2026 05:38:27 - INFO - __main__ -   Step: 7, LR: 6.363636363636364e-05, Loss: 1.535236120223999
+  2%|▏         | 8/395 [01:17<58:55,  9.14s/it]  12/26/2026 05:38:35 - INFO - __main__ -   Step: 8, LR: 7.272727272727273e-05, Loss: 1.679823398590088
+  2%|▏         | 9/395 [01:25<56:18,  8.75s/it]12/26/2026 05:38:45 - INFO - __main__ -   Step: 9, LR: 8.181818181818183e-05, Loss: 1.4739148616790771
+  3%|▎         | 10/395 [01:34<56:46,  8.85s/it]12/26/2026 05:38:54 - INFO - __main__ -   Step: 10, LR: 9.090909090909092e-05, Loss: 1.4772342443466187
+  3%|▎         | 11/395 [01:44<58:49,  9.19s/it]12/26/2026 05:39:03 - INFO - __main__ -   Step: 11, LR: 0.0001, Loss: 1.2119884490966797
+  3%|▎         | 12/395 [01:52<57:50,  9.06s/it]12/26/2026 05:39:11 - INFO - __main__ -   Step: 12, LR: 9.973958333333334e-05, Loss: 0.9894115924835205
+  3%|▎         | 13/395 [02:02<57:44,  9.07s/it]12/26/2026 05:39:20 - INFO - __main__ -   Step: 13, LR: 9.947916666666666e-05, Loss: 1.094028353691101
+  4%|▎         | 14/395 [02:10<56:18,  8.87s/it]12/26/2026 05:39:30 - INFO - __main__ -   Step: 14, LR: 9.921875000000001e-05, Loss: 1.1026896238327026
+  4%|▍         | 15/395 [02:21<1:01:00,  9.63s/it]12/26/2026 05:39:40 - INFO - __main__ -   Step: 15, LR: 9.895833333333334e-05, Loss: 1.1731338500976562
+  4%|▍         | 16/395 [02:30<58:02,  9.19s/it]  12/26/2026 05:39:50 - INFO - __main__ -   Step: 16, LR: 9.869791666666667e-05, Loss: 1.2111656665802002
+  4%|▍         | 17/395 [02:39<58:48,  9.34s/it]12/26/2026 05:39:59 - INFO - __main__ -   Step: 17, LR: 9.84375e-05, Loss: 1.1109075546264648
+  5%|▍         | 18/395 [02:49<58:37,  9.33s/it]12/26/2026 05:40:07 - INFO - __main__ -   Step: 18, LR: 9.817708333333334e-05, Loss: 1.0970820188522339
+  5%|▍         | 19/395 [02:57<56:20,  8.99s/it]12/26/2026 05:40:16 - INFO - __main__ -   Step: 19, LR: 9.791666666666667e-05, Loss: 1.0937721729278564
+  5%|▌         | 20/395 [03:06<55:54,  8.95s/it]12/26/2026 05:40:24 - INFO - __main__ -   Step: 20, LR: 9.765625e-05, Loss: 1.2326679229736328
+  5%|▌         | 21/395 [03:14<55:27,  8.90s/it]12/26/2026 05:40:33 - INFO - __main__ -   Step: 21, LR: 9.739583333333334e-05, Loss: 1.150993824005127
+  6%|▌         | 22/395 [03:24<56:12,  9.04s/it]12/26/2026 05:40:42 - INFO - __main__ -   Step: 22, LR: 9.713541666666666e-05, Loss: 1.0846607685089111
+  6%|▌         | 23/395 [03:32<55:24,  8.94s/it]12/26/2026 05:40:51 - INFO - __main__ -   Step: 23, LR: 9.687500000000001e-05, Loss: 1.0900777578353882
+  6%|▌         | 24/395 [03:41<54:06,  8.75s/it]12/26/2026 05:41:00 - INFO - __main__ -   Step: 24, LR: 9.661458333333335e-05, Loss: 1.0645041465759277
+  6%|▋         | 25/395 [03:51<56:44,  9.20s/it]12/26/2026 05:41:10 - INFO - __main__ -   Step: 25, LR: 9.635416666666667e-05, Loss: 1.0464426279067993
+  7%|▋         | 26/395 [04:00<56:54,  9.25s/it]12/26/2026 05:41:19 - INFO - __main__ -   Step: 26, LR: 9.609375e-05, Loss: 1.1902525424957275
+  7%|▋         | 27/395 [04:10<56:44,  9.25s/it]12/26/2026 05:41:28 - INFO - __main__ -   Step: 27, LR: 9.583333333333334e-05, Loss: 1.1244628429412842
+  7%|▋         | 28/395 [04:18<55:49,  9.13s/it]12/26/2026 05:41:38 - INFO - __main__ -   Step: 28, LR: 9.557291666666667e-05, Loss: 1.2048825025558472
+  7%|▋         | 29/395 [04:29<58:35,  9.60s/it]12/26/2026 05:41:48 - INFO - __main__ -   Step: 29, LR: 9.53125e-05, Loss: 1.0057495832443237
+  8%|▊         | 30/395 [04:37<55:49,  9.18s/it]12/26/2026 05:41:57 - INFO - __main__ -   Step: 30, LR: 9.505208333333334e-05, Loss: 1.1462624073028564
+  8%|▊         | 31/395 [04:48<58:29,  9.64s/it]12/26/2026 05:42:07 - INFO - __main__ -   Step: 31, LR: 9.479166666666666e-05, Loss: 1.1594278812408447
+  8%|▊         | 32/395 [04:56<55:53,  9.24s/it]12/26/2026 05:42:16 - INFO - __main__ -   Step: 32, LR: 9.453125000000001e-05, Loss: 1.056827187538147
+  8%|▊         | 33/395 [05:06<55:49,  9.25s/it]12/26/2026 05:42:25 - INFO - __main__ -   Step: 33, LR: 9.427083333333335e-05, Loss: 1.1828426122665405
+  9%|▊         | 34/395 [05:15<55:04,  9.15s/it]12/26/2026 05:42:34 - INFO - __main__ -   Step: 34, LR: 9.401041666666667e-05, Loss: 1.122274398803711
+  9%|▉         | 35/395 [05:24<55:20,  9.22s/it]12/26/2026 05:42:44 - INFO - __main__ -   Step: 35, LR: 9.375e-05, Loss: 0.997806191444397
+  9%|▉         | 36/395 [05:33<55:42,  9.31s/it]12/26/2026 05:42:53 - INFO - __main__ -   Step: 36, LR: 9.348958333333334e-05, Loss: 1.103060007095337
+  9%|▉         | 37/395 [05:43<55:18,  9.27s/it]12/26/2026 05:43:02 - INFO - __main__ -   Step: 37, LR: 9.322916666666667e-05, Loss: 1.0571527481079102
+ 10%|▉         | 38/395 [05:52<55:09,  9.27s/it]12/26/2026 05:43:11 - INFO - __main__ -   Step: 38, LR: 9.296875e-05, Loss: 0.9813343286514282
+ 10%|▉         | 39/395 [06:01<54:44,  9.23s/it]12/26/2026 05:43:20 - INFO - __main__ -   Step: 39, LR: 9.270833333333334e-05, Loss: 1.0540140867233276
+ 10%|█         | 40/395 [06:11<55:34,  9.39s/it]12/26/2026 05:43:29 - INFO - __main__ -   Step: 40, LR: 9.244791666666666e-05, Loss: 1.0806145668029785
+ 10%|█         | 41/395 [06:20<54:58,  9.32s/it]12/26/2026 05:43:39 - INFO - __main__ -   Step: 41, LR: 9.21875e-05, Loss: 1.0986402034759521
+ 11%|█         | 42/395 [06:30<55:39,  9.46s/it]12/26/2026 05:43:48 - INFO - __main__ -   Step: 42, LR: 9.192708333333335e-05, Loss: 1.080245018005371
+ 11%|█         | 43/395 [06:39<54:42,  9.32s/it]12/26/2026 05:43:58 - INFO - __main__ -   Step: 43, LR: 9.166666666666667e-05, Loss: 1.1491459608078003
+ 11%|█         | 44/395 [06:47<53:00,  9.06s/it]12/26/2026 05:44:06 - INFO - __main__ -   Step: 44, LR: 9.140625e-05, Loss: 1.1118959188461304
+ 11%|█▏        | 45/395 [06:56<52:27,  8.99s/it]12/26/2026 05:44:15 - INFO - __main__ -   Step: 45, LR: 9.114583333333334e-05, Loss: 0.9459607601165771
+ 12%|█▏        | 46/395 [07:04<51:14,  8.81s/it]12/26/2026 05:44:23 - INFO - __main__ -   Step: 46, LR: 9.088541666666667e-05, Loss: 1.0360233783721924
+ 12%|█▏        | 47/395 [07:13<50:49,  8.76s/it]12/26/2026 05:44:32 - INFO - __main__ -   Step: 47, LR: 9.062500000000001e-05, Loss: 1.0485635995864868
+ 12%|█▏        | 48/395 [07:22<50:16,  8.69s/it]12/26/2026 05:44:41 - INFO - __main__ -   Step: 48, LR: 9.036458333333334e-05, Loss: 1.082517147064209
+ 12%|█▏        | 49/395 [07:31<51:30,  8.93s/it]12/26/2026 05:44:51 - INFO - __main__ -   Step: 49, LR: 9.010416666666666e-05, Loss: 1.050003170967102
+ 13%|█▎        | 50/395 [07:40<52:07,  9.07s/it]12/26/2026 05:44:59 - INFO - __main__ -   Step: 50, LR: 8.984375e-05, Loss: 1.1150363683700562
+ 13%|█▎        | 51/395 [07:50<51:58,  9.07s/it]12/26/2026 05:45:08 - INFO - __main__ -   Step: 51, LR: 8.958333333333335e-05, Loss: 1.0921369791030884
+ 13%|█▎        | 52/395 [07:57<49:56,  8.74s/it]12/26/2026 05:45:18 - INFO - __main__ -   Step: 52, LR: 8.932291666666667e-05, Loss: 1.0016257762908936
+ 13%|█▎        | 53/395 [08:07<51:50,  9.09s/it]12/26/2026 05:45:26 - INFO - __main__ -   Step: 53, LR: 8.90625e-05, Loss: 1.0377182960510254
+ 14%|█▎        | 54/395 [08:17<53:04,  9.34s/it]12/26/2026 05:45:36 - INFO - __main__ -   Step: 54, LR: 8.880208333333334e-05, Loss: 1.0078500509262085
+ 14%|█▍        | 55/395 [08:26<51:48,  9.14s/it]12/26/2026 05:45:45 - INFO - __main__ -   Step: 55, LR: 8.854166666666667e-05, Loss: 1.070087194442749
+ 14%|█▍        | 56/395 [08:34<50:06,  8.87s/it]12/26/2026 05:45:54 - INFO - __main__ -   Step: 56, LR: 8.828125000000001e-05, Loss: 0.972258985042572
+ 14%|█▍        | 57/395 [08:44<50:51,  9.03s/it]12/26/2026 05:46:03 - INFO - __main__ -   Step: 57, LR: 8.802083333333334e-05, Loss: 1.04568612575531
+ 15%|█▍        | 58/395 [08:53<51:38,  9.19s/it]12/26/2026 05:46:12 - INFO - __main__ -   Step: 58, LR: 8.776041666666666e-05, Loss: 0.9748634696006775
+ 15%|█▍        | 59/395 [09:02<51:23,  9.18s/it]12/26/2026 05:46:21 - INFO - __main__ -   Step: 59, LR: 8.75e-05, Loss: 0.9693090915679932
+ 15%|█▌        | 60/395 [09:11<50:15,  9.00s/it]12/26/2026 05:46:31 - INFO - __main__ -   Step: 60, LR: 8.723958333333335e-05, Loss: 1.0910470485687256
+ 15%|█▌        | 61/395 [09:21<51:06,  9.18s/it]12/26/2026 05:46:40 - INFO - __main__ -   Step: 61, LR: 8.697916666666667e-05, Loss: 1.0075684785842896
+ 16%|█▌        | 62/395 [09:29<49:56,  9.00s/it]12/26/2026 05:46:49 - INFO - __main__ -   Step: 62, LR: 8.671875e-05, Loss: 0.9084843993186951
+ 16%|█▌        | 63/395 [09:39<51:50,  9.37s/it]12/26/2026 05:46:58 - INFO - __main__ -   Step: 63, LR: 8.645833333333334e-05, Loss: 1.0677776336669922
+ 16%|█▌        | 64/395 [09:48<50:57,  9.24s/it]12/26/2026 05:47:07 - INFO - __main__ -   Step: 64, LR: 8.619791666666667e-05, Loss: 0.9917118549346924
+ 16%|█▋        | 65/395 [09:58<51:59,  9.45s/it]12/26/2026 05:47:17 - INFO - __main__ -   Step: 65, LR: 8.593750000000001e-05, Loss: 0.9387333989143372
+ 17%|█▋        | 66/395 [10:07<50:59,  9.30s/it]12/26/2026 05:47:26 - INFO - __main__ -   Step: 66, LR: 8.567708333333334e-05, Loss: 0.9250103235244751
+ 17%|█▋        | 67/395 [10:17<51:00,  9.33s/it]12/26/2026 05:47:35 - INFO - __main__ -   Step: 67, LR: 8.541666666666666e-05, Loss: 1.1031622886657715
+ 17%|█▋        | 68/395 [10:25<49:11,  9.03s/it]12/26/2026 05:47:44 - INFO - __main__ -   Step: 68, LR: 8.515625e-05, Loss: 1.0160526037216187
+ 17%|█▋        | 69/395 [10:34<48:28,  8.92s/it]12/26/2026 05:47:53 - INFO - __main__ -   Step: 69, LR: 8.489583333333333e-05, Loss: 1.1433050632476807
+ 18%|█▊        | 70/395 [10:43<49:22,  9.12s/it]12/26/2026 05:48:02 - INFO - __main__ -   Step: 70, LR: 8.463541666666667e-05, Loss: 1.1099079847335815
+ 18%|█▊        | 71/395 [10:52<48:46,  9.03s/it]12/26/2026 05:48:11 - INFO - __main__ -   Step: 71, LR: 8.4375e-05, Loss: 0.9215303063392639
+ 18%|█▊        | 72/395 [11:00<47:22,  8.80s/it]12/26/2026 05:48:20 - INFO - __main__ -   Step: 72, LR: 8.411458333333334e-05, Loss: 1.0486721992492676
+ 18%|█▊        | 73/395 [11:10<49:10,  9.16s/it]12/26/2026 05:48:29 - INFO - __main__ -   Step: 73, LR: 8.385416666666666e-05, Loss: 0.9980624318122864
+ 19%|█▊        | 74/395 [11:19<48:15,  9.02s/it]12/26/2026 05:48:38 - INFO - __main__ -   Step: 74, LR: 8.359375000000001e-05, Loss: 1.0537821054458618
+ 19%|█▉        | 75/395 [11:27<46:40,  8.75s/it]12/26/2026 05:48:46 - INFO - __main__ -   Step: 75, LR: 8.333333333333334e-05, Loss: 1.0763957500457764
+ 19%|█▉        | 76/395 [11:36<46:57,  8.83s/it]12/26/2026 05:48:55 - INFO - __main__ -   Step: 76, LR: 8.307291666666667e-05, Loss: 1.0539536476135254
+ 19%|█▉        | 77/395 [11:45<46:34,  8.79s/it]12/26/2026 05:49:04 - INFO - __main__ -   Step: 77, LR: 8.28125e-05, Loss: 0.9507152438163757
+ 20%|█▉        | 78/395 [11:53<46:10,  8.74s/it]12/26/2026 05:49:13 - INFO - __main__ -   Step: 78, LR: 8.255208333333334e-05, Loss: 0.9901726841926575
+ 20%|██        | 79/395 [11:56<35:40,  6.77s/it]12/26/2026 05:49:14 - INFO - __main__ -   Step: 79, LR: 8.229166666666667e-05, Loss: 0.8664072354634603
+ 20%|██        | 80/395 [12:04<37:20,  7.11s/it]12/26/2026 05:49:24 - INFO - __main__ -   Step: 80, LR: 8.203125e-05, Loss: 1.1409670114517212
+ 21%|██        | 81/395 [12:14<41:50,  8.00s/it]12/26/2026 05:49:32 - INFO - __main__ -   Step: 81, LR: 8.177083333333334e-05, Loss: 0.990077018737793
+ 21%|██        | 82/395 [12:23<43:15,  8.29s/it]12/26/2026 05:49:41 - INFO - __main__ -   Step: 82, LR: 8.151041666666666e-05, Loss: 1.080839991569519
+ 21%|██        | 83/395 [12:31<42:35,  8.19s/it]12/26/2026 05:49:50 - INFO - __main__ -   Step: 83, LR: 8.125000000000001e-05, Loss: 0.9820245504379272
+ 21%|██▏       | 84/395 [12:40<45:06,  8.70s/it]12/26/2026 05:50:00 - INFO - __main__ -   Step: 84, LR: 8.098958333333334e-05, Loss: 0.9234921336174011
+ 22%|██▏       | 85/395 [12:49<45:17,  8.77s/it]12/26/2026 05:50:08 - INFO - __main__ -   Step: 85, LR: 8.072916666666667e-05, Loss: 0.9229134321212769
+ 22%|██▏       | 86/395 [12:58<45:14,  8.78s/it]12/26/2026 05:50:17 - INFO - __main__ -   Step: 86, LR: 8.046875e-05, Loss: 0.9688239097595215
+ 22%|██▏       | 87/395 [13:08<46:27,  9.05s/it]12/26/2026 05:50:26 - INFO - __main__ -   Step: 87, LR: 8.020833333333334e-05, Loss: 0.8911623358726501
+ 22%|██▏       | 88/395 [13:16<44:49,  8.76s/it]12/26/2026 05:50:36 - INFO - __main__ -   Step: 88, LR: 7.994791666666667e-05, Loss: 1.0452311038970947
+ 23%|██▎       | 89/395 [13:26<46:47,  9.18s/it]12/26/2026 05:50:45 - INFO - __main__ -   Step: 89, LR: 7.96875e-05, Loss: 1.0081989765167236
+ 23%|██▎       | 90/395 [13:34<45:28,  8.95s/it]12/26/2026 05:50:54 - INFO - __main__ -   Step: 90, LR: 7.942708333333334e-05, Loss: 1.0152525901794434
+ 23%|██▎       | 91/395 [13:43<45:25,  8.97s/it]12/26/2026 05:51:03 - INFO - __main__ -   Step: 91, LR: 7.916666666666666e-05, Loss: 1.04036283493042
+ 23%|██▎       | 92/395 [13:53<45:48,  9.07s/it]12/26/2026 05:51:12 - INFO - __main__ -   Step: 92, LR: 7.890625000000001e-05, Loss: 1.1251142024993896
+ 24%|██▎       | 93/395 [14:02<45:40,  9.08s/it]12/26/2026 05:51:20 - INFO - __main__ -   Step: 93, LR: 7.864583333333335e-05, Loss: 0.93091881275177
+ 24%|██▍       | 94/395 [14:10<44:37,  8.90s/it]12/26/2026 05:51:30 - INFO - __main__ -   Step: 94, LR: 7.838541666666667e-05, Loss: 1.0417916774749756
+ 24%|██▍       | 95/395 [14:19<44:52,  8.98s/it]12/26/2026 05:51:40 - INFO - __main__ -   Step: 95, LR: 7.8125e-05, Loss: 0.9593677520751953
+ 24%|██▍       | 96/395 [14:29<46:01,  9.24s/it]12/26/2026 05:51:49 - INFO - __main__ -   Step: 96, LR: 7.786458333333334e-05, Loss: 0.9921486377716064
+ 25%|██▍       | 97/395 [14:39<46:56,  9.45s/it]12/26/2026 05:51:58 - INFO - __main__ -   Step: 97, LR: 7.760416666666667e-05, Loss: 0.9619114398956299
+ 25%|██▍       | 98/395 [14:47<44:34,  9.00s/it]12/26/2026 05:52:07 - INFO - __main__ -   Step: 98, LR: 7.734375e-05, Loss: 1.0331374406814575
+ 25%|██▌       | 99/395 [14:57<45:09,  9.15s/it]12/26/2026 05:52:15 - INFO - __main__ -   Step: 99, LR: 7.708333333333334e-05, Loss: 0.8410935997962952
+ 25%|██▌       | 100/395 [15:05<44:11,  8.99s/it]12/26/2026 05:52:24 - INFO - __main__ -   Step: 100, LR: 7.682291666666666e-05, Loss: 1.0329819917678833
+ 26%|██▌       | 101/395 [15:15<44:24,  9.06s/it]12/26/2026 05:52:34 - INFO - __main__ -   Step: 101, LR: 7.65625e-05, Loss: 1.0565677881240845
+ 26%|██▌       | 102/395 [15:23<43:22,  8.88s/it]12/26/2026 05:52:43 - INFO - __main__ -   Step: 102, LR: 7.630208333333335e-05, Loss: 1.0375065803527832
+ 26%|██▌       | 103/395 [15:34<46:24,  9.54s/it]12/26/2026 05:52:53 - INFO - __main__ -   Step: 103, LR: 7.604166666666667e-05, Loss: 1.0117942094802856
+ 26%|██▋       | 104/395 [15:43<44:45,  9.23s/it]12/26/2026 05:53:01 - INFO - __main__ -   Step: 104, LR: 7.578125e-05, Loss: 1.0387318134307861
+ 27%|██▋       | 105/395 [15:51<43:37,  9.03s/it]12/26/2026 05:53:10 - INFO - __main__ -   Step: 105, LR: 7.552083333333334e-05, Loss: 0.9617844820022583
+ 27%|██▋       | 106/395 [16:00<42:34,  8.84s/it]12/26/2026 05:53:19 - INFO - __main__ -   Step: 106, LR: 7.526041666666667e-05, Loss: 0.9784638285636902
+ 27%|██▋       | 107/395 [16:10<44:01,  9.17s/it]12/26/2026 05:53:28 - INFO - __main__ -   Step: 107, LR: 7.500000000000001e-05, Loss: 0.9293093085289001
+ 27%|██▋       | 108/395 [16:18<43:05,  9.01s/it]12/26/2026 05:53:37 - INFO - __main__ -   Step: 108, LR: 7.473958333333334e-05, Loss: 0.8715676069259644
+ 28%|██▊       | 109/395 [16:27<42:13,  8.86s/it]12/26/2026 05:53:46 - INFO - __main__ -   Step: 109, LR: 7.447916666666666e-05, Loss: 0.9269779920578003
+ 28%|██▊       | 110/395 [16:37<43:35,  9.18s/it]12/26/2026 05:53:56 - INFO - __main__ -   Step: 110, LR: 7.421875e-05, Loss: 0.9744101762771606
+ 28%|██▊       | 111/395 [16:45<42:44,  9.03s/it]12/26/2026 05:54:04 - INFO - __main__ -   Step: 111, LR: 7.395833333333335e-05, Loss: 0.9604039192199707
+ 28%|██▊       | 112/395 [16:54<42:25,  8.99s/it]12/26/2026 05:54:13 - INFO - __main__ -   Step: 112, LR: 7.369791666666667e-05, Loss: 1.0076569318771362
+ 29%|██▊       | 113/395 [17:03<41:37,  8.85s/it]12/26/2026 05:54:22 - INFO - __main__ -   Step: 113, LR: 7.34375e-05, Loss: 1.0212082862854004
+ 29%|██▉       | 114/395 [17:12<41:23,  8.84s/it]12/26/2026 05:54:30 - INFO - __main__ -   Step: 114, LR: 7.317708333333334e-05, Loss: 0.9351614713668823
+ 29%|██▉       | 115/395 [17:20<40:57,  8.78s/it]12/26/2026 05:54:39 - INFO - __main__ -   Step: 115, LR: 7.291666666666667e-05, Loss: 0.9802449345588684
+ 29%|██▉       | 116/395 [17:28<40:09,  8.64s/it]12/26/2026 05:54:47 - INFO - __main__ -   Step: 116, LR: 7.265625000000001e-05, Loss: 0.9780474901199341
+ 30%|██▉       | 117/395 [17:37<40:10,  8.67s/it]12/26/2026 05:54:56 - INFO - __main__ -   Step: 117, LR: 7.239583333333334e-05, Loss: 0.947565495967865
+ 30%|██▉       | 118/395 [17:46<39:58,  8.66s/it]12/26/2026 05:55:06 - INFO - __main__ -   Step: 118, LR: 7.213541666666666e-05, Loss: 1.0233699083328247
+ 30%|███       | 119/395 [17:55<40:54,  8.89s/it]12/26/2026 05:55:14 - INFO - __main__ -   Step: 119, LR: 7.1875e-05, Loss: 0.9699915647506714
+ 30%|███       | 120/395 [18:04<40:25,  8.82s/it]12/26/2026 05:55:23 - INFO - __main__ -   Step: 120, LR: 7.161458333333333e-05, Loss: 0.8832436800003052
+ 31%|███       | 121/395 [18:13<40:57,  8.97s/it]12/26/2026 05:55:32 - INFO - __main__ -   Step: 121, LR: 7.135416666666667e-05, Loss: 0.9207932949066162
+ 31%|███       | 122/395 [18:24<42:49,  9.41s/it]12/26/2026 05:55:42 - INFO - __main__ -   Step: 122, LR: 7.109375e-05, Loss: 0.9354875683784485
+ 31%|███       | 123/395 [18:32<41:02,  9.05s/it]12/26/2026 05:55:51 - INFO - __main__ -   Step: 123, LR: 7.083333333333334e-05, Loss: 0.839918851852417
+ 31%|███▏      | 124/395 [18:40<39:41,  8.79s/it]12/26/2026 05:56:00 - INFO - __main__ -   Step: 124, LR: 7.057291666666666e-05, Loss: 0.9991645812988281
+ 32%|███▏      | 125/395 [18:51<42:47,  9.51s/it]12/26/2026 05:56:10 - INFO - __main__ -   Step: 125, LR: 7.031250000000001e-05, Loss: 0.8777095675468445
+ 32%|███▏      | 126/395 [19:00<41:53,  9.34s/it]12/26/2026 05:56:19 - INFO - __main__ -   Step: 126, LR: 7.005208333333334e-05, Loss: 1.0732097625732422
+ 32%|███▏      | 127/395 [19:09<40:37,  9.10s/it]12/26/2026 05:56:28 - INFO - __main__ -   Step: 127, LR: 6.979166666666666e-05, Loss: 0.9062976837158203
+ 32%|███▏      | 128/395 [19:17<39:58,  8.98s/it]12/26/2026 05:56:37 - INFO - __main__ -   Step: 128, LR: 6.953125e-05, Loss: 0.9051367044448853
+ 33%|███▎      | 129/395 [19:26<39:48,  8.98s/it]12/26/2026 05:56:46 - INFO - __main__ -   Step: 129, LR: 6.927083333333333e-05, Loss: 1.144026279449463
+ 33%|███▎      | 130/395 [19:35<39:03,  8.85s/it]12/26/2026 05:56:55 - INFO - __main__ -   Step: 130, LR: 6.901041666666667e-05, Loss: 0.9526602625846863
+ 33%|███▎      | 131/395 [19:44<39:31,  8.98s/it]12/26/2026 05:57:05 - INFO - __main__ -   Step: 131, LR: 6.875e-05, Loss: 0.8970046043395996
+ 33%|███▎      | 132/395 [19:55<41:37,  9.49s/it]12/26/2026 05:57:14 - INFO - __main__ -   Step: 132, LR: 6.848958333333334e-05, Loss: 0.9626455903053284
+ 34%|███▎      | 133/395 [20:04<40:57,  9.38s/it]12/26/2026 05:57:23 - INFO - __main__ -   Step: 133, LR: 6.822916666666666e-05, Loss: 1.0775758028030396
+ 34%|███▍      | 134/395 [20:13<40:04,  9.21s/it]12/26/2026 05:57:32 - INFO - __main__ -   Step: 134, LR: 6.796875000000001e-05, Loss: 0.957036018371582
+ 34%|███▍      | 135/395 [20:22<40:08,  9.26s/it]12/26/2026 05:57:42 - INFO - __main__ -   Step: 135, LR: 6.770833333333334e-05, Loss: 1.0127991437911987
+ 34%|███▍      | 136/395 [20:33<41:15,  9.56s/it]12/26/2026 05:57:51 - INFO - __main__ -   Step: 136, LR: 6.744791666666667e-05, Loss: 0.9587482810020447
+ 35%|███▍      | 137/395 [20:41<40:07,  9.33s/it]12/26/2026 05:58:00 - INFO - __main__ -   Step: 137, LR: 6.71875e-05, Loss: 1.0032401084899902
+ 35%|███▍      | 138/395 [20:50<38:42,  9.04s/it]12/26/2026 05:58:09 - INFO - __main__ -   Step: 138, LR: 6.692708333333333e-05, Loss: 0.8699375987052917
+ 35%|███▌      | 139/395 [20:58<37:33,  8.80s/it]12/26/2026 05:58:18 - INFO - __main__ -   Step: 139, LR: 6.666666666666667e-05, Loss: 1.063308835029602
+ 35%|███▌      | 140/395 [21:08<39:37,  9.33s/it]12/26/2026 05:58:27 - INFO - __main__ -   Step: 140, LR: 6.640625e-05, Loss: 0.891706645488739
+ 36%|███▌      | 141/395 [21:18<39:13,  9.26s/it]12/26/2026 05:58:36 - INFO - __main__ -   Step: 141, LR: 6.614583333333334e-05, Loss: 0.8668813705444336
+ 36%|███▌      | 142/395 [21:26<37:58,  9.01s/it]12/26/2026 05:58:45 - INFO - __main__ -   Step: 142, LR: 6.588541666666666e-05, Loss: 0.8385328054428101
+ 36%|███▌      | 143/395 [21:35<37:16,  8.87s/it]12/26/2026 05:58:53 - INFO - __main__ -   Step: 143, LR: 6.562500000000001e-05, Loss: 0.8868507146835327
+ 36%|███▋      | 144/395 [21:45<38:37,  9.23s/it]12/26/2026 05:59:03 - INFO - __main__ -   Step: 144, LR: 6.536458333333334e-05, Loss: 0.9430879354476929
+ 37%|███▋      | 145/395 [21:53<37:08,  8.92s/it]12/26/2026 05:59:13 - INFO - __main__ -   Step: 145, LR: 6.510416666666667e-05, Loss: 0.8743190765380859
+ 37%|███▋      | 146/395 [22:03<38:54,  9.38s/it]12/26/2026 05:59:22 - INFO - __main__ -   Step: 146, LR: 6.484375e-05, Loss: 1.0088891983032227
+ 37%|███▋      | 147/395 [22:12<38:01,  9.20s/it]12/26/2026 05:59:31 - INFO - __main__ -   Step: 147, LR: 6.458333333333334e-05, Loss: 1.087911605834961
+ 37%|███▋      | 148/395 [22:20<36:18,  8.82s/it]12/26/2026 05:59:41 - INFO - __main__ -   Step: 148, LR: 6.432291666666667e-05, Loss: 1.010636806488037
+ 38%|███▊      | 149/395 [22:31<38:46,  9.46s/it]12/26/2026 05:59:50 - INFO - __main__ -   Step: 149, LR: 6.40625e-05, Loss: 0.8814958333969116
+ 38%|███▊      | 150/395 [22:40<37:48,  9.26s/it]12/26/2026 05:59:58 - INFO - __main__ -   Step: 150, LR: 6.380208333333334e-05, Loss: 0.8247106671333313
+ 38%|███▊      | 151/395 [22:48<36:50,  9.06s/it]12/26/2026 06:00:07 - INFO - __main__ -   Step: 151, LR: 6.354166666666666e-05, Loss: 0.9500670433044434
+ 38%|███▊      | 152/395 [22:57<36:10,  8.93s/it]12/26/2026 06:00:16 - INFO - __main__ -   Step: 152, LR: 6.328125e-05, Loss: 0.9148378968238831
+ 39%|███▊      | 153/395 [23:06<36:45,  9.11s/it]12/26/2026 06:00:26 - INFO - __main__ -   Step: 153, LR: 6.302083333333335e-05, Loss: 0.8141143918037415
+ 39%|███▉      | 154/395 [23:17<38:02,  9.47s/it]12/26/2026 06:00:35 - INFO - __main__ -   Step: 154, LR: 6.276041666666667e-05, Loss: 0.9304651021957397
+ 39%|███▉      | 155/395 [23:26<37:08,  9.28s/it]12/26/2026 06:00:44 - INFO - __main__ -   Step: 155, LR: 6.25e-05, Loss: 0.8322188854217529
+ 39%|███▉      | 156/395 [23:34<36:09,  9.08s/it]12/26/2026 06:00:53 - INFO - __main__ -   Step: 156, LR: 6.223958333333334e-05, Loss: 1.0494623184204102
+ 40%|███▉      | 157/395 [23:43<35:26,  8.94s/it]12/26/2026 06:01:02 - INFO - __main__ -   Step: 157, LR: 6.197916666666667e-05, Loss: 0.8951194286346436
+ 40%|████      | 158/395 [23:44<26:00,  6.58s/it]12/26/2026 06:01:03 - INFO - __main__ -   Step: 158, LR: 6.171875e-05, Loss: 1.021932045618693
+ 40%|████      | 159/395 [23:53<29:06,  7.40s/it]12/26/2026 06:01:12 - INFO - __main__ -   Step: 159, LR: 6.145833333333334e-05, Loss: 0.9069174528121948
+ 41%|████      | 160/395 [24:01<29:24,  7.51s/it]12/26/2026 06:01:21 - INFO - __main__ -   Step: 160, LR: 6.119791666666666e-05, Loss: 0.9371373057365417
+ 41%|████      | 161/395 [24:11<32:00,  8.21s/it]12/26/2026 06:01:30 - INFO - __main__ -   Step: 161, LR: 6.0937500000000004e-05, Loss: 0.9584878087043762
+ 41%|████      | 162/395 [24:20<32:26,  8.35s/it]12/26/2026 06:01:40 - INFO - __main__ -   Step: 162, LR: 6.067708333333334e-05, Loss: 0.9001892805099487
+ 41%|████▏     | 163/395 [24:30<34:33,  8.94s/it]12/26/2026 06:01:48 - INFO - __main__ -   Step: 163, LR: 6.041666666666667e-05, Loss: 0.858551025390625
+ 42%|████▏     | 164/395 [24:39<34:34,  8.98s/it]12/26/2026 06:01:58 - INFO - __main__ -   Step: 164, LR: 6.015625e-05, Loss: 0.8664785623550415
+ 42%|████▏     | 165/395 [24:49<35:40,  9.31s/it]12/26/2026 06:02:08 - INFO - __main__ -   Step: 165, LR: 5.989583333333334e-05, Loss: 0.8994492292404175
+ 42%|████▏     | 166/395 [24:57<34:02,  8.92s/it]12/26/2026 06:02:16 - INFO - __main__ -   Step: 166, LR: 5.9635416666666665e-05, Loss: 0.9629700183868408
+ 42%|████▏     | 167/395 [25:06<33:55,  8.93s/it]12/26/2026 06:02:25 - INFO - __main__ -   Step: 167, LR: 5.9375e-05, Loss: 0.9261002540588379
+ 43%|████▎     | 168/395 [25:15<33:45,  8.92s/it]12/26/2026 06:02:34 - INFO - __main__ -   Step: 168, LR: 5.911458333333334e-05, Loss: 0.9775009155273438
+ 43%|████▎     | 169/395 [25:24<34:11,  9.08s/it]12/26/2026 06:02:43 - INFO - __main__ -   Step: 169, LR: 5.885416666666666e-05, Loss: 0.8281245231628418
+ 43%|████▎     | 170/395 [25:33<33:26,  8.92s/it]12/26/2026 06:02:51 - INFO - __main__ -   Step: 170, LR: 5.8593750000000005e-05, Loss: 0.9200664758682251
+ 43%|████▎     | 171/395 [25:41<32:44,  8.77s/it]12/26/2026 06:03:00 - INFO - __main__ -   Step: 171, LR: 5.833333333333334e-05, Loss: 0.8825476169586182
+ 44%|████▎     | 172/395 [25:50<32:13,  8.67s/it]12/26/2026 06:03:09 - INFO - __main__ -   Step: 172, LR: 5.807291666666667e-05, Loss: 0.9107884168624878
+ 44%|████▍     | 173/395 [25:59<32:29,  8.78s/it]12/26/2026 06:03:18 - INFO - __main__ -   Step: 173, LR: 5.78125e-05, Loss: 0.916576623916626
+ 44%|████▍     | 174/395 [26:08<32:42,  8.88s/it]12/26/2026 06:03:26 - INFO - __main__ -   Step: 174, LR: 5.755208333333334e-05, Loss: 0.7961117625236511
+ 44%|████▍     | 175/395 [26:16<31:50,  8.69s/it]12/26/2026 06:03:36 - INFO - __main__ -   Step: 175, LR: 5.7291666666666666e-05, Loss: 0.7977471351623535
+ 45%|████▍     | 176/395 [26:27<33:50,  9.27s/it]12/26/2026 06:03:45 - INFO - __main__ -   Step: 176, LR: 5.703125e-05, Loss: 0.891433596611023
+ 45%|████▍     | 177/395 [26:35<32:38,  8.98s/it]12/26/2026 06:03:54 - INFO - __main__ -   Step: 177, LR: 5.677083333333334e-05, Loss: 0.8525087833404541
+ 45%|████▌     | 178/395 [26:44<32:21,  8.95s/it]12/26/2026 06:04:03 - INFO - __main__ -   Step: 178, LR: 5.6510416666666664e-05, Loss: 1.0774712562561035
+ 45%|████▌     | 179/395 [26:53<31:52,  8.85s/it]12/26/2026 06:04:11 - INFO - __main__ -   Step: 179, LR: 5.6250000000000005e-05, Loss: 0.8945314288139343
+ 46%|████▌     | 180/395 [27:01<31:00,  8.65s/it]12/26/2026 06:04:20 - INFO - __main__ -   Step: 180, LR: 5.598958333333334e-05, Loss: 0.8448371291160583
+ 46%|████▌     | 181/395 [27:09<30:44,  8.62s/it]12/26/2026 06:04:29 - INFO - __main__ -   Step: 181, LR: 5.572916666666667e-05, Loss: 0.8114963173866272
+ 46%|████▌     | 182/395 [27:19<31:38,  8.91s/it]12/26/2026 06:04:38 - INFO - __main__ -   Step: 182, LR: 5.546875e-05, Loss: 0.8705576658248901
+ 46%|████▋     | 183/395 [27:29<33:02,  9.35s/it]12/26/2026 06:04:48 - INFO - __main__ -   Step: 183, LR: 5.520833333333334e-05, Loss: 0.8920170664787292
+ 47%|████▋     | 184/395 [27:38<32:23,  9.21s/it]12/26/2026 06:04:57 - INFO - __main__ -   Step: 184, LR: 5.4947916666666666e-05, Loss: 0.8690864443778992
+ 47%|████▋     | 185/395 [27:47<31:35,  9.03s/it]12/26/2026 06:05:06 - INFO - __main__ -   Step: 185, LR: 5.46875e-05, Loss: 0.9971116781234741
+ 47%|████▋     | 186/395 [27:56<31:46,  9.12s/it]12/26/2026 06:05:15 - INFO - __main__ -   Step: 186, LR: 5.442708333333334e-05, Loss: 0.900370180606842
+ 47%|████▋     | 187/395 [28:05<31:27,  9.08s/it]12/26/2026 06:05:24 - INFO - __main__ -   Step: 187, LR: 5.4166666666666664e-05, Loss: 0.9249464273452759
+ 48%|████▊     | 188/395 [28:13<30:35,  8.86s/it]12/26/2026 06:05:32 - INFO - __main__ -   Step: 188, LR: 5.3906250000000006e-05, Loss: 0.9223695993423462
+ 48%|████▊     | 189/395 [28:22<29:59,  8.73s/it]12/26/2026 06:05:42 - INFO - __main__ -   Step: 189, LR: 5.364583333333334e-05, Loss: 0.7948250770568848
+ 48%|████▊     | 190/395 [28:32<31:21,  9.18s/it]12/26/2026 06:05:51 - INFO - __main__ -   Step: 190, LR: 5.338541666666667e-05, Loss: 0.7755886316299438
+ 48%|████▊     | 191/395 [28:41<30:44,  9.04s/it]12/26/2026 06:06:00 - INFO - __main__ -   Step: 191, LR: 5.3125000000000004e-05, Loss: 0.9164455533027649
+ 49%|████▊     | 192/395 [28:50<30:53,  9.13s/it]12/26/2026 06:06:09 - INFO - __main__ -   Step: 192, LR: 5.286458333333334e-05, Loss: 0.903581976890564
+ 49%|████▉     | 193/395 [28:59<30:54,  9.18s/it]12/26/2026 06:06:19 - INFO - __main__ -   Step: 193, LR: 5.260416666666667e-05, Loss: 0.7914007306098938
+ 49%|████▉     | 194/395 [29:09<30:46,  9.19s/it]12/26/2026 06:06:28 - INFO - __main__ -   Step: 194, LR: 5.234375e-05, Loss: 0.9058865904808044
+ 49%|████▉     | 195/395 [29:18<30:27,  9.14s/it]12/26/2026 06:06:36 - INFO - __main__ -   Step: 195, LR: 5.208333333333334e-05, Loss: 0.8997570276260376
+ 50%|████▉     | 196/395 [29:26<29:27,  8.88s/it]12/26/2026 06:06:45 - INFO - __main__ -   Step: 196, LR: 5.1822916666666665e-05, Loss: 0.9563807249069214
+ 50%|████▉     | 197/395 [29:36<30:48,  9.33s/it]12/26/2026 06:06:55 - INFO - __main__ -   Step: 197, LR: 5.15625e-05, Loss: 0.9005304574966431
+ 50%|█████     | 198/395 [29:45<30:00,  9.14s/it]12/26/2026 06:07:04 - INFO - __main__ -   Step: 198, LR: 5.130208333333334e-05, Loss: 0.8272525072097778
+ 50%|█████     | 199/395 [29:54<29:47,  9.12s/it]12/26/2026 06:07:13 - INFO - __main__ -   Step: 199, LR: 5.104166666666666e-05, Loss: 0.8152892589569092
+ 51%|█████     | 200/395 [30:03<29:53,  9.20s/it]12/26/2026 06:07:22 - INFO - __main__ -   Step: 200, LR: 5.0781250000000004e-05, Loss: 0.9141919612884521
+ 51%|█████     | 201/395 [30:12<29:05,  9.00s/it]12/26/2026 06:07:31 - INFO - __main__ -   Step: 201, LR: 5.052083333333334e-05, Loss: 0.8802331686019897
+ 51%|█████     | 202/395 [30:22<30:16,  9.41s/it]12/26/2026 06:07:41 - INFO - __main__ -   Step: 202, LR: 5.026041666666667e-05, Loss: 0.8335673809051514
+ 51%|█████▏    | 203/395 [30:31<29:19,  9.17s/it]12/26/2026 06:07:50 - INFO - __main__ -   Step: 203, LR: 5e-05, Loss: 0.9405578374862671
+ 52%|█████▏    | 204/395 [30:40<28:47,  9.04s/it]12/26/2026 06:07:58 - INFO - __main__ -   Step: 204, LR: 4.973958333333333e-05, Loss: 0.8832955956459045
+ 52%|█████▏    | 205/395 [30:48<27:54,  8.81s/it]12/26/2026 06:08:08 - INFO - __main__ -   Step: 205, LR: 4.947916666666667e-05, Loss: 0.9398015737533569
+ 52%|█████▏    | 206/395 [30:57<28:21,  9.00s/it]12/26/2026 06:08:17 - INFO - __main__ -   Step: 206, LR: 4.921875e-05, Loss: 0.8719792366027832
+ 52%|█████▏    | 207/395 [31:07<28:32,  9.11s/it]12/26/2026 06:08:26 - INFO - __main__ -   Step: 207, LR: 4.8958333333333335e-05, Loss: 0.8892993927001953
+ 53%|█████▎    | 208/395 [31:16<28:37,  9.19s/it]12/26/2026 06:08:35 - INFO - __main__ -   Step: 208, LR: 4.869791666666667e-05, Loss: 0.860980749130249
+ 53%|█████▎    | 209/395 [31:25<28:16,  9.12s/it]12/26/2026 06:08:44 - INFO - __main__ -   Step: 209, LR: 4.8437500000000005e-05, Loss: 0.9107804298400879
+ 53%|█████▎    | 210/395 [31:34<28:13,  9.15s/it]12/26/2026 06:08:54 - INFO - __main__ -   Step: 210, LR: 4.817708333333333e-05, Loss: 0.9304028153419495
+ 53%|█████▎    | 211/395 [31:44<28:35,  9.32s/it]12/26/2026 06:09:03 - INFO - __main__ -   Step: 211, LR: 4.791666666666667e-05, Loss: 0.9642723798751831
+ 54%|█████▎    | 212/395 [31:53<28:02,  9.19s/it]12/26/2026 06:09:12 - INFO - __main__ -   Step: 212, LR: 4.765625e-05, Loss: 0.9606513381004333
+ 54%|█████▍    | 213/395 [32:02<27:35,  9.10s/it]12/26/2026 06:09:21 - INFO - __main__ -   Step: 213, LR: 4.739583333333333e-05, Loss: 0.7744646072387695
+ 54%|█████▍    | 214/395 [32:11<27:08,  9.00s/it]12/26/2026 06:09:30 - INFO - __main__ -   Step: 214, LR: 4.713541666666667e-05, Loss: 0.962426483631134
+ 54%|█████▍    | 215/395 [32:20<27:19,  9.11s/it]12/26/2026 06:09:39 - INFO - __main__ -   Step: 215, LR: 4.6875e-05, Loss: 0.8793454170227051
+ 55%|█████▍    | 216/395 [32:28<26:32,  8.90s/it]12/26/2026 06:09:47 - INFO - __main__ -   Step: 216, LR: 4.6614583333333336e-05, Loss: 0.9028069972991943
+ 55%|█████▍    | 217/395 [32:37<26:17,  8.86s/it]12/26/2026 06:09:56 - INFO - __main__ -   Step: 217, LR: 4.635416666666667e-05, Loss: 0.8252589702606201
+ 55%|█████▌    | 218/395 [32:46<26:01,  8.82s/it]12/26/2026 06:10:05 - INFO - __main__ -   Step: 218, LR: 4.609375e-05, Loss: 0.8968693614006042
+ 55%|█████▌    | 219/395 [32:55<25:54,  8.83s/it]12/26/2026 06:10:13 - INFO - __main__ -   Step: 219, LR: 4.5833333333333334e-05, Loss: 0.7734421491622925
+ 56%|█████▌    | 220/395 [33:03<25:22,  8.70s/it]12/26/2026 06:10:22 - INFO - __main__ -   Step: 220, LR: 4.557291666666667e-05, Loss: 0.9889631867408752
+ 56%|█████▌    | 221/395 [33:14<26:59,  9.30s/it]12/26/2026 06:10:32 - INFO - __main__ -   Step: 221, LR: 4.5312500000000004e-05, Loss: 0.9333615303039551
+ 56%|█████▌    | 222/395 [33:22<26:16,  9.11s/it]12/26/2026 06:10:41 - INFO - __main__ -   Step: 222, LR: 4.505208333333333e-05, Loss: 0.8003034591674805
+ 56%|█████▋    | 223/395 [33:31<25:22,  8.85s/it]12/26/2026 06:10:50 - INFO - __main__ -   Step: 223, LR: 4.4791666666666673e-05, Loss: 0.8446513414382935
+ 57%|█████▋    | 224/395 [33:40<25:48,  9.06s/it]12/26/2026 06:10:59 - INFO - __main__ -   Step: 224, LR: 4.453125e-05, Loss: 0.9324207305908203
+ 57%|█████▋    | 225/395 [33:49<25:05,  8.86s/it]12/26/2026 06:11:08 - INFO - __main__ -   Step: 225, LR: 4.4270833333333337e-05, Loss: 0.9476785659790039
+ 57%|█████▋    | 226/395 [33:59<26:02,  9.24s/it]12/26/2026 06:11:17 - INFO - __main__ -   Step: 226, LR: 4.401041666666667e-05, Loss: 0.8981537818908691
+ 57%|█████▋    | 227/395 [34:08<25:49,  9.22s/it]12/26/2026 06:11:27 - INFO - __main__ -   Step: 227, LR: 4.375e-05, Loss: 0.9274805188179016
+ 58%|█████▊    | 228/395 [34:16<24:26,  8.78s/it]12/26/2026 06:11:36 - INFO - __main__ -   Step: 228, LR: 4.3489583333333334e-05, Loss: 0.8021552562713623
+ 58%|█████▊    | 229/395 [34:25<24:37,  8.90s/it]12/26/2026 06:11:45 - INFO - __main__ -   Step: 229, LR: 4.322916666666667e-05, Loss: 0.9761321544647217
+ 58%|█████▊    | 230/395 [34:35<25:45,  9.36s/it]12/26/2026 06:11:54 - INFO - __main__ -   Step: 230, LR: 4.2968750000000004e-05, Loss: 0.872049868106842
+ 58%|█████▊    | 231/395 [34:44<24:41,  9.03s/it]12/26/2026 06:12:03 - INFO - __main__ -   Step: 231, LR: 4.270833333333333e-05, Loss: 0.8505045771598816
+ 59%|█████▊    | 232/395 [34:53<25:13,  9.28s/it]12/26/2026 06:12:12 - INFO - __main__ -   Step: 232, LR: 4.244791666666667e-05, Loss: 0.7523030638694763
+ 59%|█████▉    | 233/395 [35:02<24:28,  9.07s/it]12/26/2026 06:12:22 - INFO - __main__ -   Step: 233, LR: 4.21875e-05, Loss: 0.9185376167297363
+ 59%|█████▉    | 234/395 [35:11<24:25,  9.10s/it]12/26/2026 06:12:31 - INFO - __main__ -   Step: 234, LR: 4.192708333333333e-05, Loss: 0.9751965999603271
+ 59%|█████▉    | 235/395 [35:21<24:48,  9.30s/it]12/26/2026 06:12:40 - INFO - __main__ -   Step: 235, LR: 4.166666666666667e-05, Loss: 0.8194540143013
+ 60%|█████▉    | 236/395 [35:30<24:08,  9.11s/it]12/26/2026 06:12:49 - INFO - __main__ -   Step: 236, LR: 4.140625e-05, Loss: 0.8408650755882263
+ 60%|██████    | 237/395 [35:31<17:42,  6.73s/it]12/26/2026 06:12:49 - INFO - __main__ -   Step: 237, LR: 4.1145833333333335e-05, Loss: 0.8138910134633383
+tokenizer config file saved in /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset/epoch_3.incomplete/tokenizer_config.json
+Special tokens file saved in /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset/epoch_3.incomplete/special_tokens_map.json
+12/26/2026 06:12:55 - INFO - __main__ - Saved epoch 3 checkpoint at optimizer step 237: /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset/epoch_3
+ 60%|██████    | 238/395 [35:45<23:11,  8.86s/it]12/26/2026 06:13:04 - INFO - __main__ -   Step: 238, LR: 4.088541666666667e-05, Loss: 0.7474251985549927
+ 61%|██████    | 239/395 [35:54<23:34,  9.07s/it]12/26/2026 06:13:14 - INFO - __main__ -   Step: 239, LR: 4.0625000000000005e-05, Loss: 0.9249669313430786
+ 61%|██████    | 240/395 [36:04<24:11,  9.37s/it]12/26/2026 06:13:23 - INFO - __main__ -   Step: 240, LR: 4.036458333333333e-05, Loss: 0.7787771224975586
+ 61%|██████    | 241/395 [36:13<23:16,  9.07s/it]12/26/2026 06:13:32 - INFO - __main__ -   Step: 241, LR: 4.010416666666667e-05, Loss: 0.8996163606643677
+ 61%|██████▏   | 242/395 [36:21<22:55,  8.99s/it]12/26/2026 06:13:41 - INFO - __main__ -   Step: 242, LR: 3.984375e-05, Loss: 0.7769513130187988
+ 62%|██████▏   | 243/395 [36:31<23:30,  9.28s/it]12/26/2026 06:13:50 - INFO - __main__ -   Step: 243, LR: 3.958333333333333e-05, Loss: 0.7647186517715454
+ 62%|██████▏   | 244/395 [36:39<22:21,  8.88s/it]12/26/2026 06:13:59 - INFO - __main__ -   Step: 244, LR: 3.932291666666667e-05, Loss: 0.8257889747619629
+ 62%|██████▏   | 245/395 [36:50<23:16,  9.31s/it]12/26/2026 06:14:08 - INFO - __main__ -   Step: 245, LR: 3.90625e-05, Loss: 0.8021667003631592
+ 62%|██████▏   | 246/395 [36:58<22:27,  9.04s/it]12/26/2026 06:14:17 - INFO - __main__ -   Step: 246, LR: 3.8802083333333336e-05, Loss: 0.829770565032959
+ 63%|██████▎   | 247/395 [37:06<21:16,  8.62s/it]12/26/2026 06:14:26 - INFO - __main__ -   Step: 247, LR: 3.854166666666667e-05, Loss: 0.8352581858634949
+ 63%|██████▎   | 248/395 [37:16<22:08,  9.04s/it]12/26/2026 06:14:35 - INFO - __main__ -   Step: 248, LR: 3.828125e-05, Loss: 0.74915611743927
+ 63%|██████▎   | 249/395 [37:25<21:55,  9.01s/it]12/26/2026 06:14:44 - INFO - __main__ -   Step: 249, LR: 3.8020833333333334e-05, Loss: 0.8334347009658813
+ 63%|██████▎   | 250/395 [37:34<21:57,  9.09s/it]12/26/2026 06:14:53 - INFO - __main__ -   Step: 250, LR: 3.776041666666667e-05, Loss: 0.8139621019363403
+ 64%|██████▎   | 251/395 [37:43<21:47,  9.08s/it]12/26/2026 06:15:02 - INFO - __main__ -   Step: 251, LR: 3.7500000000000003e-05, Loss: 0.7574537992477417
+ 64%|██████▍   | 252/395 [37:52<21:41,  9.10s/it]12/26/2026 06:15:11 - INFO - __main__ -   Step: 252, LR: 3.723958333333333e-05, Loss: 0.7986897230148315
+ 64%|██████▍   | 253/395 [38:02<21:56,  9.27s/it]12/26/2026 06:15:20 - INFO - __main__ -   Step: 253, LR: 3.697916666666667e-05, Loss: 0.8349180221557617
+ 64%|██████▍   | 254/395 [38:10<20:39,  8.79s/it]12/26/2026 06:15:31 - INFO - __main__ -   Step: 254, LR: 3.671875e-05, Loss: 0.8029277324676514
+ 65%|██████▍   | 255/395 [38:21<22:36,  9.69s/it]12/26/2026 06:15:40 - INFO - __main__ -   Step: 255, LR: 3.6458333333333336e-05, Loss: 0.8665637969970703
+ 65%|██████▍   | 256/395 [38:30<22:02,  9.51s/it]12/26/2026 06:15:49 - INFO - __main__ -   Step: 256, LR: 3.619791666666667e-05, Loss: 0.8911011219024658
+ 65%|██████▌   | 257/395 [38:39<21:06,  9.17s/it]12/26/2026 06:15:58 - INFO - __main__ -   Step: 257, LR: 3.59375e-05, Loss: 0.7393965721130371
+ 65%|██████▌   | 258/395 [38:47<20:34,  9.01s/it]12/26/2026 06:16:07 - INFO - __main__ -   Step: 258, LR: 3.5677083333333334e-05, Loss: 0.7551758885383606
+ 66%|██████▌   | 259/395 [38:58<21:24,  9.44s/it]12/26/2026 06:16:17 - INFO - __main__ -   Step: 259, LR: 3.541666666666667e-05, Loss: 0.7777206897735596
+ 66%|██████▌   | 260/395 [39:07<20:52,  9.27s/it]12/26/2026 06:16:25 - INFO - __main__ -   Step: 260, LR: 3.5156250000000004e-05, Loss: 0.8886969089508057
+ 66%|██████▌   | 261/395 [39:15<20:00,  8.96s/it]12/26/2026 06:16:35 - INFO - __main__ -   Step: 261, LR: 3.489583333333333e-05, Loss: 0.8201625943183899
+ 66%|██████▋   | 262/395 [39:24<19:55,  8.99s/it]12/26/2026 06:16:43 - INFO - __main__ -   Step: 262, LR: 3.463541666666667e-05, Loss: 0.8285357356071472
+ 67%|██████▋   | 263/395 [39:33<19:37,  8.92s/it]12/26/2026 06:16:53 - INFO - __main__ -   Step: 263, LR: 3.4375e-05, Loss: 0.8459784984588623
+ 67%|██████▋   | 264/395 [39:43<20:07,  9.22s/it]12/26/2026 06:17:02 - INFO - __main__ -   Step: 264, LR: 3.411458333333333e-05, Loss: 0.8550405502319336
+ 67%|██████▋   | 265/395 [39:52<19:43,  9.11s/it]12/26/2026 06:17:10 - INFO - __main__ -   Step: 265, LR: 3.385416666666667e-05, Loss: 0.8724451065063477
+ 67%|██████▋   | 266/395 [40:00<19:01,  8.85s/it]12/26/2026 06:17:19 - INFO - __main__ -   Step: 266, LR: 3.359375e-05, Loss: 0.8503801822662354
+ 68%|██████▊   | 267/395 [40:09<18:52,  8.85s/it]12/26/2026 06:17:27 - INFO - __main__ -   Step: 267, LR: 3.3333333333333335e-05, Loss: 0.8651264309883118
+ 68%|██████▊   | 268/395 [40:17<18:31,  8.75s/it]12/26/2026 06:17:36 - INFO - __main__ -   Step: 268, LR: 3.307291666666667e-05, Loss: 0.7801449298858643
+ 68%|██████▊   | 269/395 [40:26<18:32,  8.83s/it]12/26/2026 06:17:45 - INFO - __main__ -   Step: 269, LR: 3.2812500000000005e-05, Loss: 0.8521852493286133
+ 68%|██████▊   | 270/395 [40:35<18:28,  8.87s/it]12/26/2026 06:17:54 - INFO - __main__ -   Step: 270, LR: 3.255208333333333e-05, Loss: 0.8072924613952637
+ 69%|██████▊   | 271/395 [40:43<17:50,  8.63s/it]12/26/2026 06:18:02 - INFO - __main__ -   Step: 271, LR: 3.229166666666667e-05, Loss: 0.8638885617256165
+ 69%|██████▉   | 272/395 [40:52<17:55,  8.75s/it]12/26/2026 06:18:11 - INFO - __main__ -   Step: 272, LR: 3.203125e-05, Loss: 0.796012818813324
+ 69%|██████▉   | 273/395 [41:01<17:49,  8.77s/it]12/26/2026 06:18:20 - INFO - __main__ -   Step: 273, LR: 3.177083333333333e-05, Loss: 0.9431593418121338
+ 69%|██████▉   | 274/395 [41:11<18:18,  9.08s/it]12/26/2026 06:18:29 - INFO - __main__ -   Step: 274, LR: 3.151041666666667e-05, Loss: 0.888367772102356
+ 70%|██████▉   | 275/395 [41:20<17:55,  8.96s/it]12/26/2026 06:18:38 - INFO - __main__ -   Step: 275, LR: 3.125e-05, Loss: 0.8798909783363342
+ 70%|██████▉   | 276/395 [41:28<17:33,  8.86s/it]12/26/2026 06:18:48 - INFO - __main__ -   Step: 276, LR: 3.0989583333333336e-05, Loss: 0.7874429225921631
+ 70%|███████   | 277/395 [41:37<17:34,  8.93s/it]12/26/2026 06:18:56 - INFO - __main__ -   Step: 277, LR: 3.072916666666667e-05, Loss: 0.8145602941513062
+ 70%|███████   | 278/395 [41:47<17:43,  9.09s/it]12/26/2026 06:19:05 - INFO - __main__ -   Step: 278, LR: 3.0468750000000002e-05, Loss: 0.8438223004341125
+ 71%|███████   | 279/395 [41:56<17:23,  9.00s/it]12/26/2026 06:19:14 - INFO - __main__ -   Step: 279, LR: 3.0208333333333334e-05, Loss: 0.7676982283592224
+ 71%|███████   | 280/395 [42:03<16:36,  8.67s/it]12/26/2026 06:19:23 - INFO - __main__ -   Step: 280, LR: 2.994791666666667e-05, Loss: 0.8901872634887695
+ 71%|███████   | 281/395 [42:13<16:57,  8.92s/it]12/26/2026 06:19:32 - INFO - __main__ -   Step: 281, LR: 2.96875e-05, Loss: 0.8495429754257202
+ 71%|███████▏  | 282/395 [42:22<17:06,  9.09s/it]12/26/2026 06:19:41 - INFO - __main__ -   Step: 282, LR: 2.942708333333333e-05, Loss: 0.7979702949523926
+ 72%|███████▏  | 283/395 [42:31<16:49,  9.01s/it]12/26/2026 06:19:50 - INFO - __main__ -   Step: 283, LR: 2.916666666666667e-05, Loss: 0.8792028427124023
+ 72%|███████▏  | 284/395 [42:41<17:08,  9.27s/it]12/26/2026 06:20:00 - INFO - __main__ -   Step: 284, LR: 2.890625e-05, Loss: 0.9613525867462158
+ 72%|███████▏  | 285/395 [42:50<16:33,  9.03s/it]12/26/2026 06:20:08 - INFO - __main__ -   Step: 285, LR: 2.8645833333333333e-05, Loss: 0.7891023755073547
+ 72%|███████▏  | 286/395 [42:59<16:23,  9.03s/it]12/26/2026 06:20:17 - INFO - __main__ -   Step: 286, LR: 2.838541666666667e-05, Loss: 0.8381696939468384
+ 73%|███████▎  | 287/395 [43:07<15:55,  8.85s/it]12/26/2026 06:20:26 - INFO - __main__ -   Step: 287, LR: 2.8125000000000003e-05, Loss: 0.8843702077865601
+ 73%|███████▎  | 288/395 [43:16<15:38,  8.77s/it]12/26/2026 06:20:36 - INFO - __main__ -   Step: 288, LR: 2.7864583333333334e-05, Loss: 0.8769655227661133
+ 73%|███████▎  | 289/395 [43:26<16:18,  9.23s/it]12/26/2026 06:20:45 - INFO - __main__ -   Step: 289, LR: 2.760416666666667e-05, Loss: 0.7632714509963989
+ 73%|███████▎  | 290/395 [43:34<15:44,  9.00s/it]12/26/2026 06:20:54 - INFO - __main__ -   Step: 290, LR: 2.734375e-05, Loss: 0.9205220341682434
+ 74%|███████▎  | 291/395 [43:43<15:33,  8.98s/it]12/26/2026 06:21:03 - INFO - __main__ -   Step: 291, LR: 2.7083333333333332e-05, Loss: 0.903214693069458
+ 74%|███████▍  | 292/395 [43:52<15:15,  8.89s/it]12/26/2026 06:21:12 - INFO - __main__ -   Step: 292, LR: 2.682291666666667e-05, Loss: 0.7382018566131592
+ 74%|███████▍  | 293/395 [44:02<15:46,  9.28s/it]12/26/2026 06:21:21 - INFO - __main__ -   Step: 293, LR: 2.6562500000000002e-05, Loss: 0.7384973764419556
+ 74%|███████▍  | 294/395 [44:10<15:01,  8.92s/it]12/26/2026 06:21:29 - INFO - __main__ -   Step: 294, LR: 2.6302083333333333e-05, Loss: 0.80199134349823
+ 75%|███████▍  | 295/395 [44:19<14:40,  8.81s/it]12/26/2026 06:21:38 - INFO - __main__ -   Step: 295, LR: 2.604166666666667e-05, Loss: 0.8275711536407471
+ 75%|███████▍  | 296/395 [44:27<14:17,  8.66s/it]12/26/2026 06:21:48 - INFO - __main__ -   Step: 296, LR: 2.578125e-05, Loss: 0.8659639358520508
+ 75%|███████▌  | 297/395 [44:39<15:42,  9.62s/it]12/26/2026 06:21:58 - INFO - __main__ -   Step: 297, LR: 2.552083333333333e-05, Loss: 0.8818346858024597
+ 75%|███████▌  | 298/395 [44:47<14:42,  9.09s/it]12/26/2026 06:22:06 - INFO - __main__ -   Step: 298, LR: 2.526041666666667e-05, Loss: 0.7731543779373169
+ 76%|███████▌  | 299/395 [44:57<14:52,  9.29s/it]12/26/2026 06:22:15 - INFO - __main__ -   Step: 299, LR: 2.5e-05, Loss: 0.8707937002182007
+ 76%|███████▌  | 300/395 [45:05<14:24,  9.10s/it]12/26/2026 06:22:24 - INFO - __main__ -   Step: 300, LR: 2.4739583333333336e-05, Loss: 0.892284631729126
+ 76%|███████▌  | 301/395 [45:14<13:58,  8.92s/it]12/26/2026 06:22:32 - INFO - __main__ -   Step: 301, LR: 2.4479166666666668e-05, Loss: 0.8780147433280945
+ 76%|███████▋  | 302/395 [45:22<13:23,  8.64s/it]12/26/2026 06:22:41 - INFO - __main__ -   Step: 302, LR: 2.4218750000000003e-05, Loss: 0.7700958251953125
+ 77%|███████▋  | 303/395 [45:31<13:35,  8.86s/it]12/26/2026 06:22:51 - INFO - __main__ -   Step: 303, LR: 2.3958333333333334e-05, Loss: 0.8635397553443909
+ 77%|███████▋  | 304/395 [45:41<13:48,  9.10s/it]12/26/2026 06:23:00 - INFO - __main__ -   Step: 304, LR: 2.3697916666666666e-05, Loss: 0.852400541305542
+ 77%|███████▋  | 305/395 [45:50<13:40,  9.11s/it]12/26/2026 06:23:10 - INFO - __main__ -   Step: 305, LR: 2.34375e-05, Loss: 0.7994375228881836
+ 77%|███████▋  | 306/395 [45:59<13:41,  9.23s/it]12/26/2026 06:23:18 - INFO - __main__ -   Step: 306, LR: 2.3177083333333335e-05, Loss: 0.882301926612854
+ 78%|███████▊  | 307/395 [46:08<13:14,  9.03s/it]12/26/2026 06:23:27 - INFO - __main__ -   Step: 307, LR: 2.2916666666666667e-05, Loss: 0.8310480117797852
+ 78%|███████▊  | 308/395 [46:16<12:44,  8.79s/it]12/26/2026 06:23:35 - INFO - __main__ -   Step: 308, LR: 2.2656250000000002e-05, Loss: 0.6943107843399048
+ 78%|███████▊  | 309/395 [46:26<13:03,  9.11s/it]12/26/2026 06:23:45 - INFO - __main__ -   Step: 309, LR: 2.2395833333333337e-05, Loss: 0.8200681209564209
+ 78%|███████▊  | 310/395 [46:34<12:18,  8.69s/it]12/26/2026 06:23:54 - INFO - __main__ -   Step: 310, LR: 2.2135416666666668e-05, Loss: 0.728318452835083
+ 79%|███████▊  | 311/395 [46:46<13:32,  9.67s/it]12/26/2026 06:24:04 - INFO - __main__ -   Step: 311, LR: 2.1875e-05, Loss: 0.9215782880783081
+ 79%|███████▉  | 312/395 [46:55<13:23,  9.69s/it]12/26/2026 06:24:14 - INFO - __main__ -   Step: 312, LR: 2.1614583333333335e-05, Loss: 0.844765305519104
+ 79%|███████▉  | 313/395 [47:04<12:52,  9.42s/it]12/26/2026 06:24:24 - INFO - __main__ -   Step: 313, LR: 2.1354166666666666e-05, Loss: 0.8597022294998169
+ 79%|███████▉  | 314/395 [47:13<12:36,  9.34s/it]12/26/2026 06:24:32 - INFO - __main__ -   Step: 314, LR: 2.109375e-05, Loss: 0.7394578456878662
+ 80%|███████▉  | 315/395 [47:22<12:16,  9.20s/it]12/26/2026 06:24:42 - INFO - __main__ -   Step: 315, LR: 2.0833333333333336e-05, Loss: 0.8462098836898804
+ 80%|████████  | 316/395 [47:24<09:14,  7.01s/it]12/26/2026 06:24:43 - INFO - __main__ -   Step: 316, LR: 2.0572916666666668e-05, Loss: 0.8017452557881674
+ 80%|████████  | 317/395 [47:33<09:55,  7.63s/it]12/26/2026 06:24:52 - INFO - __main__ -   Step: 317, LR: 2.0312500000000002e-05, Loss: 0.7300653457641602
+ 81%|████████  | 318/395 [47:42<10:07,  7.89s/it]12/26/2026 06:25:01 - INFO - __main__ -   Step: 318, LR: 2.0052083333333334e-05, Loss: 0.8362229466438293
+ 81%|████████  | 319/395 [47:51<10:30,  8.29s/it]12/26/2026 06:25:10 - INFO - __main__ -   Step: 319, LR: 1.9791666666666665e-05, Loss: 0.7398149967193604
+ 81%|████████  | 320/395 [48:00<10:43,  8.57s/it]12/26/2026 06:25:19 - INFO - __main__ -   Step: 320, LR: 1.953125e-05, Loss: 0.7611545324325562
+ 81%|████████▏ | 321/395 [48:09<10:29,  8.51s/it]12/26/2026 06:25:28 - INFO - __main__ -   Step: 321, LR: 1.9270833333333335e-05, Loss: 0.8393917679786682
+ 82%|████████▏ | 322/395 [48:18<10:51,  8.92s/it]12/26/2026 06:25:37 - INFO - __main__ -   Step: 322, LR: 1.9010416666666667e-05, Loss: 0.7976798415184021
+ 82%|████████▏ | 323/395 [48:27<10:41,  8.91s/it]12/26/2026 06:25:46 - INFO - __main__ -   Step: 323, LR: 1.8750000000000002e-05, Loss: 0.7475302219390869
+ 82%|████████▏ | 324/395 [48:36<10:24,  8.79s/it]12/26/2026 06:25:55 - INFO - __main__ -   Step: 324, LR: 1.8489583333333337e-05, Loss: 0.8245347738265991
+ 82%|████████▏ | 325/395 [48:44<10:04,  8.63s/it]12/26/2026 06:26:04 - INFO - __main__ -   Step: 325, LR: 1.8229166666666668e-05, Loss: 0.8813436627388
+ 83%|████████▎ | 326/395 [48:54<10:23,  9.04s/it]12/26/2026 06:26:13 - INFO - __main__ -   Step: 326, LR: 1.796875e-05, Loss: 0.8672967553138733
+ 83%|████████▎ | 327/395 [49:04<10:28,  9.24s/it]12/26/2026 06:26:23 - INFO - __main__ -   Step: 327, LR: 1.7708333333333335e-05, Loss: 0.8601676225662231
+ 83%|████████▎ | 328/395 [49:14<10:40,  9.56s/it]12/26/2026 06:26:33 - INFO - __main__ -   Step: 328, LR: 1.7447916666666666e-05, Loss: 0.6629551649093628
+ 83%|████████▎ | 329/395 [49:24<10:33,  9.60s/it]12/26/2026 06:26:42 - INFO - __main__ -   Step: 329, LR: 1.71875e-05, Loss: 0.7653511762619019
+ 84%|████████▎ | 330/395 [49:32<09:57,  9.20s/it]12/26/2026 06:26:51 - INFO - __main__ -   Step: 330, LR: 1.6927083333333336e-05, Loss: 0.8950899839401245
+ 84%|████████▍ | 331/395 [49:43<10:15,  9.62s/it]12/26/2026 06:27:01 - INFO - __main__ -   Step: 331, LR: 1.6666666666666667e-05, Loss: 0.7707944512367249
+ 84%|████████▍ | 332/395 [49:51<09:45,  9.30s/it]12/26/2026 06:27:10 - INFO - __main__ -   Step: 332, LR: 1.6406250000000002e-05, Loss: 0.7688410878181458
+ 84%|████████▍ | 333/395 [49:59<09:13,  8.92s/it]12/26/2026 06:27:18 - INFO - __main__ -   Step: 333, LR: 1.6145833333333334e-05, Loss: 0.7485851049423218
+ 85%|████████▍ | 334/395 [50:09<09:15,  9.11s/it]12/26/2026 06:27:27 - INFO - __main__ -   Step: 334, LR: 1.5885416666666665e-05, Loss: 0.8144758939743042
+ 85%|████████▍ | 335/395 [50:18<09:05,  9.09s/it]12/26/2026 06:27:37 - INFO - __main__ -   Step: 335, LR: 1.5625e-05, Loss: 0.8673675060272217
+ 85%|████████▌ | 336/395 [50:26<08:42,  8.86s/it]12/26/2026 06:27:46 - INFO - __main__ -   Step: 336, LR: 1.5364583333333335e-05, Loss: 0.8219205141067505
+ 85%|████████▌ | 337/395 [50:36<08:44,  9.05s/it]12/26/2026 06:27:54 - INFO - __main__ -   Step: 337, LR: 1.5104166666666667e-05, Loss: 0.8102493286132812
+ 86%|████████▌ | 338/395 [50:44<08:16,  8.71s/it]12/26/2026 06:28:03 - INFO - __main__ -   Step: 338, LR: 1.484375e-05, Loss: 0.7747141122817993
+ 86%|████████▌ | 339/395 [50:52<08:08,  8.72s/it]12/26/2026 06:28:11 - INFO - __main__ -   Step: 339, LR: 1.4583333333333335e-05, Loss: 0.8067940473556519
+ 86%|████████▌ | 340/395 [51:01<07:57,  8.69s/it]12/26/2026 06:28:20 - INFO - __main__ -   Step: 340, LR: 1.4322916666666666e-05, Loss: 0.89449143409729
+ 86%|████████▋ | 341/395 [51:09<07:46,  8.64s/it]12/26/2026 06:28:29 - INFO - __main__ -   Step: 341, LR: 1.4062500000000001e-05, Loss: 0.7618004083633423
+ 87%|████████▋ | 342/395 [51:19<07:58,  9.02s/it]12/26/2026 06:28:38 - INFO - __main__ -   Step: 342, LR: 1.3802083333333335e-05, Loss: 0.8672696352005005
+ 87%|████████▋ | 343/395 [51:29<07:59,  9.21s/it]12/26/2026 06:28:48 - INFO - __main__ -   Step: 343, LR: 1.3541666666666666e-05, Loss: 0.7975519299507141
+ 87%|████████▋ | 344/395 [51:37<07:30,  8.84s/it]12/26/2026 06:28:57 - INFO - __main__ -   Step: 344, LR: 1.3281250000000001e-05, Loss: 0.8437184691429138
+ 87%|████████▋ | 345/395 [51:47<07:35,  9.10s/it]12/26/2026 06:29:05 - INFO - __main__ -   Step: 345, LR: 1.3020833333333334e-05, Loss: 0.7618619799613953
+ 88%|████████▊ | 346/395 [51:55<07:14,  8.86s/it]12/26/2026 06:29:15 - INFO - __main__ -   Step: 346, LR: 1.2760416666666666e-05, Loss: 0.8017078638076782
+ 88%|████████▊ | 347/395 [52:04<07:11,  8.99s/it]12/26/2026 06:29:24 - INFO - __main__ -   Step: 347, LR: 1.25e-05, Loss: 0.702228307723999
+ 88%|████████▊ | 348/395 [52:13<07:03,  9.01s/it]12/26/2026 06:29:33 - INFO - __main__ -   Step: 348, LR: 1.2239583333333334e-05, Loss: 0.8037999272346497
+ 88%|████████▊ | 349/395 [52:23<06:57,  9.07s/it]12/26/2026 06:29:41 - INFO - __main__ -   Step: 349, LR: 1.1979166666666667e-05, Loss: 0.8400587439537048
+ 89%|████████▊ | 350/395 [52:31<06:35,  8.78s/it]12/26/2026 06:29:50 - INFO - __main__ -   Step: 350, LR: 1.171875e-05, Loss: 0.7087916135787964
+ 89%|████████▉ | 351/395 [52:40<06:29,  8.85s/it]12/26/2026 06:29:59 - INFO - __main__ -   Step: 351, LR: 1.1458333333333333e-05, Loss: 0.7911545038223267
+ 89%|████████▉ | 352/395 [52:49<06:23,  8.91s/it]12/26/2026 06:30:07 - INFO - __main__ -   Step: 352, LR: 1.1197916666666668e-05, Loss: 0.6431500315666199
+ 89%|████████▉ | 353/395 [52:57<06:05,  8.70s/it]12/26/2026 06:30:16 - INFO - __main__ -   Step: 353, LR: 1.09375e-05, Loss: 0.7709013223648071
+ 90%|████████▉ | 354/395 [53:07<06:06,  8.95s/it]12/26/2026 06:30:25 - INFO - __main__ -   Step: 354, LR: 1.0677083333333333e-05, Loss: 0.8654153347015381
+ 90%|████████▉ | 355/395 [53:15<05:50,  8.76s/it]12/26/2026 06:30:34 - INFO - __main__ -   Step: 355, LR: 1.0416666666666668e-05, Loss: 0.8364689350128174
+ 90%|█████████ | 356/395 [53:24<05:43,  8.82s/it]12/26/2026 06:30:43 - INFO - __main__ -   Step: 356, LR: 1.0156250000000001e-05, Loss: 0.8693782091140747
+ 90%|█████████ | 357/395 [53:33<05:34,  8.81s/it]12/26/2026 06:30:52 - INFO - __main__ -   Step: 357, LR: 9.895833333333333e-06, Loss: 0.8419795036315918
+ 91%|█████████ | 358/395 [53:41<05:23,  8.74s/it]12/26/2026 06:31:00 - INFO - __main__ -   Step: 358, LR: 9.635416666666668e-06, Loss: 0.7888438701629639
+ 91%|█████████ | 359/395 [53:50<05:17,  8.82s/it]12/26/2026 06:31:09 - INFO - __main__ -   Step: 359, LR: 9.375000000000001e-06, Loss: 0.7298672199249268
+ 91%|█████████ | 360/395 [53:59<05:09,  8.83s/it]12/26/2026 06:31:18 - INFO - __main__ -   Step: 360, LR: 9.114583333333334e-06, Loss: 0.720561146736145
+ 91%|█████████▏| 361/395 [54:08<04:58,  8.78s/it]12/26/2026 06:31:27 - INFO - __main__ -   Step: 361, LR: 8.854166666666667e-06, Loss: 0.6834695339202881
+ 92%|█████████▏| 362/395 [54:17<04:57,  9.03s/it]12/26/2026 06:31:36 - INFO - __main__ -   Step: 362, LR: 8.59375e-06, Loss: 0.7887916564941406
+ 92%|█████████▏| 363/395 [54:26<04:48,  9.01s/it]12/26/2026 06:31:45 - INFO - __main__ -   Step: 363, LR: 8.333333333333334e-06, Loss: 0.7579599618911743
+ 92%|█████████▏| 364/395 [54:34<04:32,  8.77s/it]12/26/2026 06:31:54 - INFO - __main__ -   Step: 364, LR: 8.072916666666667e-06, Loss: 0.8150418400764465
+ 92%|█████████▏| 365/395 [54:44<04:28,  8.96s/it]12/26/2026 06:32:03 - INFO - __main__ -   Step: 365, LR: 7.8125e-06, Loss: 0.7589821815490723
+ 93%|█████████▎| 366/395 [54:53<04:17,  8.87s/it]12/26/2026 06:32:12 - INFO - __main__ -   Step: 366, LR: 7.552083333333333e-06, Loss: 0.761601448059082
+ 93%|█████████▎| 367/395 [55:02<04:11,  8.98s/it]12/26/2026 06:32:21 - INFO - __main__ -   Step: 367, LR: 7.2916666666666674e-06, Loss: 0.745591938495636
+ 93%|█████████▎| 368/395 [55:11<04:01,  8.96s/it]12/26/2026 06:32:30 - INFO - __main__ -   Step: 368, LR: 7.031250000000001e-06, Loss: 0.7020916938781738
+ 93%|█████████▎| 369/395 [55:20<03:58,  9.16s/it]12/26/2026 06:32:39 - INFO - __main__ -   Step: 369, LR: 6.770833333333333e-06, Loss: 0.8032664060592651
+ 94%|█████████▎| 370/395 [55:29<03:45,  9.01s/it]12/26/2026 06:32:48 - INFO - __main__ -   Step: 370, LR: 6.510416666666667e-06, Loss: 0.8909124732017517
+ 94%|█████████▍| 371/395 [55:37<03:29,  8.74s/it]12/26/2026 06:32:57 - INFO - __main__ -   Step: 371, LR: 6.25e-06, Loss: 0.7669848203659058
+ 94%|█████████▍| 372/395 [55:46<03:23,  8.84s/it]12/26/2026 06:33:05 - INFO - __main__ -   Step: 372, LR: 5.9895833333333335e-06, Loss: 0.7669634819030762
+ 94%|█████████▍| 373/395 [55:55<03:13,  8.79s/it]12/26/2026 06:33:15 - INFO - __main__ -   Step: 373, LR: 5.729166666666667e-06, Loss: 0.8072753548622131
+ 95%|█████████▍| 374/395 [56:05<03:12,  9.14s/it]12/26/2026 06:33:24 - INFO - __main__ -   Step: 374, LR: 5.46875e-06, Loss: 0.8386826515197754
+ 95%|█████████▍| 375/395 [56:14<03:00,  9.05s/it]12/26/2026 06:33:32 - INFO - __main__ -   Step: 375, LR: 5.208333333333334e-06, Loss: 0.8736034035682678
+ 95%|█████████▌| 376/395 [56:22<02:45,  8.70s/it]12/26/2026 06:33:40 - INFO - __main__ -   Step: 376, LR: 4.947916666666666e-06, Loss: 0.8129907846450806
+ 95%|█████████▌| 377/395 [56:31<02:40,  8.93s/it]12/26/2026 06:33:50 - INFO - __main__ -   Step: 377, LR: 4.6875000000000004e-06, Loss: 0.955051839351654
+ 96%|█████████▌| 378/395 [56:39<02:27,  8.69s/it]12/26/2026 06:33:58 - INFO - __main__ -   Step: 378, LR: 4.427083333333334e-06, Loss: 0.7141780853271484
+ 96%|█████████▌| 379/395 [56:48<02:21,  8.82s/it]12/26/2026 06:34:07 - INFO - __main__ -   Step: 379, LR: 4.166666666666667e-06, Loss: 0.7891975045204163
+ 96%|█████████▌| 380/395 [56:56<02:09,  8.62s/it]12/26/2026 06:34:16 - INFO - __main__ -   Step: 380, LR: 3.90625e-06, Loss: 0.7626852989196777
+ 96%|█████████▋| 381/395 [57:05<02:01,  8.71s/it]12/26/2026 06:34:25 - INFO - __main__ -   Step: 381, LR: 3.6458333333333337e-06, Loss: 0.7879301309585571
+ 97%|█████████▋| 382/395 [57:15<01:56,  8.98s/it]12/26/2026 06:34:35 - INFO - __main__ -   Step: 382, LR: 3.3854166666666665e-06, Loss: 0.8031414747238159
+ 97%|█████████▋| 383/395 [57:25<01:50,  9.19s/it]12/26/2026 06:34:43 - INFO - __main__ -   Step: 383, LR: 3.125e-06, Loss: 0.7420338988304138
+ 97%|█████████▋| 384/395 [57:33<01:39,  9.04s/it]12/26/2026 06:34:52 - INFO - __main__ -   Step: 384, LR: 2.8645833333333334e-06, Loss: 0.840064525604248
+ 97%|█████████▋| 385/395 [57:42<01:29,  8.94s/it]12/26/2026 06:35:02 - INFO - __main__ -   Step: 385, LR: 2.604166666666667e-06, Loss: 0.7714131474494934
+ 98%|█████████▊| 386/395 [57:52<01:22,  9.19s/it]12/26/2026 06:35:11 - INFO - __main__ -   Step: 386, LR: 2.3437500000000002e-06, Loss: 0.727699339389801
+ 98%|█████████▊| 387/395 [58:01<01:14,  9.28s/it]12/26/2026 06:35:21 - INFO - __main__ -   Step: 387, LR: 2.0833333333333334e-06, Loss: 0.732491135597229
+ 98%|█████████▊| 388/395 [58:11<01:06,  9.43s/it]12/26/2026 06:35:30 - INFO - __main__ -   Step: 388, LR: 1.8229166666666669e-06, Loss: 0.8328043818473816
+ 98%|█████████▊| 389/395 [58:20<00:55,  9.31s/it]12/26/2026 06:35:39 - INFO - __main__ -   Step: 389, LR: 1.5625e-06, Loss: 0.8506015539169312
+ 99%|█████████▊| 390/395 [58:29<00:45,  9.09s/it]12/26/2026 06:35:48 - INFO - __main__ -   Step: 390, LR: 1.3020833333333335e-06, Loss: 0.6932969689369202
+ 99%|█████████▉| 391/395 [58:38<00:36,  9.02s/it]12/26/2026 06:35:57 - INFO - __main__ -   Step: 391, LR: 1.0416666666666667e-06, Loss: 0.8144274950027466
+ 99%|█████████▉| 392/395 [58:47<00:27,  9.22s/it]12/26/2026 06:36:06 - INFO - __main__ -   Step: 392, LR: 7.8125e-07, Loss: 0.7499704360961914
+ 99%|█████████▉| 393/395 [58:55<00:17,  8.92s/it]12/26/2026 06:36:14 - INFO - __main__ -   Step: 393, LR: 5.208333333333334e-07, Loss: 0.7569761872291565
+100%|█████████▉| 394/395 [59:04<00:08,  8.85s/it]12/26/2026 06:36:24 - INFO - __main__ -   Step: 394, LR: 2.604166666666667e-07, Loss: 0.7355508208274841
+100%|██████████| 395/395 [59:06<00:00,  6.84s/it]12/26/2026 06:36:25 - INFO - __main__ -   Step: 395, LR: 0.0, Loss: 0.8087803522745768
+tokenizer config file saved in /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset/epoch_5.incomplete/tokenizer_config.json
+Special tokens file saved in /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset/epoch_5.incomplete/special_tokens_map.json
+12/26/2026 06:36:30 - INFO - __main__ - Saved epoch 5 checkpoint at optimizer step 395: /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/random_dataset/epoch_5
+12/26/2026 06:36:31 - INFO - __main__ - Rank 3: peak CUDA allocated = 22.55 GiB, reserved = 29.26 GiB
+12/26/2026 06:36:31 - INFO - __main__ - Rank 0: peak CUDA allocated = 22.55 GiB, reserved = 29.10 GiB
+100%|██████████| 395/395 [59:12<00:00,  8.99s/it]
+12/26/2026 06:36:31 - INFO - __main__ - Rank 2: peak CUDA allocated = 22.55 GiB, reserved = 29.29 GiB
+12/26/2026 06:36:31 - INFO - __main__ - Rank 1: peak CUDA allocated = 22.55 GiB, reserved = 29.10 GiB

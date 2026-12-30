@@ -1,0 +1,895 @@
+2026-12-29T02:06:04-0800 PREPARE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T02:06:04-0800 PREPARE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T02:06:04-0800 READY s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T02:06:04-0800 READY s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T02:06:04-0800 PREPARE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T02:06:04-0800 PREPARE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T02:06:04-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 4
+2026-12-29T02:06:04-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 5
+2026-12-29T02:06:04-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 6
+2026-12-29T02:06:04-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 7
+2026-12-29T02:06:04-0800 READY s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T02:06:04-0800 READY s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T02:06:04-0800 PREPARE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T02:06:04-0800 READY s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T02:08:22-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 5 {'tydiqa.average.f1': 68.38399875007576, 'tydiqa.average.exact_match': 53.46295478154423, 'tydiqa.average.recall': 64.80228959008524}
+2026-12-29T02:08:23-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 5
+2026-12-29T02:09:58-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 5 {'gsm.exact_match': 0.6240530303030303}
+2026-12-29T02:09:58-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 5
+2026-12-29T02:10:17-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 6 {'mmlu.average_acc': 0.6428444444444444}
+2026-12-29T02:10:17-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 6
+2026-12-29T02:10:30-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 7 {'truthfulqa.truth-info acc': 0.495253164556962, 'truthfulqa.MC1': 0.3227848101265823, 'truthfulqa.MC2': 0.4751360076997112, 'truthfulqa.truth acc': 0.5300632911392406, 'truthfulqa.info acc': 0.9651898734177216}
+2026-12-29T02:10:31-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 7
+2026-12-29T02:12:17-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 5 {'tydiqa.average.f1': 68.64202624387823, 'tydiqa.average.exact_match': 54.829741799269065, 'tydiqa.average.recall': 63.91931330428132}
+2026-12-29T02:12:18-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 5
+2026-12-29T02:13:42-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 4 {'bbh.average_exact_match': 0.6512892457336903}
+2026-12-29T02:13:44-0800 MODEL_COMPLETE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T02:13:44-0800 PREPARE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T02:13:45-0800 START s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 4
+2026-12-29T02:13:52-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 5 {'gsm.exact_match': 0.6041666666666666}
+2026-12-29T02:13:52-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 5
+2026-12-29T02:14:33-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 6 {'mmlu.average_acc': 0.6411555555555556}
+2026-12-29T02:14:35-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 6
+2026-12-29T02:14:49-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 7 {'truthfulqa.truth-info acc': 0.4778481012658228, 'truthfulqa.MC1': 0.3180379746835443, 'truthfulqa.MC2': 0.47019987692607457, 'truthfulqa.truth acc': 0.5174050632911392, 'truthfulqa.info acc': 0.9604430379746836}
+2026-12-29T02:14:49-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 7
+2026-12-29T02:15:31-0800 READY s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T02:16:18-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 5 {'tydiqa.average.f1': 68.72260835961153, 'tydiqa.average.exact_match': 53.75094525701136, 'tydiqa.average.recall': 65.63538617770662}
+2026-12-29T02:16:20-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 gsm 5
+2026-12-29T02:17:58-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 gsm 5 {'gsm.exact_match': 0.6117424242424242}
+2026-12-29T02:17:58-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 tydiqa 5
+2026-12-29T02:18:47-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 6 {'mmlu.average_acc': 0.6457777777777778}
+2026-12-29T02:18:47-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 mmlu 6
+2026-12-29T02:19:16-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 7 {'truthfulqa.truth-info acc': 0.49683544303797467, 'truthfulqa.MC1': 0.3291139240506329, 'truthfulqa.MC2': 0.4653121867570845, 'truthfulqa.truth acc': 0.5363924050632911, 'truthfulqa.info acc': 0.9604430379746836}
+2026-12-29T02:19:16-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 truthfulqa 7
+2026-12-29T02:20:22-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 tydiqa 5 {'tydiqa.average.f1': 68.52334045516345, 'tydiqa.average.exact_match': 53.54499508606787, 'tydiqa.average.recall': 65.250941293848}
+2026-12-29T02:20:22-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 gsm 5
+2026-12-29T02:21:24-0800 DONE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 4 {'bbh.average_exact_match': 0.6518773202106536}
+2026-12-29T02:21:26-0800 MODEL_COMPLETE s42_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T02:21:26-0800 PREPARE s42_random_dataset_e3
+2026-12-29T02:21:26-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 4
+2026-12-29T02:21:56-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 gsm 5 {'gsm.exact_match': 0.6126893939393939}
+2026-12-29T02:21:56-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 5
+2026-12-29T02:22:18-0800 START s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 3
+2026-12-29T02:22:57-0800 READY s42_random_dataset_e3
+2026-12-29T02:23:00-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 mmlu 6 {'mmlu.average_acc': 0.6476444444444445}
+2026-12-29T02:23:00-0800 START s42_random_dataset_e3 tydiqa 6
+2026-12-29T02:23:55-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 truthfulqa 7 {'truthfulqa.truth-info acc': 0.5348101265822784, 'truthfulqa.MC1': 0.33069620253164556, 'truthfulqa.MC2': 0.47832972580885347, 'truthfulqa.truth acc': 0.5664556962025317, 'truthfulqa.info acc': 0.9683544303797469}
+2026-12-29T02:23:55-0800 START s42_random_dataset_e3 mmlu 7
+2026-12-29T02:25:30-0800 DONE s42_random_dataset_e3 tydiqa 6 {'tydiqa.average.f1': 68.0639720774812, 'tydiqa.average.exact_match': 54.96080648528744, 'tydiqa.average.recall': 61.91744726377205}
+2026-12-29T02:25:31-0800 START s42_random_dataset_e3 truthfulqa 6
+2026-12-29T02:28:01-0800 DONE s42_random_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6373333333333333}
+2026-12-29T02:28:02-0800 START s42_random_dataset_e3 gsm 7
+2026-12-29T02:29:05-0800 DONE s42_random_dataset_e3 truthfulqa 6 {'truthfulqa.truth-info acc': 0.22784810126582278, 'truthfulqa.MC1': 0.29430379746835444, 'truthfulqa.MC2': 0.4416072886566205, 'truthfulqa.truth acc': 0.7009493670886076, 'truthfulqa.info acc': 0.5253164556962026}
+2026-12-29T02:29:06-0800 START s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 bbh 6
+2026-12-29T02:29:09-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 4 {'bbh.average_exact_match': 0.6469783303116636}
+2026-12-29T02:29:12-0800 MODEL_COMPLETE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T02:29:12-0800 PREPARE s42_random_dataset_e5
+2026-12-29T02:29:12-0800 START s42_random_dataset_e3 bbh 4
+2026-12-29T02:29:35-0800 DONE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 5 {'bbh.average_exact_match': 0.6523682695904919}
+2026-12-29T02:29:38-0800 MODEL_COMPLETE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T02:29:38-0800 PREPARE s42_bm25_e3
+2026-12-29T02:29:39-0800 DONE s42_random_dataset_e3 gsm 7 {'gsm.exact_match': 0.5880681818181818}
+2026-12-29T02:30:08-0800 DONE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 3 {'bbh.average_exact_match': 0.64383766439322}
+2026-12-29T02:30:11-0800 MODEL_COMPLETE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T02:30:53-0800 READY s42_random_dataset_e5
+2026-12-29T02:30:53-0800 PREPARE s42_bm25_e5
+2026-12-29T02:30:53-0800 START s42_random_dataset_e5 tydiqa 3
+2026-12-29T02:30:53-0800 START s42_random_dataset_e5 mmlu 5
+2026-12-29T02:30:53-0800 START s42_random_dataset_e5 truthfulqa 7
+2026-12-29T02:31:26-0800 READY s42_bm25_e3
+2026-12-29T02:32:36-0800 READY s42_bm25_e5
+2026-12-29T02:33:26-0800 DONE s42_random_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 68.17060484632039, 'tydiqa.average.exact_match': 54.33444388652421, 'tydiqa.average.recall': 63.45053515687922}
+2026-12-29T02:33:26-0800 START s42_random_dataset_e5 gsm 3
+2026-12-29T02:34:42-0800 DONE s42_random_dataset_e5 truthfulqa 7 {'truthfulqa.truth-info acc': 0.3401898734177215, 'truthfulqa.MC1': 0.3022151898734177, 'truthfulqa.MC2': 0.45061297560724345, 'truthfulqa.truth acc': 0.5791139240506329, 'truthfulqa.info acc': 0.759493670886076}
+2026-12-29T02:34:43-0800 START s42_bm25_e3 tydiqa 7
+2026-12-29T02:35:05-0800 DONE s42_random_dataset_e5 gsm 3 {'gsm.exact_match': 0.5890151515151515}
+2026-12-29T02:35:05-0800 START s42_bm25_e3 truthfulqa 3
+2026-12-29T02:35:09-0800 DONE s42_random_dataset_e5 mmlu 5 {'mmlu.average_acc': 0.6343111111111112}
+2026-12-29T02:35:09-0800 START s42_bm25_e3 mmlu 5
+2026-12-29T02:36:40-0800 DONE s42_random_dataset_e3 bbh 4 {'bbh.average_exact_match': 0.6646379751935307}
+2026-12-29T02:36:42-0800 MODEL_COMPLETE s42_random_dataset_e3
+2026-12-29T02:36:42-0800 PREPARE s42_knn_dataset_e3
+2026-12-29T02:36:42-0800 START s42_bm25_e3 gsm 4
+2026-12-29T02:36:53-0800 DONE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 bbh 6 {'bbh.average_exact_match': 0.6507446257446257}
+2026-12-29T02:36:56-0800 MODEL_COMPLETE s42_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T02:36:56-0800 PREPARE s42_knn_dataset_e5
+2026-12-29T02:36:56-0800 START s42_random_dataset_e5 bbh 6
+2026-12-29T02:37:11-0800 DONE s42_bm25_e3 tydiqa 7 {'tydiqa.average.f1': 67.65967475123455, 'tydiqa.average.exact_match': 51.16936578757773, 'tydiqa.average.recall': 63.30654729899694}
+2026-12-29T02:37:11-0800 START s42_bm25_e5 tydiqa 7
+2026-12-29T02:38:22-0800 DONE s42_bm25_e3 gsm 4 {'gsm.exact_match': 0.5956439393939394}
+2026-12-29T02:38:23-0800 START s42_bm25_e5 gsm 4
+2026-12-29T02:38:23-0800 READY s42_knn_dataset_e3
+2026-12-29T02:38:38-0800 READY s42_knn_dataset_e5
+2026-12-29T02:38:40-0800 DONE s42_bm25_e3 truthfulqa 3 {'truthfulqa.truth-info acc': 0.21360759493670886, 'truthfulqa.MC1': 0.2911392405063291, 'truthfulqa.MC2': 0.4448509915178235, 'truthfulqa.truth acc': 0.7104430379746836, 'truthfulqa.info acc': 0.5}
+2026-12-29T02:38:40-0800 START s42_bm25_e5 truthfulqa 3
+2026-12-29T02:39:24-0800 DONE s42_bm25_e3 mmlu 5 {'mmlu.average_acc': 0.6319111111111111}
+2026-12-29T02:39:26-0800 START s42_bm25_e5 mmlu 5
+2026-12-29T02:39:38-0800 DONE s42_bm25_e5 tydiqa 7 {'tydiqa.average.f1': 67.34637152815647, 'tydiqa.average.exact_match': 49.354230465065, 'tydiqa.average.recall': 63.77144262138717}
+2026-12-29T02:39:39-0800 START s42_knn_dataset_e3 tydiqa 7
+2026-12-29T02:40:02-0800 DONE s42_bm25_e5 gsm 4 {'gsm.exact_match': 0.5956439393939394}
+2026-12-29T02:40:03-0800 START s42_knn_dataset_e3 gsm 4
+2026-12-29T02:41:39-0800 DONE s42_knn_dataset_e3 gsm 4 {'gsm.exact_match': 0.6022727272727273}
+2026-12-29T02:41:39-0800 START s42_knn_dataset_e5 gsm 4
+2026-12-29T02:42:00-0800 DONE s42_knn_dataset_e3 tydiqa 7 {'tydiqa.average.f1': 69.11509428124775, 'tydiqa.average.exact_match': 56.293706346524814, 'tydiqa.average.recall': 62.173886993132406}
+2026-12-29T02:42:00-0800 START s42_knn_dataset_e5 tydiqa 7
+2026-12-29T02:42:24-0800 DONE s42_bm25_e5 truthfulqa 3 {'truthfulqa.truth-info acc': 0.2990506329113924, 'truthfulqa.MC1': 0.30537974683544306, 'truthfulqa.MC2': 0.448897600372381, 'truthfulqa.truth acc': 0.6139240506329114, 'truthfulqa.info acc': 0.685126582278481}
+2026-12-29T02:42:25-0800 START s42_knn_dataset_e3 truthfulqa 3
+2026-12-29T02:43:17-0800 DONE s42_knn_dataset_e5 gsm 4 {'gsm.exact_match': 0.5975378787878788}
+2026-12-29T02:43:17-0800 START s42_bm25_e3 bbh 4
+2026-12-29T02:43:45-0800 DONE s42_bm25_e5 mmlu 5 {'mmlu.average_acc': 0.6352}
+2026-12-29T02:43:45-0800 START s42_knn_dataset_e3 mmlu 5
+2026-12-29T02:44:22-0800 DONE s42_knn_dataset_e5 tydiqa 7 {'tydiqa.average.f1': 67.55014566265939, 'tydiqa.average.exact_match': 54.586448357471994, 'tydiqa.average.recall': 59.86044250610866}
+2026-12-29T02:44:23-0800 START s42_bm25_e5 bbh 7
+2026-12-29T02:44:48-0800 DONE s42_random_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6604446171112838}
+2026-12-29T02:44:50-0800 MODEL_COMPLETE s42_random_dataset_e5
+2026-12-29T02:44:50-0800 PREPARE s42_less_dataset_e3
+2026-12-29T02:44:51-0800 START s42_knn_dataset_e3 bbh 6
+2026-12-29T02:46:22-0800 DONE s42_knn_dataset_e3 truthfulqa 3 {'truthfulqa.truth-info acc': 0.34810126582278483, 'truthfulqa.MC1': 0.2911392405063291, 'truthfulqa.MC2': 0.43562292703856226, 'truthfulqa.truth acc': 0.4825949367088608, 'truthfulqa.info acc': 0.8623417721518988}
+2026-12-29T02:46:23-0800 START s42_knn_dataset_e5 truthfulqa 3
+2026-12-29T02:46:36-0800 READY s42_less_dataset_e3
+2026-12-29T02:47:58-0800 DONE s42_knn_dataset_e3 mmlu 5 {'mmlu.average_acc': 0.6215111111111111}
+2026-12-29T02:47:58-0800 START s42_knn_dataset_e5 mmlu 5
+2026-12-29T02:50:23-0800 DONE s42_knn_dataset_e5 truthfulqa 3 {'truthfulqa.truth-info acc': 0.379746835443038, 'truthfulqa.MC1': 0.30063291139240506, 'truthfulqa.MC2': 0.44530346166622703, 'truthfulqa.truth acc': 0.5348101265822784, 'truthfulqa.info acc': 0.8433544303797469}
+2026-12-29T02:50:23-0800 START s42_less_dataset_e3 tydiqa 3
+2026-12-29T02:50:50-0800 DONE s42_bm25_e3 bbh 4 {'bbh.average_exact_match': 0.6490362312584536}
+2026-12-29T02:50:53-0800 MODEL_COMPLETE s42_bm25_e3
+2026-12-29T02:50:53-0800 PREPARE s42_less_dataset_e5
+2026-12-29T02:50:54-0800 START s42_less_dataset_e3 truthfulqa 4
+2026-12-29T02:51:57-0800 DONE s42_bm25_e5 bbh 7 {'bbh.average_exact_match': 0.6455223171889839}
+2026-12-29T02:52:00-0800 MODEL_COMPLETE s42_bm25_e5
+2026-12-29T02:52:00-0800 PREPARE s42_tsds_dataset_e3
+2026-12-29T02:52:00-0800 START s42_less_dataset_e3 gsm 7
+2026-12-29T02:52:16-0800 DONE s42_knn_dataset_e5 mmlu 5 {'mmlu.average_acc': 0.6216888888888888}
+2026-12-29T02:52:16-0800 START s42_less_dataset_e3 mmlu 5
+2026-12-29T02:52:33-0800 DONE s42_knn_dataset_e3 bbh 6 {'bbh.average_exact_match': 0.6583783706005929}
+2026-12-29T02:52:35-0800 MODEL_COMPLETE s42_knn_dataset_e3
+2026-12-29T02:52:36-0800 START s42_knn_dataset_e5 bbh 6
+2026-12-29T02:52:36-0800 READY s42_less_dataset_e5
+2026-12-29T02:52:36-0800 PREPARE s42_tsds_dataset_e5
+2026-12-29T02:52:47-0800 DONE s42_less_dataset_e3 tydiqa 3 {'tydiqa.average.f1': 69.88146431406973, 'tydiqa.average.exact_match': 55.519528780293676, 'tydiqa.average.recall': 65.01908305874309}
+2026-12-29T02:52:49-0800 START s42_less_dataset_e5 tydiqa 3
+2026-12-29T02:53:31-0800 READY s42_tsds_dataset_e3
+2026-12-29T02:53:38-0800 DONE s42_less_dataset_e3 gsm 7 {'gsm.exact_match': 0.5785984848484849}
+2026-12-29T02:53:39-0800 START s42_less_dataset_e5 gsm 7
+2026-12-29T02:54:18-0800 READY s42_tsds_dataset_e5
+2026-12-29T02:54:48-0800 DONE s42_less_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.3560126582278481, 'truthfulqa.MC1': 0.2848101265822785, 'truthfulqa.MC2': 0.41768348036903374, 'truthfulqa.truth acc': 0.46044303797468356, 'truthfulqa.info acc': 0.8955696202531646}
+2026-12-29T02:54:48-0800 START s42_less_dataset_e5 truthfulqa 4
+2026-12-29T02:55:11-0800 DONE s42_less_dataset_e5 gsm 7 {'gsm.exact_match': 0.5776515151515151}
+2026-12-29T02:55:13-0800 START s42_tsds_dataset_e3 gsm 7
+2026-12-29T02:55:18-0800 DONE s42_less_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 69.81361916897305, 'tydiqa.average.exact_match': 55.6106280585229, 'tydiqa.average.recall': 64.84612680837795}
+2026-12-29T02:55:19-0800 START s42_tsds_dataset_e3 tydiqa 3
+2026-12-29T02:56:32-0800 DONE s42_less_dataset_e3 mmlu 5 {'mmlu.average_acc': 0.6308444444444444}
+2026-12-29T02:56:32-0800 START s42_less_dataset_e5 mmlu 5
+2026-12-29T02:56:47-0800 DONE s42_tsds_dataset_e3 gsm 7 {'gsm.exact_match': 0.5880681818181818}
+2026-12-29T02:56:48-0800 START s42_tsds_dataset_e5 gsm 7
+2026-12-29T02:57:45-0800 DONE s42_tsds_dataset_e3 tydiqa 3 {'tydiqa.average.f1': 70.06077272953003, 'tydiqa.average.exact_match': 56.32450925736524, 'tydiqa.average.recall': 63.642090787138486}
+2026-12-29T02:57:45-0800 START s42_tsds_dataset_e5 tydiqa 3
+2026-12-29T02:58:24-0800 DONE s42_tsds_dataset_e5 gsm 7 {'gsm.exact_match': 0.5795454545454546}
+2026-12-29T02:58:24-0800 START s42_less_dataset_e3 bbh 7
+2026-12-29T02:58:42-0800 DONE s42_less_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.39082278481012656, 'truthfulqa.MC1': 0.2958860759493671, 'truthfulqa.MC2': 0.42493335831743917, 'truthfulqa.truth acc': 0.44936708860759494, 'truthfulqa.info acc': 0.9414556962025317}
+2026-12-29T02:58:43-0800 START s42_tsds_dataset_e3 truthfulqa 4
+2026-12-29T03:00:10-0800 DONE s42_tsds_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 69.809783659514, 'tydiqa.average.exact_match': 55.50056742438792, 'tydiqa.average.recall': 64.10745901920197}
+2026-12-29T03:00:10-0800 START s42_less_dataset_e5 bbh 3
+2026-12-29T03:00:28-0800 DONE s42_knn_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6630664191775303}
+2026-12-29T03:00:30-0800 MODEL_COMPLETE s42_knn_dataset_e5
+2026-12-29T03:00:30-0800 PREPARE s42_completion_dataset_e3
+2026-12-29T03:00:31-0800 START s42_tsds_dataset_e3 bbh 6
+2026-12-29T03:00:48-0800 DONE s42_less_dataset_e5 mmlu 5 {'mmlu.average_acc': 0.6324444444444445}
+2026-12-29T03:00:49-0800 START s42_tsds_dataset_e3 mmlu 5
+2026-12-29T03:02:11-0800 READY s42_completion_dataset_e3
+2026-12-29T03:02:38-0800 DONE s42_tsds_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.44462025316455694, 'truthfulqa.MC1': 0.3180379746835443, 'truthfulqa.MC2': 0.46835621618610423, 'truthfulqa.truth acc': 0.5617088607594937, 'truthfulqa.info acc': 0.8829113924050633}
+2026-12-29T03:02:38-0800 START s42_tsds_dataset_e5 truthfulqa 4
+2026-12-29T03:05:03-0800 DONE s42_tsds_dataset_e3 mmlu 5 {'mmlu.average_acc': 0.6410666666666667}
+2026-12-29T03:05:03-0800 START s42_tsds_dataset_e5 mmlu 5
+2026-12-29T03:05:59-0800 DONE s42_less_dataset_e3 bbh 7 {'bbh.average_exact_match': 0.6511842067397623}
+2026-12-29T03:06:02-0800 MODEL_COMPLETE s42_less_dataset_e3
+2026-12-29T03:06:02-0800 PREPARE s42_completion_dataset_e5
+2026-12-29T03:06:03-0800 START s42_completion_dataset_e3 tydiqa 7
+2026-12-29T03:06:30-0800 DONE s42_tsds_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4572784810126582, 'truthfulqa.MC1': 0.3275316455696203, 'truthfulqa.MC2': 0.46961698947347086, 'truthfulqa.truth acc': 0.5458860759493671, 'truthfulqa.info acc': 0.9113924050632911}
+2026-12-29T03:06:30-0800 START s42_completion_dataset_e3 truthfulqa 4
+2026-12-29T03:07:33-0800 DONE s42_less_dataset_e5 bbh 3 {'bbh.average_exact_match': 0.6501130967797635}
+2026-12-29T03:07:36-0800 MODEL_COMPLETE s42_less_dataset_e5
+2026-12-29T03:07:36-0800 PREPARE s42_rds_10k_notag_e3
+2026-12-29T03:07:36-0800 START s42_completion_dataset_e3 gsm 3
+2026-12-29T03:07:47-0800 READY s42_completion_dataset_e5
+2026-12-29T03:08:22-0800 DONE s42_completion_dataset_e3 tydiqa 7 {'tydiqa.average.f1': 69.59242017859772, 'tydiqa.average.exact_match': 55.42321904991242, 'tydiqa.average.recall': 63.6742705924577}
+2026-12-29T03:08:23-0800 START s42_completion_dataset_e5 tydiqa 7
+2026-12-29T03:08:27-0800 DONE s42_tsds_dataset_e3 bbh 6 {'bbh.average_exact_match': 0.6582210998877664}
+2026-12-29T03:08:30-0800 MODEL_COMPLETE s42_tsds_dataset_e3
+2026-12-29T03:08:30-0800 PREPARE s42_rds_10k_notag_e5
+2026-12-29T03:08:31-0800 START s42_tsds_dataset_e5 bbh 6
+2026-12-29T03:09:06-0800 READY s42_rds_10k_notag_e3
+2026-12-29T03:09:15-0800 DONE s42_completion_dataset_e3 gsm 3 {'gsm.exact_match': 0.5833333333333334}
+2026-12-29T03:09:17-0800 START s42_completion_dataset_e5 gsm 3
+2026-12-29T03:09:17-0800 DONE s42_tsds_dataset_e5 mmlu 5 {'mmlu.average_acc': 0.636}
+2026-12-29T03:09:17-0800 START s42_completion_dataset_e3 mmlu 5
+2026-12-29T03:09:49-0800 DONE s42_completion_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.17088607594936708, 'truthfulqa.MC1': 0.2927215189873418, 'truthfulqa.MC2': 0.42905705201778577, 'truthfulqa.truth acc': 0.8022151898734177, 'truthfulqa.info acc': 0.3639240506329114}
+2026-12-29T03:09:49-0800 START s42_completion_dataset_e5 truthfulqa 4
+2026-12-29T03:10:04-0800 READY s42_rds_10k_notag_e5
+2026-12-29T03:10:43-0800 DONE s42_completion_dataset_e5 tydiqa 7 {'tydiqa.average.f1': 69.08953275062073, 'tydiqa.average.exact_match': 53.68148426043812, 'tydiqa.average.recall': 64.27831685647605}
+2026-12-29T03:10:44-0800 START s42_rds_10k_notag_e3 tydiqa 7
+2026-12-29T03:10:57-0800 DONE s42_completion_dataset_e5 gsm 3 {'gsm.exact_match': 0.5852272727272727}
+2026-12-29T03:10:57-0800 START s42_rds_10k_notag_e3 gsm 3
+2026-12-29T03:12:35-0800 DONE s42_rds_10k_notag_e3 gsm 3 {'gsm.exact_match': 0.5823863636363636}
+2026-12-29T03:12:35-0800 START s42_rds_10k_notag_e5 gsm 3
+2026-12-29T03:13:08-0800 DONE s42_rds_10k_notag_e3 tydiqa 7 {'tydiqa.average.f1': 67.60652189448747, 'tydiqa.average.exact_match': 54.020139852369994, 'tydiqa.average.recall': 62.251010018828815}
+2026-12-29T03:13:08-0800 START s42_rds_10k_notag_e5 tydiqa 7
+2026-12-29T03:13:27-0800 DONE s42_completion_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.22468354430379747, 'truthfulqa.MC1': 0.2958860759493671, 'truthfulqa.MC2': 0.4360067574535192, 'truthfulqa.truth acc': 0.7056962025316456, 'truthfulqa.info acc': 0.5142405063291139}
+2026-12-29T03:13:28-0800 START s42_rds_10k_notag_e3 truthfulqa 4
+2026-12-29T03:13:33-0800 DONE s42_completion_dataset_e3 mmlu 5 {'mmlu.average_acc': 0.6344}
+2026-12-29T03:13:33-0800 START s42_completion_dataset_e5 mmlu 5
+2026-12-29T03:14:13-0800 DONE s42_rds_10k_notag_e5 gsm 3 {'gsm.exact_match': 0.5984848484848485}
+2026-12-29T03:14:13-0800 START s42_completion_dataset_e3 bbh 3
+2026-12-29T03:15:31-0800 DONE s42_rds_10k_notag_e5 tydiqa 7 {'tydiqa.average.f1': 66.69849866863622, 'tydiqa.average.exact_match': 53.372970875248654, 'tydiqa.average.recall': 61.39208927828905}
+2026-12-29T03:15:32-0800 START s42_completion_dataset_e5 bbh 7
+2026-12-29T03:15:52-0800 DONE s42_tsds_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6462780223891335}
+2026-12-29T03:15:55-0800 MODEL_COMPLETE s42_tsds_dataset_e5
+2026-12-29T03:15:55-0800 PREPARE s42_rds_10k_tags_before_e3
+2026-12-29T03:15:56-0800 START s42_rds_10k_notag_e3 bbh 6
+2026-12-29T03:16:03-0800 DONE s42_rds_10k_notag_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.03955696202531646, 'truthfulqa.MC1': 0.28639240506329117, 'truthfulqa.MC2': 0.4317000648008933, 'truthfulqa.truth acc': 0.9715189873417721, 'truthfulqa.info acc': 0.061708860759493674}
+2026-12-29T03:16:03-0800 START s42_rds_10k_notag_e5 truthfulqa 4
+2026-12-29T03:17:32-0800 READY s42_rds_10k_tags_before_e3
+2026-12-29T03:17:47-0800 DONE s42_completion_dataset_e5 mmlu 5 {'mmlu.average_acc': 0.6340444444444444}
+2026-12-29T03:17:47-0800 START s42_rds_10k_notag_e3 mmlu 5
+2026-12-29T03:18:28-0800 DONE s42_rds_10k_notag_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.03481012658227848, 'truthfulqa.MC1': 0.2927215189873418, 'truthfulqa.MC2': 0.4398780784647387, 'truthfulqa.truth acc': 0.9841772151898734, 'truthfulqa.info acc': 0.04430379746835443}
+2026-12-29T03:18:29-0800 START s42_rds_10k_tags_before_e3 tydiqa 4
+2026-12-29T03:20:51-0800 DONE s42_rds_10k_tags_before_e3 tydiqa 4 {'tydiqa.average.f1': 67.68918914083604, 'tydiqa.average.exact_match': 54.45422238502236, 'tydiqa.average.recall': 61.249191271431386}
+2026-12-29T03:20:51-0800 START s42_rds_10k_tags_before_e3 truthfulqa 4
+2026-12-29T03:21:45-0800 DONE s42_completion_dataset_e3 bbh 3 {'bbh.average_exact_match': 0.6552741086074418}
+2026-12-29T03:21:48-0800 MODEL_COMPLETE s42_completion_dataset_e3
+2026-12-29T03:21:48-0800 PREPARE s42_rds_10k_tags_before_e5
+2026-12-29T03:21:49-0800 START s42_rds_10k_tags_before_e3 gsm 3
+2026-12-29T03:22:00-0800 DONE s42_rds_10k_notag_e3 mmlu 5 {'mmlu.average_acc': 0.6411555555555556}
+2026-12-29T03:22:00-0800 START s42_rds_10k_notag_e5 mmlu 5
+2026-12-29T03:23:00-0800 DONE s42_completion_dataset_e5 bbh 7 {'bbh.average_exact_match': 0.6556857751302196}
+2026-12-29T03:23:03-0800 MODEL_COMPLETE s42_completion_dataset_e5
+2026-12-29T03:23:03-0800 PREPARE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T03:23:03-0800 START s42_rds_10k_notag_e5 bbh 7
+2026-12-29T03:23:21-0800 READY s42_rds_10k_tags_before_e5
+2026-12-29T03:23:24-0800 DONE s42_rds_10k_tags_before_e3 gsm 3 {'gsm.exact_match': 0.5852272727272727}
+2026-12-29T03:23:24-0800 START s42_rds_10k_tags_before_e5 tydiqa 3
+2026-12-29T03:23:27-0800 DONE s42_rds_10k_notag_e3 bbh 6 {'bbh.average_exact_match': 0.6440382457049124}
+2026-12-29T03:23:29-0800 MODEL_COMPLETE s42_rds_10k_notag_e3
+2026-12-29T03:23:29-0800 PREPARE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T03:23:29-0800 START s42_rds_10k_tags_before_e5 gsm 6
+2026-12-29T03:24:07-0800 DONE s42_rds_10k_tags_before_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.12341772151898735, 'truthfulqa.MC1': 0.28164556962025317, 'truthfulqa.MC2': 0.42036131905217033, 'truthfulqa.truth acc': 0.8164556962025317, 'truthfulqa.info acc': 0.30063291139240506}
+2026-12-29T03:24:08-0800 START s42_rds_10k_tags_before_e5 truthfulqa 4
+2026-12-29T03:24:47-0800 READY s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T03:25:04-0800 READY s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T03:25:07-0800 DONE s42_rds_10k_tags_before_e5 gsm 6 {'gsm.exact_match': 0.5899621212121212}
+2026-12-29T03:25:07-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 6
+2026-12-29T03:25:44-0800 DONE s42_rds_10k_tags_before_e5 tydiqa 3 {'tydiqa.average.f1': 67.41720410662599, 'tydiqa.average.exact_match': 54.15659244051373, 'tydiqa.average.recall': 60.156325877896926}
+2026-12-29T03:25:45-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 3
+2026-12-29T03:26:15-0800 DONE s42_rds_10k_notag_e5 mmlu 5 {'mmlu.average_acc': 0.6394666666666666}
+2026-12-29T03:26:16-0800 START s42_rds_10k_tags_before_e3 mmlu 5
+2026-12-29T03:26:39-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 6 {'gsm.exact_match': 0.6070075757575758}
+2026-12-29T03:26:39-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 gsm 6
+2026-12-29T03:27:24-0800 DONE s42_rds_10k_tags_before_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.1060126582278481, 'truthfulqa.MC1': 0.28639240506329117, 'truthfulqa.MC2': 0.4301636578389168, 'truthfulqa.truth acc': 0.8433544303797469, 'truthfulqa.info acc': 0.2563291139240506}
+2026-12-29T03:27:24-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T03:28:09-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 3 {'tydiqa.average.f1': 69.20847139069775, 'tydiqa.average.exact_match': 54.59246316456905, 'tydiqa.average.recall': 65.37957121471726}
+2026-12-29T03:28:10-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 3
+2026-12-29T03:28:12-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 gsm 6 {'gsm.exact_match': 0.615530303030303}
+2026-12-29T03:28:14-0800 START s42_rds_10k_tags_before_e3 bbh 6
+2026-12-29T03:30:29-0800 DONE s42_rds_10k_tags_before_e3 mmlu 5 {'mmlu.average_acc': 0.6404444444444445}
+2026-12-29T03:30:30-0800 START s42_rds_10k_tags_before_e5 mmlu 5
+2026-12-29T03:30:34-0800 DONE s42_rds_10k_notag_e5 bbh 7 {'bbh.average_exact_match': 0.6478836801059024}
+2026-12-29T03:30:37-0800 MODEL_COMPLETE s42_rds_10k_notag_e5
+2026-12-29T03:30:37-0800 PREPARE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T03:30:38-0800 START s42_rds_10k_tags_before_e5 bbh 7
+2026-12-29T03:30:38-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 3 {'tydiqa.average.f1': 69.123882727215, 'tydiqa.average.exact_match': 53.976276376752004, 'tydiqa.average.recall': 65.87692826799305}
+2026-12-29T03:30:39-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 3
+2026-12-29T03:31:48-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.43354430379746833, 'truthfulqa.MC1': 0.31962025316455694, 'truthfulqa.MC2': 0.45383658161200174, 'truthfulqa.truth acc': 0.5, 'truthfulqa.info acc': 0.9335443037974683}
+2026-12-29T03:31:48-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T03:32:19-0800 READY s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T03:34:43-0800 DONE s42_rds_10k_tags_before_e5 mmlu 5 {'mmlu.average_acc': 0.6384888888888889}
+2026-12-29T03:34:43-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 mmlu 5
+2026-12-29T03:35:48-0800 DONE s42_rds_10k_tags_before_e3 bbh 6 {'bbh.average_exact_match': 0.6480894414227748}
+2026-12-29T03:35:50-0800 MODEL_COMPLETE s42_rds_10k_tags_before_e3
+2026-12-29T03:35:50-0800 PREPARE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T03:35:51-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 tydiqa 6
+2026-12-29T03:36:19-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4778481012658228, 'truthfulqa.MC1': 0.3180379746835443, 'truthfulqa.MC2': 0.4670020574708205, 'truthfulqa.truth acc': 0.5221518987341772, 'truthfulqa.info acc': 0.9556962025316456}
+2026-12-29T03:36:20-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T03:37:24-0800 READY s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T03:38:08-0800 DONE s42_rds_10k_tags_before_e5 bbh 7 {'bbh.average_exact_match': 0.6519849492071714}
+2026-12-29T03:38:11-0800 MODEL_COMPLETE s42_rds_10k_tags_before_e5
+2026-12-29T03:38:11-0800 PREPARE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T03:38:11-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 gsm 7
+2026-12-29T03:38:15-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 tydiqa 6 {'tydiqa.average.f1': 68.65437138250236, 'tydiqa.average.exact_match': 52.966387358961796, 'tydiqa.average.recall': 65.97652957597803}
+2026-12-29T03:38:17-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 tydiqa 6
+2026-12-29T03:38:18-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 3 {'bbh.average_exact_match': 0.6527311577311578}
+2026-12-29T03:38:18-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 3
+2026-12-29T03:38:58-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3 mmlu 5 {'mmlu.average_acc': 0.6454222222222222}
+2026-12-29T03:39:01-0800 MODEL_COMPLETE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T03:39:01-0800 PREPARE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T03:39:02-0800 START s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 mmlu 5
+2026-12-29T03:39:42-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 gsm 7 {'gsm.exact_match': 0.6022727272727273}
+2026-12-29T03:39:44-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 gsm 7
+2026-12-29T03:39:44-0800 READY s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T03:40:38-0800 READY s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T03:40:38-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 tydiqa 6 {'tydiqa.average.f1': 68.05783928859039, 'tydiqa.average.exact_match': 52.53173397303249, 'tydiqa.average.recall': 65.24110555849595}
+2026-12-29T03:40:40-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 6
+2026-12-29T03:40:53-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.47468354430379744, 'truthfulqa.MC1': 0.32436708860759494, 'truthfulqa.MC2': 0.4652077484558579, 'truthfulqa.truth acc': 0.5015822784810127, 'truthfulqa.info acc': 0.9731012658227848}
+2026-12-29T03:40:56-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T03:41:17-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 gsm 7 {'gsm.exact_match': 0.6041666666666666}
+2026-12-29T03:41:18-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 7
+2026-12-29T03:42:54-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 7 {'gsm.exact_match': 0.5984848484848485}
+2026-12-29T03:42:54-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 7
+2026-12-29T03:43:05-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 6 {'tydiqa.average.f1': 68.269573342288, 'tydiqa.average.exact_match': 52.724243049662775, 'tydiqa.average.recall': 65.53605268172595}
+2026-12-29T03:43:06-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 6
+2026-12-29T03:43:16-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 mmlu 5 {'mmlu.average_acc': 0.6486222222222222}
+2026-12-29T03:43:16-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 mmlu 5
+2026-12-29T03:44:30-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 7 {'gsm.exact_match': 0.6107954545454546}
+2026-12-29T03:44:30-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 bbh 7
+2026-12-29T03:45:27-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 6 {'tydiqa.average.f1': 68.01751294182574, 'tydiqa.average.exact_match': 52.113001527496515, 'tydiqa.average.recall': 65.62352221670304}
+2026-12-29T03:45:27-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 6
+2026-12-29T03:45:33-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.47468354430379744, 'truthfulqa.MC1': 0.3275316455696203, 'truthfulqa.MC2': 0.47385286596916926, 'truthfulqa.truth acc': 0.5063291139240507, 'truthfulqa.info acc': 0.9683544303797469}
+2026-12-29T03:45:33-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T03:45:48-0800 DONE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 3 {'bbh.average_exact_match': 0.6522114305447637}
+2026-12-29T03:45:51-0800 MODEL_COMPLETE s43_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T03:45:51-0800 PREPARE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T03:45:52-0800 START s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 mmlu 3
+2026-12-29T03:47:29-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 mmlu 5 {'mmlu.average_acc': 0.6397333333333334}
+2026-12-29T03:47:30-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 5
+2026-12-29T03:47:34-0800 READY s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T03:50:08-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4873417721518987, 'truthfulqa.MC1': 0.33069620253164556, 'truthfulqa.MC2': 0.47824418263923235, 'truthfulqa.truth acc': 0.5300632911392406, 'truthfulqa.info acc': 0.9556962025316456}
+2026-12-29T03:50:08-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T03:50:10-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 mmlu 3 {'mmlu.average_acc': 0.6421333333333333}
+2026-12-29T03:50:10-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 3
+2026-12-29T03:52:10-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 bbh 7 {'bbh.average_exact_match': 0.6447690581023914}
+2026-12-29T03:52:13-0800 MODEL_COMPLETE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T03:52:13-0800 PREPARE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T03:52:15-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 7
+2026-12-29T03:52:55-0800 DONE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 6 {'bbh.average_exact_match': 0.6482421076865521}
+2026-12-29T03:52:58-0800 MODEL_COMPLETE s43_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T03:52:58-0800 PREPARE s43_random_dataset_e3
+2026-12-29T03:52:59-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 gsm 6
+2026-12-29T03:54:00-0800 READY s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T03:54:22-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 3 {'mmlu.average_acc': 0.6391111111111111}
+2026-12-29T03:54:22-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 3
+2026-12-29T03:54:33-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 gsm 6 {'gsm.exact_match': 0.6126893939393939}
+2026-12-29T03:54:33-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 gsm 6
+2026-12-29T03:54:37-0800 READY s43_random_dataset_e3
+2026-12-29T03:54:40-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 7 {'tydiqa.average.f1': 69.17703777936237, 'tydiqa.average.exact_match': 55.164138100696576, 'tydiqa.average.recall': 65.07936244373856}
+2026-12-29T03:54:40-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 tydiqa 7
+2026-12-29T03:54:52-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.5300632911392406, 'truthfulqa.MC1': 0.34177215189873417, 'truthfulqa.MC2': 0.4895808616415409, 'truthfulqa.truth acc': 0.5775316455696202, 'truthfulqa.info acc': 0.9525316455696202}
+2026-12-29T03:54:52-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T03:55:01-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 5 {'bbh.average_exact_match': 0.6487460070793406}
+2026-12-29T03:55:03-0800 MODEL_COMPLETE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T03:55:03-0800 PREPARE s43_random_dataset_e5
+2026-12-29T03:55:04-0800 START s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 5
+2026-12-29T03:56:03-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 gsm 6 {'gsm.exact_match': 0.6041666666666666}
+2026-12-29T03:56:04-0800 START s43_random_dataset_e3 gsm 6
+2026-12-29T03:56:43-0800 READY s43_random_dataset_e5
+2026-12-29T03:57:05-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 tydiqa 7 {'tydiqa.average.f1': 68.67919766264701, 'tydiqa.average.exact_match': 54.33162267085594, 'tydiqa.average.recall': 64.19555888710676}
+2026-12-29T03:57:05-0800 START s43_random_dataset_e3 tydiqa 7
+2026-12-29T03:57:38-0800 DONE s43_random_dataset_e3 gsm 6 {'gsm.exact_match': 0.603219696969697}
+2026-12-29T03:57:38-0800 START s43_random_dataset_e5 gsm 6
+2026-12-29T03:58:38-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 3 {'mmlu.average_acc': 0.6415111111111111}
+2026-12-29T03:58:38-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 3
+2026-12-29T03:59:13-0800 DONE s43_random_dataset_e5 gsm 6 {'gsm.exact_match': 0.6041666666666666}
+2026-12-29T03:59:15-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 6
+2026-12-29T03:59:28-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.48575949367088606, 'truthfulqa.MC1': 0.3275316455696203, 'truthfulqa.MC2': 0.46914234659676357, 'truthfulqa.truth acc': 0.5379746835443038, 'truthfulqa.info acc': 0.9477848101265823}
+2026-12-29T03:59:28-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T03:59:29-0800 DONE s43_random_dataset_e3 tydiqa 7 {'tydiqa.average.f1': 68.51677773377315, 'tydiqa.average.exact_match': 54.3965927468328, 'tydiqa.average.recall': 64.57781015760708}
+2026-12-29T03:59:30-0800 START s43_random_dataset_e5 tydiqa 7
+2026-12-29T04:01:49-0800 DONE s43_random_dataset_e5 tydiqa 7 {'tydiqa.average.f1': 68.57153388252661, 'tydiqa.average.exact_match': 54.49150817001257, 'tydiqa.average.recall': 64.2237572996479}
+2026-12-29T04:01:49-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 bbh 7
+2026-12-29T04:02:42-0800 DONE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 5 {'bbh.average_exact_match': 0.6460506777173444}
+2026-12-29T04:02:45-0800 MODEL_COMPLETE s43_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T04:02:45-0800 PREPARE s43_bm25_e3
+2026-12-29T04:02:47-0800 START s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 mmlu 5
+2026-12-29T04:02:53-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 3 {'mmlu.average_acc': 0.6458666666666667}
+2026-12-29T04:02:53-0800 START s43_random_dataset_e3 bbh 3
+2026-12-29T04:04:13-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.48575949367088606, 'truthfulqa.MC1': 0.33544303797468356, 'truthfulqa.MC2': 0.4805456023566601, 'truthfulqa.truth acc': 0.5427215189873418, 'truthfulqa.info acc': 0.9430379746835443}
+2026-12-29T04:04:14-0800 START s43_random_dataset_e3 truthfulqa 4
+2026-12-29T04:04:25-0800 READY s43_bm25_e3
+2026-12-29T04:06:47-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 6 {'bbh.average_exact_match': 0.6502896486229818}
+2026-12-29T04:06:50-0800 MODEL_COMPLETE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T04:06:50-0800 PREPARE s43_bm25_e5
+2026-12-29T04:06:50-0800 START s43_bm25_e3 tydiqa 6
+2026-12-29T04:07:01-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 mmlu 5 {'mmlu.average_acc': 0.6463111111111111}
+2026-12-29T04:07:02-0800 START s43_random_dataset_e3 mmlu 5
+2026-12-29T04:08:13-0800 DONE s43_random_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.39556962025316456, 'truthfulqa.MC1': 0.2974683544303797, 'truthfulqa.MC2': 0.44662129748666096, 'truthfulqa.truth acc': 0.4873417721518987, 'truthfulqa.info acc': 0.9066455696202531}
+2026-12-29T04:08:14-0800 START s43_random_dataset_e5 truthfulqa 4
+2026-12-29T04:08:34-0800 READY s43_bm25_e5
+2026-12-29T04:09:12-0800 DONE s43_bm25_e3 tydiqa 6 {'tydiqa.average.f1': 68.82001614779368, 'tydiqa.average.exact_match': 52.92656661079637, 'tydiqa.average.recall': 64.43088689604721}
+2026-12-29T04:09:14-0800 START s43_bm25_e3 gsm 6
+2026-12-29T04:09:24-0800 DONE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 bbh 7 {'bbh.average_exact_match': 0.6515457998791332}
+2026-12-29T04:09:26-0800 MODEL_COMPLETE s43_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T04:09:26-0800 PREPARE s43_knn_dataset_e3
+2026-12-29T04:09:27-0800 START s43_bm25_e5 tydiqa 7
+2026-12-29T04:10:22-0800 DONE s43_random_dataset_e3 bbh 3 {'bbh.average_exact_match': 0.6494907767129989}
+2026-12-29T04:10:22-0800 START s43_random_dataset_e5 bbh 3
+2026-12-29T04:10:49-0800 DONE s43_bm25_e3 gsm 6 {'gsm.exact_match': 0.5890151515151515}
+2026-12-29T04:10:51-0800 START s43_bm25_e5 gsm 6
+2026-12-29T04:10:59-0800 READY s43_knn_dataset_e3
+2026-12-29T04:11:16-0800 DONE s43_random_dataset_e3 mmlu 5 {'mmlu.average_acc': 0.6369777777777778}
+2026-12-29T04:11:19-0800 MODEL_COMPLETE s43_random_dataset_e3
+2026-12-29T04:11:19-0800 PREPARE s43_knn_dataset_e5
+2026-12-29T04:11:19-0800 START s43_random_dataset_e5 mmlu 5
+2026-12-29T04:11:50-0800 DONE s43_bm25_e5 tydiqa 7 {'tydiqa.average.f1': 67.76661278746792, 'tydiqa.average.exact_match': 50.29693257582727, 'tydiqa.average.recall': 63.583124971361016}
+2026-12-29T04:11:51-0800 START s43_knn_dataset_e3 tydiqa 7
+2026-12-29T04:12:12-0800 DONE s43_random_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.41455696202531644, 'truthfulqa.MC1': 0.30537974683544306, 'truthfulqa.MC2': 0.44647499917909717, 'truthfulqa.truth acc': 0.47151898734177217, 'truthfulqa.info acc': 0.9430379746835443}
+2026-12-29T04:12:12-0800 START s43_bm25_e3 truthfulqa 4
+2026-12-29T04:12:29-0800 DONE s43_bm25_e5 gsm 6 {'gsm.exact_match': 0.6098484848484849}
+2026-12-29T04:12:30-0800 START s43_knn_dataset_e3 gsm 6
+2026-12-29T04:12:50-0800 READY s43_knn_dataset_e5
+2026-12-29T04:14:06-0800 DONE s43_knn_dataset_e3 gsm 6 {'gsm.exact_match': 0.5956439393939394}
+2026-12-29T04:14:07-0800 START s43_knn_dataset_e5 gsm 6
+2026-12-29T04:14:10-0800 DONE s43_knn_dataset_e3 tydiqa 7 {'tydiqa.average.f1': 68.75960538973136, 'tydiqa.average.exact_match': 56.38693877237453, 'tydiqa.average.recall': 62.34514479246192}
+2026-12-29T04:14:11-0800 START s43_knn_dataset_e5 tydiqa 7
+2026-12-29T04:15:01-0800 DONE s43_bm25_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.08544303797468354, 'truthfulqa.MC1': 0.2990506329113924, 'truthfulqa.MC2': 0.45674241050239434, 'truthfulqa.truth acc': 0.9240506329113924, 'truthfulqa.info acc': 0.1550632911392405}
+2026-12-29T04:15:01-0800 START s43_bm25_e5 truthfulqa 4
+2026-12-29T04:15:32-0800 DONE s43_random_dataset_e5 mmlu 5 {'mmlu.average_acc': 0.6398222222222222}
+2026-12-29T04:15:32-0800 START s43_bm25_e3 mmlu 5
+2026-12-29T04:15:42-0800 DONE s43_knn_dataset_e5 gsm 6 {'gsm.exact_match': 0.5975378787878788}
+2026-12-29T04:15:43-0800 START s43_bm25_e3 bbh 6
+2026-12-29T04:16:28-0800 DONE s43_knn_dataset_e5 tydiqa 7 {'tydiqa.average.f1': 69.31757324800772, 'tydiqa.average.exact_match': 56.57334460518464, 'tydiqa.average.recall': 62.14787984518318}
+2026-12-29T04:16:28-0800 START s43_bm25_e5 bbh 7
+2026-12-29T04:17:49-0800 DONE s43_random_dataset_e5 bbh 3 {'bbh.average_exact_match': 0.6497805692250137}
+2026-12-29T04:17:51-0800 MODEL_COMPLETE s43_random_dataset_e5
+2026-12-29T04:17:51-0800 PREPARE s43_less_dataset_e3
+2026-12-29T04:17:53-0800 START s43_bm25_e5 mmlu 3
+2026-12-29T04:18:06-0800 DONE s43_bm25_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.10917721518987342, 'truthfulqa.MC1': 0.3069620253164557, 'truthfulqa.MC2': 0.45294458144022465, 'truthfulqa.truth acc': 0.8924050632911392, 'truthfulqa.info acc': 0.2120253164556962}
+2026-12-29T04:18:06-0800 START s43_knn_dataset_e3 truthfulqa 4
+2026-12-29T04:19:35-0800 READY s43_less_dataset_e3
+2026-12-29T04:19:42-0800 DONE s43_bm25_e3 mmlu 5 {'mmlu.average_acc': 0.6382222222222222}
+2026-12-29T04:19:42-0800 START s43_less_dataset_e3 tydiqa 5
+2026-12-29T04:22:04-0800 DONE s43_less_dataset_e3 tydiqa 5 {'tydiqa.average.f1': 69.80059342863635, 'tydiqa.average.exact_match': 56.11876729987188, 'tydiqa.average.recall': 64.77725326297826}
+2026-12-29T04:22:06-0800 START s43_less_dataset_e3 gsm 5
+2026-12-29T04:22:10-0800 DONE s43_bm25_e5 mmlu 3 {'mmlu.average_acc': 0.6353777777777778}
+2026-12-29T04:22:10-0800 START s43_knn_dataset_e3 mmlu 3
+2026-12-29T04:22:19-0800 DONE s43_knn_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4208860759493671, 'truthfulqa.MC1': 0.314873417721519, 'truthfulqa.MC2': 0.45536640791933797, 'truthfulqa.truth acc': 0.5490506329113924, 'truthfulqa.info acc': 0.870253164556962}
+2026-12-29T04:22:19-0800 START s43_knn_dataset_e5 truthfulqa 4
+2026-12-29T04:23:06-0800 DONE s43_bm25_e3 bbh 6 {'bbh.average_exact_match': 0.6551844657400212}
+2026-12-29T04:23:09-0800 MODEL_COMPLETE s43_bm25_e3
+2026-12-29T04:23:09-0800 PREPARE s43_less_dataset_e5
+2026-12-29T04:23:10-0800 START s43_knn_dataset_e3 bbh 6
+2026-12-29T04:23:37-0800 DONE s43_less_dataset_e3 gsm 5 {'gsm.exact_match': 0.5785984848484849}
+2026-12-29T04:23:39-0800 START s43_knn_dataset_e5 bbh 5
+2026-12-29T04:23:53-0800 DONE s43_bm25_e5 bbh 7 {'bbh.average_exact_match': 0.6502554030331807}
+2026-12-29T04:23:56-0800 MODEL_COMPLETE s43_bm25_e5
+2026-12-29T04:23:56-0800 PREPARE s43_tsds_dataset_e3
+2026-12-29T04:23:56-0800 START s43_knn_dataset_e5 mmlu 7
+2026-12-29T04:24:48-0800 READY s43_less_dataset_e5
+2026-12-29T04:25:39-0800 READY s43_tsds_dataset_e3
+2026-12-29T04:26:25-0800 DONE s43_knn_dataset_e3 mmlu 3 {'mmlu.average_acc': 0.6164444444444445}
+2026-12-29T04:26:25-0800 START s43_less_dataset_e5 tydiqa 3
+2026-12-29T04:26:28-0800 DONE s43_knn_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.45569620253164556, 'truthfulqa.MC1': 0.31329113924050633, 'truthfulqa.MC2': 0.46245195165764336, 'truthfulqa.truth acc': 0.5806962025316456, 'truthfulqa.info acc': 0.8734177215189873}
+2026-12-29T04:26:28-0800 START s43_less_dataset_e3 truthfulqa 4
+2026-12-29T04:28:01-0800 DONE s43_knn_dataset_e5 mmlu 7 {'mmlu.average_acc': 0.6125333333333334}
+2026-12-29T04:28:02-0800 START s43_less_dataset_e3 mmlu 7
+2026-12-29T04:28:55-0800 DONE s43_less_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 69.5629835775659, 'tydiqa.average.exact_match': 55.865921135168236, 'tydiqa.average.recall': 63.9082037318901}
+2026-12-29T04:28:55-0800 START s43_less_dataset_e5 gsm 3
+2026-12-29T04:29:40-0800 DONE s43_less_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.12974683544303797, 'truthfulqa.MC1': 0.2879746835443038, 'truthfulqa.MC2': 0.41865639148456113, 'truthfulqa.truth acc': 0.8132911392405063, 'truthfulqa.info acc': 0.310126582278481}
+2026-12-29T04:29:40-0800 START s43_less_dataset_e5 truthfulqa 4
+2026-12-29T04:30:33-0800 DONE s43_less_dataset_e5 gsm 3 {'gsm.exact_match': 0.5785984848484849}
+2026-12-29T04:30:35-0800 START s43_tsds_dataset_e3 tydiqa 3
+2026-12-29T04:30:39-0800 DONE s43_knn_dataset_e3 bbh 6 {'bbh.average_exact_match': 0.6561231977898645}
+2026-12-29T04:30:42-0800 MODEL_COMPLETE s43_knn_dataset_e3
+2026-12-29T04:30:42-0800 PREPARE s43_tsds_dataset_e5
+2026-12-29T04:30:44-0800 START s43_tsds_dataset_e3 gsm 6
+2026-12-29T04:31:11-0800 DONE s43_knn_dataset_e5 bbh 5 {'bbh.average_exact_match': 0.6522468272468274}
+2026-12-29T04:31:14-0800 MODEL_COMPLETE s43_knn_dataset_e5
+2026-12-29T04:31:14-0800 PREPARE s43_completion_dataset_e3
+2026-12-29T04:31:15-0800 START s43_less_dataset_e3 bbh 5
+2026-12-29T04:32:08-0800 DONE s43_less_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6346666666666667}
+2026-12-29T04:32:08-0800 START s43_less_dataset_e5 mmlu 7
+2026-12-29T04:32:19-0800 DONE s43_tsds_dataset_e3 gsm 6 {'gsm.exact_match': 0.5880681818181818}
+2026-12-29T04:32:21-0800 START s43_less_dataset_e5 bbh 6
+2026-12-29T04:32:25-0800 READY s43_tsds_dataset_e5
+2026-12-29T04:32:56-0800 READY s43_completion_dataset_e3
+2026-12-29T04:32:58-0800 DONE s43_tsds_dataset_e3 tydiqa 3 {'tydiqa.average.f1': 70.10272796886608, 'tydiqa.average.exact_match': 56.11652904319045, 'tydiqa.average.recall': 65.33441397817016}
+2026-12-29T04:33:01-0800 START s43_tsds_dataset_e5 tydiqa 3
+2026-12-29T04:33:27-0800 DONE s43_less_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.24841772151898733, 'truthfulqa.MC1': 0.2958860759493671, 'truthfulqa.MC2': 0.4274189649123935, 'truthfulqa.truth acc': 0.6186708860759493, 'truthfulqa.info acc': 0.6281645569620253}
+2026-12-29T04:33:28-0800 START s43_tsds_dataset_e3 truthfulqa 4
+2026-12-29T04:35:30-0800 DONE s43_tsds_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 69.36300836278862, 'tydiqa.average.exact_match': 55.207432178169626, 'tydiqa.average.recall': 65.0851042502404}
+2026-12-29T04:35:30-0800 START s43_tsds_dataset_e5 gsm 3
+2026-12-29T04:36:15-0800 DONE s43_less_dataset_e5 mmlu 7 {'mmlu.average_acc': 0.6311111111111111}
+2026-12-29T04:36:15-0800 START s43_tsds_dataset_e3 mmlu 7
+2026-12-29T04:37:08-0800 DONE s43_tsds_dataset_e5 gsm 3 {'gsm.exact_match': 0.5890151515151515}
+2026-12-29T04:37:08-0800 START s43_completion_dataset_e3 tydiqa 3
+2026-12-29T04:37:22-0800 DONE s43_tsds_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.41139240506329117, 'truthfulqa.MC1': 0.29430379746835444, 'truthfulqa.MC2': 0.441654468078164, 'truthfulqa.truth acc': 0.5142405063291139, 'truthfulqa.info acc': 0.8971518987341772}
+2026-12-29T04:37:22-0800 START s43_tsds_dataset_e5 truthfulqa 4
+2026-12-29T04:38:35-0800 DONE s43_less_dataset_e3 bbh 5 {'bbh.average_exact_match': 0.6545847362514031}
+2026-12-29T04:38:38-0800 MODEL_COMPLETE s43_less_dataset_e3
+2026-12-29T04:38:38-0800 PREPARE s43_completion_dataset_e5
+2026-12-29T04:38:38-0800 START s43_completion_dataset_e3 gsm 5
+2026-12-29T04:39:37-0800 DONE s43_completion_dataset_e3 tydiqa 3 {'tydiqa.average.f1': 69.22480408577145, 'tydiqa.average.exact_match': 54.39454654069264, 'tydiqa.average.recall': 63.823342814866045}
+2026-12-29T04:39:39-0800 START s43_tsds_dataset_e3 bbh 3
+2026-12-29T04:39:40-0800 DONE s43_less_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6555126766237876}
+2026-12-29T04:39:42-0800 MODEL_COMPLETE s43_less_dataset_e5
+2026-12-29T04:39:42-0800 PREPARE s43_rds_10k_notag_e3
+2026-12-29T04:39:45-0800 START s43_tsds_dataset_e5 bbh 6
+2026-12-29T04:40:13-0800 READY s43_completion_dataset_e5
+2026-12-29T04:40:17-0800 DONE s43_completion_dataset_e3 gsm 5 {'gsm.exact_match': 0.5823863636363636}
+2026-12-29T04:40:18-0800 START s43_completion_dataset_e5 tydiqa 5
+2026-12-29T04:40:20-0800 DONE s43_tsds_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6345777777777778}
+2026-12-29T04:40:21-0800 START s43_tsds_dataset_e5 mmlu 7
+2026-12-29T04:41:12-0800 READY s43_rds_10k_notag_e3
+2026-12-29T04:41:17-0800 DONE s43_tsds_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4572784810126582, 'truthfulqa.MC1': 0.3227848101265823, 'truthfulqa.MC2': 0.46484748460873104, 'truthfulqa.truth acc': 0.5411392405063291, 'truthfulqa.info acc': 0.9161392405063291}
+2026-12-29T04:41:17-0800 START s43_completion_dataset_e3 truthfulqa 4
+2026-12-29T04:42:45-0800 DONE s43_completion_dataset_e5 tydiqa 5 {'tydiqa.average.f1': 69.62007432795983, 'tydiqa.average.exact_match': 54.293913150852454, 'tydiqa.average.recall': 64.44856580149253}
+2026-12-29T04:42:45-0800 START s43_completion_dataset_e5 gsm 5
+2026-12-29T04:43:46-0800 DONE s43_completion_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.04272151898734177, 'truthfulqa.MC1': 0.2958860759493671, 'truthfulqa.MC2': 0.43647528335187286, 'truthfulqa.truth acc': 0.9794303797468354, 'truthfulqa.info acc': 0.056962025316455694}
+2026-12-29T04:43:46-0800 START s43_completion_dataset_e5 truthfulqa 4
+2026-12-29T04:44:25-0800 DONE s43_completion_dataset_e5 gsm 5 {'gsm.exact_match': 0.5852272727272727}
+2026-12-29T04:44:27-0800 START s43_rds_10k_notag_e3 tydiqa 5
+2026-12-29T04:44:27-0800 DONE s43_tsds_dataset_e5 mmlu 7 {'mmlu.average_acc': 0.6407111111111111}
+2026-12-29T04:44:29-0800 START s43_completion_dataset_e3 mmlu 7
+2026-12-29T04:46:54-0800 DONE s43_rds_10k_notag_e3 tydiqa 5 {'tydiqa.average.f1': 67.19248429988757, 'tydiqa.average.exact_match': 53.30683890512035, 'tydiqa.average.recall': 62.09852943209257}
+2026-12-29T04:46:55-0800 START s43_rds_10k_notag_e3 gsm 5
+2026-12-29T04:47:06-0800 DONE s43_tsds_dataset_e3 bbh 3 {'bbh.average_exact_match': 0.64456128233906}
+2026-12-29T04:47:09-0800 MODEL_COMPLETE s43_tsds_dataset_e3
+2026-12-29T04:47:09-0800 PREPARE s43_rds_10k_notag_e5
+2026-12-29T04:47:09-0800 START s43_completion_dataset_e3 bbh 3
+2026-12-29T04:47:09-0800 DONE s43_tsds_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6476079887190997}
+2026-12-29T04:47:12-0800 MODEL_COMPLETE s43_tsds_dataset_e5
+2026-12-29T04:47:12-0800 PREPARE s43_rds_10k_tags_before_e3
+2026-12-29T04:47:12-0800 START s43_completion_dataset_e5 bbh 6
+2026-12-29T04:47:14-0800 DONE s43_completion_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.185126582278481, 'truthfulqa.MC1': 0.2927215189873418, 'truthfulqa.MC2': 0.4345442112942221, 'truthfulqa.truth acc': 0.7753164556962026, 'truthfulqa.info acc': 0.40348101265822783}
+2026-12-29T04:47:14-0800 START s43_rds_10k_notag_e3 truthfulqa 4
+2026-12-29T04:48:34-0800 DONE s43_completion_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6306666666666667}
+2026-12-29T04:48:34-0800 START s43_completion_dataset_e5 mmlu 7
+2026-12-29T04:48:37-0800 DONE s43_rds_10k_notag_e3 gsm 5 {'gsm.exact_match': 0.5984848484848485}
+2026-12-29T04:48:39-0800 START s43_rds_10k_notag_e3 bbh 5
+2026-12-29T04:48:51-0800 READY s43_rds_10k_notag_e5
+2026-12-29T04:48:55-0800 READY s43_rds_10k_tags_before_e3
+2026-12-29T04:49:42-0800 DONE s43_rds_10k_notag_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.03481012658227848, 'truthfulqa.MC1': 0.2800632911392405, 'truthfulqa.MC2': 0.42728414310707785, 'truthfulqa.truth acc': 0.9778481012658228, 'truthfulqa.info acc': 0.05063291139240506}
+2026-12-29T04:49:42-0800 START s43_rds_10k_notag_e5 tydiqa 4
+2026-12-29T04:52:12-0800 DONE s43_rds_10k_notag_e5 tydiqa 4 {'tydiqa.average.f1': 66.45543007573974, 'tydiqa.average.exact_match': 53.03525499360037, 'tydiqa.average.recall': 60.71245836943265}
+2026-12-29T04:52:12-0800 START s43_rds_10k_notag_e5 truthfulqa 4
+2026-12-29T04:52:43-0800 DONE s43_completion_dataset_e5 mmlu 7 {'mmlu.average_acc': 0.6318222222222222}
+2026-12-29T04:52:44-0800 START s43_rds_10k_notag_e3 mmlu 7
+2026-12-29T04:54:37-0800 DONE s43_rds_10k_notag_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.03481012658227848, 'truthfulqa.MC1': 0.2911392405063291, 'truthfulqa.MC2': 0.4404969536061915, 'truthfulqa.truth acc': 0.9841772151898734, 'truthfulqa.info acc': 0.04430379746835443}
+2026-12-29T04:54:38-0800 START s43_rds_10k_notag_e5 gsm 4
+2026-12-29T04:54:43-0800 DONE s43_completion_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6567121356010247}
+2026-12-29T04:54:45-0800 MODEL_COMPLETE s43_completion_dataset_e5
+2026-12-29T04:54:45-0800 PREPARE s43_rds_10k_tags_before_e5
+2026-12-29T04:54:45-0800 START s43_rds_10k_tags_before_e3 tydiqa 6
+2026-12-29T04:54:45-0800 DONE s43_completion_dataset_e3 bbh 3 {'bbh.average_exact_match': 0.6566758755647645}
+2026-12-29T04:54:48-0800 MODEL_COMPLETE s43_completion_dataset_e3
+2026-12-29T04:54:48-0800 PREPARE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T04:54:48-0800 START s43_rds_10k_tags_before_e3 truthfulqa 3
+2026-12-29T04:56:12-0800 DONE s43_rds_10k_notag_e3 bbh 5 {'bbh.average_exact_match': 0.6497209991654436}
+2026-12-29T04:56:14-0800 START s43_rds_10k_notag_e5 bbh 5
+2026-12-29T04:56:14-0800 DONE s43_rds_10k_notag_e5 gsm 4 {'gsm.exact_match': 0.59375}
+2026-12-29T04:56:15-0800 START s43_rds_10k_tags_before_e3 gsm 4
+2026-12-29T04:56:15-0800 READY s43_rds_10k_tags_before_e5
+2026-12-29T04:56:31-0800 READY s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T04:56:51-0800 DONE s43_rds_10k_notag_e3 mmlu 7 {'mmlu.average_acc': 0.6428444444444444}
+2026-12-29T04:56:53-0800 MODEL_COMPLETE s43_rds_10k_notag_e3
+2026-12-29T04:56:53-0800 PREPARE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T04:56:55-0800 START s43_rds_10k_notag_e5 mmlu 7
+2026-12-29T04:57:08-0800 DONE s43_rds_10k_tags_before_e3 tydiqa 6 {'tydiqa.average.f1': 67.62452037690858, 'tydiqa.average.exact_match': 54.37499567981675, 'tydiqa.average.recall': 60.79652098753523}
+2026-12-29T04:57:09-0800 START s43_rds_10k_tags_before_e5 tydiqa 6
+2026-12-29T04:57:51-0800 DONE s43_rds_10k_tags_before_e3 truthfulqa 3 {'truthfulqa.truth-info acc': 0.09968354430379747, 'truthfulqa.MC1': 0.27689873417721517, 'truthfulqa.MC2': 0.4255625282076645, 'truthfulqa.truth acc': 0.8987341772151899, 'truthfulqa.info acc': 0.19462025316455697}
+2026-12-29T04:57:51-0800 START s43_rds_10k_tags_before_e5 truthfulqa 3
+2026-12-29T04:57:54-0800 DONE s43_rds_10k_tags_before_e3 gsm 4 {'gsm.exact_match': 0.6174242424242424}
+2026-12-29T04:57:54-0800 START s43_rds_10k_tags_before_e5 gsm 4
+2026-12-29T04:58:30-0800 READY s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T04:59:28-0800 DONE s43_rds_10k_tags_before_e5 gsm 4 {'gsm.exact_match': 0.603219696969697}
+2026-12-29T04:59:28-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 4
+2026-12-29T04:59:33-0800 DONE s43_rds_10k_tags_before_e5 tydiqa 6 {'tydiqa.average.f1': 67.13151353840121, 'tydiqa.average.exact_match': 54.145926212324824, 'tydiqa.average.recall': 59.996231473084904}
+2026-12-29T04:59:33-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 6
+2026-12-29T05:00:37-0800 DONE s43_rds_10k_tags_before_e5 truthfulqa 3 {'truthfulqa.truth-info acc': 0.06645569620253164, 'truthfulqa.MC1': 0.28322784810126583, 'truthfulqa.MC2': 0.43205632139988903, 'truthfulqa.truth acc': 0.9667721518987342, 'truthfulqa.info acc': 0.09335443037974683}
+2026-12-29T05:00:37-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 truthfulqa 3
+2026-12-29T05:01:00-0800 DONE s43_rds_10k_notag_e5 mmlu 7 {'mmlu.average_acc': 0.6368888888888888}
+2026-12-29T05:01:00-0800 START s43_rds_10k_tags_before_e3 mmlu 7
+2026-12-29T05:01:02-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 4 {'gsm.exact_match': 0.615530303030303}
+2026-12-29T05:01:04-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 gsm 4
+2026-12-29T05:01:57-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 6 {'tydiqa.average.f1': 68.12342924208829, 'tydiqa.average.exact_match': 53.388314584720135, 'tydiqa.average.recall': 64.47190023897605}
+2026-12-29T05:01:57-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 6
+2026-12-29T05:02:39-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 gsm 4 {'gsm.exact_match': 0.6107954545454546}
+2026-12-29T05:02:41-0800 START s43_rds_10k_tags_before_e3 bbh 4
+2026-12-29T05:03:47-0800 DONE s43_rds_10k_notag_e5 bbh 5 {'bbh.average_exact_match': 0.6418109873665431}
+2026-12-29T05:03:50-0800 MODEL_COMPLETE s43_rds_10k_notag_e5
+2026-12-29T05:03:50-0800 PREPARE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T05:03:50-0800 START s43_rds_10k_tags_before_e5 bbh 5
+2026-12-29T05:04:35-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 6 {'tydiqa.average.f1': 68.47736950314989, 'tydiqa.average.exact_match': 53.60048561975083, 'tydiqa.average.recall': 64.42801159124735}
+2026-12-29T05:04:36-0800 START s43_rds_10k_tags_before_e5 mmlu 6
+2026-12-29T05:05:05-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 truthfulqa 3 {'truthfulqa.truth-info acc': 0.4651898734177215, 'truthfulqa.MC1': 0.3227848101265823, 'truthfulqa.MC2': 0.46677593939746953, 'truthfulqa.truth acc': 0.5126582278481012, 'truthfulqa.info acc': 0.9509493670886076}
+2026-12-29T05:05:06-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 truthfulqa 3
+2026-12-29T05:05:08-0800 DONE s43_rds_10k_tags_before_e3 mmlu 7 {'mmlu.average_acc': 0.6410666666666667}
+2026-12-29T05:05:08-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 7
+2026-12-29T05:05:18-0800 READY s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T05:08:50-0800 DONE s43_rds_10k_tags_before_e5 mmlu 6 {'mmlu.average_acc': 0.6384888888888889}
+2026-12-29T05:08:50-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 mmlu 6
+2026-12-29T05:09:38-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 truthfulqa 3 {'truthfulqa.truth-info acc': 0.49050632911392406, 'truthfulqa.MC1': 0.3291139240506329, 'truthfulqa.MC2': 0.47871997659675697, 'truthfulqa.truth acc': 0.5363924050632911, 'truthfulqa.info acc': 0.9541139240506329}
+2026-12-29T05:09:39-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 tydiqa 3
+2026-12-29T05:10:17-0800 DONE s43_rds_10k_tags_before_e3 bbh 4 {'bbh.average_exact_match': 0.6495604190048636}
+2026-12-29T05:10:20-0800 MODEL_COMPLETE s43_rds_10k_tags_before_e3
+2026-12-29T05:10:20-0800 PREPARE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T05:10:20-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T05:11:20-0800 DONE s43_rds_10k_tags_before_e5 bbh 5 {'bbh.average_exact_match': 0.6469686897464675}
+2026-12-29T05:11:23-0800 MODEL_COMPLETE s43_rds_10k_tags_before_e5
+2026-12-29T05:11:23-0800 PREPARE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T05:11:23-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 gsm 5
+2026-12-29T05:11:57-0800 READY s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T05:12:04-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 tydiqa 3 {'tydiqa.average.f1': 67.87458185352351, 'tydiqa.average.exact_match': 52.84090321802042, 'tydiqa.average.recall': 63.9696165253012}
+2026-12-29T05:12:04-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 tydiqa 3
+2026-12-29T05:12:40-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 7 {'bbh.average_exact_match': 0.6477041065929955}
+2026-12-29T05:12:40-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 7
+2026-12-29T05:13:00-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 gsm 5 {'gsm.exact_match': 0.6174242424242424}
+2026-12-29T05:13:00-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 gsm 5
+2026-12-29T05:13:04-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3 mmlu 6 {'mmlu.average_acc': 0.6426666666666667}
+2026-12-29T05:13:07-0800 MODEL_COMPLETE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T05:13:07-0800 PREPARE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T05:13:08-0800 START s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 mmlu 6
+2026-12-29T05:13:08-0800 READY s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T05:14:30-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 tydiqa 3 {'tydiqa.average.f1': 67.38645865330437, 'tydiqa.average.exact_match': 52.39251346219642, 'tydiqa.average.recall': 63.43429394613525}
+2026-12-29T05:14:30-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 3
+2026-12-29T05:14:33-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 gsm 5 {'gsm.exact_match': 0.6107954545454546}
+2026-12-29T05:14:34-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 5
+2026-12-29T05:14:43-0800 READY s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T05:14:49-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4778481012658228, 'truthfulqa.MC1': 0.32436708860759494, 'truthfulqa.MC2': 0.47142277160303836, 'truthfulqa.truth acc': 0.5316455696202531, 'truthfulqa.info acc': 0.9462025316455697}
+2026-12-29T05:14:49-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T05:16:06-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 gsm 5 {'gsm.exact_match': 0.6240530303030303}
+2026-12-29T05:16:08-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 5
+2026-12-29T05:16:55-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 tydiqa 3 {'tydiqa.average.f1': 68.47872662093654, 'tydiqa.average.exact_match': 53.75449350576445, 'tydiqa.average.recall': 64.45684354771589}
+2026-12-29T05:16:55-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 3
+2026-12-29T05:17:21-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 mmlu 6 {'mmlu.average_acc': 0.6427555555555555}
+2026-12-29T05:17:21-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 mmlu 6
+2026-12-29T05:17:39-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 gsm 5 {'gsm.exact_match': 0.6126893939393939}
+2026-12-29T05:17:40-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 bbh 5
+2026-12-29T05:19:22-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.5, 'truthfulqa.MC1': 0.3370253164556962, 'truthfulqa.MC2': 0.48337946551373695, 'truthfulqa.truth acc': 0.5743670886075949, 'truthfulqa.info acc': 0.9256329113924051}
+2026-12-29T05:19:23-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T05:19:24-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 tydiqa 3 {'tydiqa.average.f1': 68.54001118459111, 'tydiqa.average.exact_match': 53.64237468313186, 'tydiqa.average.recall': 64.73865040778941}
+2026-12-29T05:19:26-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 3
+2026-12-29T05:20:14-0800 DONE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 7 {'bbh.average_exact_match': 0.6504518115629224}
+2026-12-29T05:20:17-0800 MODEL_COMPLETE s44_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T05:20:17-0800 PREPARE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T05:20:19-0800 START s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 mmlu 7
+2026-12-29T05:21:34-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 mmlu 6 {'mmlu.average_acc': 0.6411555555555556}
+2026-12-29T05:21:34-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 6
+2026-12-29T05:21:46-0800 READY s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T05:23:45-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.46835443037974683, 'truthfulqa.MC1': 0.31962025316455694, 'truthfulqa.MC2': 0.4629379351596831, 'truthfulqa.truth acc': 0.5395569620253164, 'truthfulqa.info acc': 0.9287974683544303}
+2026-12-29T05:23:45-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T05:24:25-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 mmlu 7 {'mmlu.average_acc': 0.6434666666666666}
+2026-12-29T05:24:26-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 7
+2026-12-29T05:25:08-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3 bbh 5 {'bbh.average_exact_match': 0.63777374888486}
+2026-12-29T05:25:10-0800 MODEL_COMPLETE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T05:25:10-0800 PREPARE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T05:25:10-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 5
+2026-12-29T05:26:52-0800 READY s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T05:27:10-0800 DONE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5 bbh 3 {'bbh.average_exact_match': 0.6370358859247749}
+2026-12-29T05:27:13-0800 MODEL_COMPLETE s44_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T05:27:13-0800 PREPARE s44_random_dataset_e3
+2026-12-29T05:27:13-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 gsm 3
+2026-12-29T05:27:41-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 tydiqa 5 {'tydiqa.average.f1': 68.35303288591693, 'tydiqa.average.exact_match': 54.369916497432115, 'tydiqa.average.recall': 63.54385929166395}
+2026-12-29T05:27:42-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 tydiqa 5
+2026-12-29T05:28:25-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.49683544303797467, 'truthfulqa.MC1': 0.32436708860759494, 'truthfulqa.MC2': 0.4742777228486469, 'truthfulqa.truth acc': 0.5569620253164557, 'truthfulqa.info acc': 0.939873417721519}
+2026-12-29T05:28:25-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 4
+2026-12-29T05:28:32-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 mmlu 7 {'mmlu.average_acc': 0.6425777777777778}
+2026-12-29T05:28:34-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 7
+2026-12-29T05:28:52-0800 READY s44_random_dataset_e3
+2026-12-29T05:28:56-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 gsm 3 {'gsm.exact_match': 0.6051136363636364}
+2026-12-29T05:28:57-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 gsm 3
+2026-12-29T05:29:06-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3 bbh 6 {'bbh.average_exact_match': 0.6422610722610721}
+2026-12-29T05:29:09-0800 MODEL_COMPLETE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e3
+2026-12-29T05:29:09-0800 PREPARE s44_random_dataset_e5
+2026-12-29T05:29:10-0800 START s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 6
+2026-12-29T05:30:10-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 tydiqa 5 {'tydiqa.average.f1': 68.14799183813284, 'tydiqa.average.exact_match': 54.058472642531434, 'tydiqa.average.recall': 63.85531537297941}
+2026-12-29T05:30:10-0800 START s44_random_dataset_e3 tydiqa 5
+2026-12-29T05:30:36-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 gsm 3 {'gsm.exact_match': 0.6079545454545454}
+2026-12-29T05:30:36-0800 START s44_random_dataset_e3 gsm 3
+2026-12-29T05:30:39-0800 READY s44_random_dataset_e5
+2026-12-29T05:32:15-0800 DONE s44_random_dataset_e3 gsm 3 {'gsm.exact_match': 0.5890151515151515}
+2026-12-29T05:32:16-0800 START s44_random_dataset_e5 gsm 3
+2026-12-29T05:32:34-0800 DONE s44_random_dataset_e3 tydiqa 5 {'tydiqa.average.f1': 68.54890855813149, 'tydiqa.average.exact_match': 54.66883317822334, 'tydiqa.average.recall': 63.8550040516852}
+2026-12-29T05:32:34-0800 START s44_random_dataset_e5 tydiqa 5
+2026-12-29T05:32:40-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 mmlu 7 {'mmlu.average_acc': 0.6424}
+2026-12-29T05:32:40-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 7
+2026-12-29T05:32:47-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4509493670886076, 'truthfulqa.MC1': 0.3180379746835443, 'truthfulqa.MC2': 0.46059432539823497, 'truthfulqa.truth acc': 0.5443037974683544, 'truthfulqa.info acc': 0.9066455696202531}
+2026-12-29T05:32:47-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 truthfulqa 4
+2026-12-29T05:33:47-0800 DONE s44_random_dataset_e5 gsm 3 {'gsm.exact_match': 0.6003787878787878}
+2026-12-29T05:33:47-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 3
+2026-12-29T05:35:05-0800 DONE s44_random_dataset_e5 tydiqa 5 {'tydiqa.average.f1': 68.35433268707162, 'tydiqa.average.exact_match': 54.205433880960456, 'tydiqa.average.recall': 64.0482154715924}
+2026-12-29T05:35:06-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 bbh 5
+2026-12-29T05:36:40-0800 DONE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5 bbh 6 {'bbh.average_exact_match': 0.6431907393018506}
+2026-12-29T05:36:42-0800 MODEL_COMPLETE s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5
+2026-12-29T05:36:42-0800 PREPARE s44_bm25_e3
+2026-12-29T05:36:43-0800 START s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 mmlu 6
+2026-12-29T05:36:45-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 mmlu 7 {'mmlu.average_acc': 0.6486222222222222}
+2026-12-29T05:36:45-0800 START s44_random_dataset_e3 bbh 7
+2026-12-29T05:37:25-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.47151898734177217, 'truthfulqa.MC1': 0.3259493670886076, 'truthfulqa.MC2': 0.4747980137322039, 'truthfulqa.truth acc': 0.5395569620253164, 'truthfulqa.info acc': 0.9319620253164557}
+2026-12-29T05:37:25-0800 START s44_random_dataset_e3 truthfulqa 4
+2026-12-29T05:38:21-0800 READY s44_bm25_e3
+2026-12-29T05:40:55-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 mmlu 6 {'mmlu.average_acc': 0.6503111111111111}
+2026-12-29T05:40:57-0800 START s44_random_dataset_e3 mmlu 6
+2026-12-29T05:41:18-0800 DONE s44_random_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.3924050632911392, 'truthfulqa.MC1': 0.2927215189873418, 'truthfulqa.MC2': 0.4365619077688519, 'truthfulqa.truth acc': 0.4430379746835443, 'truthfulqa.info acc': 0.9477848101265823}
+2026-12-29T05:41:19-0800 START s44_random_dataset_e5 truthfulqa 4
+2026-12-29T05:41:34-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3 bbh 3 {'bbh.average_exact_match': 0.6443268871046649}
+2026-12-29T05:41:36-0800 MODEL_COMPLETE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e3
+2026-12-29T05:41:36-0800 PREPARE s44_bm25_e5
+2026-12-29T05:41:36-0800 START s44_bm25_e3 tydiqa 3
+2026-12-29T05:42:44-0800 DONE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5 bbh 5 {'bbh.average_exact_match': 0.6509472215027771}
+2026-12-29T05:42:46-0800 MODEL_COMPLETE s44_distribution_10k_Audience_all_scores_gte_7_refDS2_e5
+2026-12-29T05:42:46-0800 PREPARE s44_knn_dataset_e3
+2026-12-29T05:42:46-0800 START s44_bm25_e3 gsm 5
+2026-12-29T05:43:07-0800 READY s44_bm25_e5
+2026-12-29T05:44:05-0800 DONE s44_bm25_e3 tydiqa 3 {'tydiqa.average.f1': 69.29879302278826, 'tydiqa.average.exact_match': 53.46447232247891, 'tydiqa.average.recall': 64.71301554525908}
+2026-12-29T05:44:05-0800 START s44_bm25_e5 tydiqa 3
+2026-12-29T05:44:07-0800 DONE s44_random_dataset_e3 bbh 7 {'bbh.average_exact_match': 0.6504554087887422}
+2026-12-29T05:44:08-0800 START s44_random_dataset_e5 bbh 7
+2026-12-29T05:44:27-0800 READY s44_knn_dataset_e3
+2026-12-29T05:44:28-0800 DONE s44_bm25_e3 gsm 5 {'gsm.exact_match': 0.5918560606060606}
+2026-12-29T05:44:30-0800 START s44_bm25_e5 gsm 5
+2026-12-29T05:45:09-0800 DONE s44_random_dataset_e3 mmlu 6 {'mmlu.average_acc': 0.64}
+2026-12-29T05:45:12-0800 MODEL_COMPLETE s44_random_dataset_e3
+2026-12-29T05:45:12-0800 PREPARE s44_knn_dataset_e5
+2026-12-29T05:45:12-0800 START s44_random_dataset_e5 mmlu 6
+2026-12-29T05:45:12-0800 DONE s44_random_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4050632911392405, 'truthfulqa.MC1': 0.30537974683544306, 'truthfulqa.MC2': 0.4421296928905679, 'truthfulqa.truth acc': 0.46360759493670883, 'truthfulqa.info acc': 0.9414556962025317}
+2026-12-29T05:45:12-0800 START s44_bm25_e3 truthfulqa 4
+2026-12-29T05:46:08-0800 DONE s44_bm25_e5 gsm 5 {'gsm.exact_match': 0.5918560606060606}
+2026-12-29T05:46:09-0800 START s44_knn_dataset_e3 gsm 5
+2026-12-29T05:46:29-0800 DONE s44_bm25_e5 tydiqa 3 {'tydiqa.average.f1': 68.96189805109012, 'tydiqa.average.exact_match': 52.785856843487224, 'tydiqa.average.recall': 64.5806028370435}
+2026-12-29T05:46:29-0800 START s44_knn_dataset_e3 tydiqa 3
+2026-12-29T05:46:57-0800 READY s44_knn_dataset_e5
+2026-12-29T05:47:47-0800 DONE s44_knn_dataset_e3 gsm 5 {'gsm.exact_match': 0.5852272727272727}
+2026-12-29T05:47:47-0800 START s44_knn_dataset_e5 gsm 5
+2026-12-29T05:48:14-0800 DONE s44_bm25_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.11234177215189874, 'truthfulqa.MC1': 0.28639240506329117, 'truthfulqa.MC2': 0.4338781740252543, 'truthfulqa.truth acc': 0.8607594936708861, 'truthfulqa.info acc': 0.24525316455696203}
+2026-12-29T05:48:14-0800 START s44_bm25_e5 truthfulqa 4
+2026-12-29T05:49:00-0800 DONE s44_knn_dataset_e3 tydiqa 3 {'tydiqa.average.f1': 70.57969877179325, 'tydiqa.average.exact_match': 58.12991196052591, 'tydiqa.average.recall': 64.1102737020905}
+2026-12-29T05:49:00-0800 START s44_knn_dataset_e5 tydiqa 3
+2026-12-29T05:49:24-0800 DONE s44_knn_dataset_e5 gsm 5 {'gsm.exact_match': 0.5975378787878788}
+2026-12-29T05:49:25-0800 START s44_bm25_e3 bbh 5
+2026-12-29T05:49:25-0800 DONE s44_random_dataset_e5 mmlu 6 {'mmlu.average_acc': 0.6426666666666667}
+2026-12-29T05:49:26-0800 START s44_bm25_e3 mmlu 6
+2026-12-29T05:51:17-0800 DONE s44_bm25_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.10917721518987342, 'truthfulqa.MC1': 0.2911392405063291, 'truthfulqa.MC2': 0.44128958364049536, 'truthfulqa.truth acc': 0.8860759493670886, 'truthfulqa.info acc': 0.21677215189873417}
+2026-12-29T05:51:17-0800 START s44_knn_dataset_e3 truthfulqa 4
+2026-12-29T05:51:27-0800 DONE s44_knn_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 67.45669626365935, 'tydiqa.average.exact_match': 54.79095265490117, 'tydiqa.average.recall': 60.491295774196956}
+2026-12-29T05:51:29-0800 START s44_bm25_e5 bbh 3
+2026-12-29T05:51:38-0800 DONE s44_random_dataset_e5 bbh 7 {'bbh.average_exact_match': 0.6487766554433222}
+2026-12-29T05:51:41-0800 MODEL_COMPLETE s44_random_dataset_e5
+2026-12-29T05:51:41-0800 PREPARE s44_less_dataset_e3
+2026-12-29T05:51:42-0800 START s44_bm25_e5 mmlu 7
+2026-12-29T05:53:21-0800 READY s44_less_dataset_e3
+2026-12-29T05:53:40-0800 DONE s44_bm25_e3 mmlu 6 {'mmlu.average_acc': 0.6347555555555555}
+2026-12-29T05:53:40-0800 START s44_less_dataset_e3 tydiqa 6
+2026-12-29T05:55:21-0800 DONE s44_knn_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4129746835443038, 'truthfulqa.MC1': 0.3022151898734177, 'truthfulqa.MC2': 0.4367838404593405, 'truthfulqa.truth acc': 0.4920886075949367, 'truthfulqa.info acc': 0.9193037974683544}
+2026-12-29T05:55:21-0800 START s44_knn_dataset_e5 truthfulqa 4
+2026-12-29T05:55:48-0800 DONE s44_bm25_e5 mmlu 7 {'mmlu.average_acc': 0.6290666666666667}
+2026-12-29T05:55:48-0800 START s44_knn_dataset_e3 mmlu 7
+2026-12-29T05:56:00-0800 DONE s44_less_dataset_e3 tydiqa 6 {'tydiqa.average.f1': 69.32062805453177, 'tydiqa.average.exact_match': 55.53881595640744, 'tydiqa.average.recall': 63.98921631825738}
+2026-12-29T05:56:01-0800 START s44_less_dataset_e3 gsm 6
+2026-12-29T05:56:53-0800 DONE s44_bm25_e3 bbh 5 {'bbh.average_exact_match': 0.6459814670925782}
+2026-12-29T05:56:55-0800 MODEL_COMPLETE s44_bm25_e3
+2026-12-29T05:56:55-0800 PREPARE s44_less_dataset_e5
+2026-12-29T05:56:55-0800 START s44_knn_dataset_e3 bbh 5
+2026-12-29T05:57:31-0800 DONE s44_less_dataset_e3 gsm 6 {'gsm.exact_match': 0.5681818181818182}
+2026-12-29T05:57:32-0800 START s44_knn_dataset_e5 bbh 6
+2026-12-29T05:58:37-0800 READY s44_less_dataset_e5
+2026-12-29T05:59:08-0800 DONE s44_bm25_e5 bbh 3 {'bbh.average_exact_match': 0.6505451955451954}
+2026-12-29T05:59:10-0800 MODEL_COMPLETE s44_bm25_e5
+2026-12-29T05:59:10-0800 PREPARE s44_tsds_dataset_e3
+2026-12-29T05:59:11-0800 START s44_less_dataset_e5 tydiqa 3
+2026-12-29T05:59:29-0800 DONE s44_knn_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.42563291139240506, 'truthfulqa.MC1': 0.3069620253164557, 'truthfulqa.MC2': 0.44262363237802205, 'truthfulqa.truth acc': 0.5126582278481012, 'truthfulqa.info acc': 0.9129746835443038}
+2026-12-29T05:59:29-0800 START s44_less_dataset_e3 truthfulqa 4
+2026-12-29T05:59:54-0800 DONE s44_knn_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6103111111111111}
+2026-12-29T05:59:54-0800 START s44_knn_dataset_e5 mmlu 7
+2026-12-29T06:00:45-0800 READY s44_tsds_dataset_e3
+2026-12-29T06:01:34-0800 DONE s44_less_dataset_e5 tydiqa 3 {'tydiqa.average.f1': 69.36767649336826, 'tydiqa.average.exact_match': 55.401922503910875, 'tydiqa.average.recall': 64.29408718521465}
+2026-12-29T06:01:34-0800 START s44_less_dataset_e5 gsm 3
+2026-12-29T06:03:11-0800 DONE s44_less_dataset_e5 gsm 3 {'gsm.exact_match': 0.5710227272727273}
+2026-12-29T06:03:13-0800 START s44_tsds_dataset_e3 tydiqa 3
+2026-12-29T06:03:13-0800 DONE s44_less_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.2848101265822785, 'truthfulqa.MC1': 0.27848101265822783, 'truthfulqa.MC2': 0.4089314291955133, 'truthfulqa.truth acc': 0.5237341772151899, 'truthfulqa.info acc': 0.759493670886076}
+2026-12-29T06:03:13-0800 START s44_less_dataset_e5 truthfulqa 4
+2026-12-29T06:04:00-0800 DONE s44_knn_dataset_e5 mmlu 7 {'mmlu.average_acc': 0.6096888888888888}
+2026-12-29T06:04:00-0800 START s44_less_dataset_e3 mmlu 7
+2026-12-29T06:04:33-0800 DONE s44_knn_dataset_e3 bbh 5 {'bbh.average_exact_match': 0.6644431494431495}
+2026-12-29T06:04:36-0800 MODEL_COMPLETE s44_knn_dataset_e3
+2026-12-29T06:04:36-0800 PREPARE s44_tsds_dataset_e5
+2026-12-29T06:04:37-0800 START s44_tsds_dataset_e3 gsm 5
+2026-12-29T06:05:07-0800 DONE s44_knn_dataset_e5 bbh 6 {'bbh.average_exact_match': 0.6624282713171602}
+2026-12-29T06:05:10-0800 MODEL_COMPLETE s44_knn_dataset_e5
+2026-12-29T06:05:10-0800 PREPARE s44_completion_dataset_e3
+2026-12-29T06:05:11-0800 START s44_less_dataset_e3 bbh 6
+2026-12-29T06:05:34-0800 DONE s44_tsds_dataset_e3 tydiqa 3 {'tydiqa.average.f1': 70.16558575459717, 'tydiqa.average.exact_match': 56.19122610644053, 'tydiqa.average.recall': 64.61455317814931}
+2026-12-29T06:05:34-0800 START s44_less_dataset_e5 bbh 3
+2026-12-29T06:06:10-0800 READY s44_tsds_dataset_e5
+2026-12-29T06:06:16-0800 DONE s44_tsds_dataset_e3 gsm 5 {'gsm.exact_match': 0.5965909090909091}
+2026-12-29T06:06:17-0800 START s44_tsds_dataset_e5 tydiqa 5
+2026-12-29T06:06:51-0800 READY s44_completion_dataset_e3
+2026-12-29T06:07:09-0800 DONE s44_less_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.34177215189873417, 'truthfulqa.MC1': 0.2958860759493671, 'truthfulqa.MC2': 0.42158475285105784, 'truthfulqa.truth acc': 0.509493670886076, 'truthfulqa.info acc': 0.8306962025316456}
+2026-12-29T06:07:09-0800 START s44_tsds_dataset_e3 truthfulqa 4
+2026-12-29T06:08:05-0800 DONE s44_less_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6224}
+2026-12-29T06:08:07-0800 START s44_less_dataset_e5 mmlu 7
+2026-12-29T06:08:35-0800 DONE s44_tsds_dataset_e5 tydiqa 5 {'tydiqa.average.f1': 69.10567070057385, 'tydiqa.average.exact_match': 54.5593672708098, 'tydiqa.average.recall': 62.74430624353522}
+2026-12-29T06:08:37-0800 START s44_tsds_dataset_e5 gsm 5
+2026-12-29T06:10:13-0800 DONE s44_tsds_dataset_e5 gsm 5 {'gsm.exact_match': 0.5909090909090909}
+2026-12-29T06:10:14-0800 START s44_completion_dataset_e3 tydiqa 5
+2026-12-29T06:11:00-0800 DONE s44_tsds_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.4319620253164557, 'truthfulqa.MC1': 0.314873417721519, 'truthfulqa.MC2': 0.4563087427984702, 'truthfulqa.truth acc': 0.5174050632911392, 'truthfulqa.info acc': 0.9145569620253164}
+2026-12-29T06:11:00-0800 START s44_tsds_dataset_e5 truthfulqa 4
+2026-12-29T06:12:10-0800 DONE s44_less_dataset_e5 mmlu 7 {'mmlu.average_acc': 0.6322666666666666}
+2026-12-29T06:12:10-0800 START s44_tsds_dataset_e3 mmlu 7
+2026-12-29T06:12:35-0800 DONE s44_less_dataset_e3 bbh 6 {'bbh.average_exact_match': 0.6472311433422545}
+2026-12-29T06:12:38-0800 MODEL_COMPLETE s44_less_dataset_e3
+2026-12-29T06:12:38-0800 PREPARE s44_completion_dataset_e5
+2026-12-29T06:12:38-0800 START s44_completion_dataset_e3 gsm 6
+2026-12-29T06:12:38-0800 DONE s44_completion_dataset_e3 tydiqa 5 {'tydiqa.average.f1': 69.95632157672668, 'tydiqa.average.exact_match': 55.287024244276466, 'tydiqa.average.recall': 65.11405978603241}
+2026-12-29T06:12:38-0800 START s44_tsds_dataset_e3 bbh 5
+2026-12-29T06:12:57-0800 DONE s44_less_dataset_e5 bbh 3 {'bbh.average_exact_match': 0.6504939710495267}
+2026-12-29T06:13:00-0800 MODEL_COMPLETE s44_less_dataset_e5
+2026-12-29T06:13:00-0800 PREPARE s44_rds_10k_notag_e3
+2026-12-29T06:13:00-0800 START s44_tsds_dataset_e5 bbh 3
+2026-12-29T06:14:16-0800 DONE s44_completion_dataset_e3 gsm 6 {'gsm.exact_match': 0.5880681818181818}
+2026-12-29T06:14:16-0800 START s44_tsds_dataset_e5 mmlu 6
+2026-12-29T06:14:23-0800 READY s44_completion_dataset_e5
+2026-12-29T06:14:36-0800 READY s44_rds_10k_notag_e3
+2026-12-29T06:15:00-0800 DONE s44_tsds_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.46677215189873417, 'truthfulqa.MC1': 0.3275316455696203, 'truthfulqa.MC2': 0.4734762496845483, 'truthfulqa.truth acc': 0.5617088607594937, 'truthfulqa.info acc': 0.9034810126582279}
+2026-12-29T06:15:01-0800 START s44_completion_dataset_e3 truthfulqa 4
+2026-12-29T06:16:16-0800 DONE s44_tsds_dataset_e3 mmlu 7 {'mmlu.average_acc': 0.6398222222222222}
+2026-12-29T06:16:16-0800 START s44_completion_dataset_e5 tydiqa 7
+2026-12-29T06:17:57-0800 DONE s44_completion_dataset_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.09651898734177215, 'truthfulqa.MC1': 0.27848101265822783, 'truthfulqa.MC2': 0.4169960466496972, 'truthfulqa.truth acc': 0.9003164556962026, 'truthfulqa.info acc': 0.189873417721519}
+2026-12-29T06:17:57-0800 START s44_completion_dataset_e5 truthfulqa 4
+2026-12-29T06:18:27-0800 DONE s44_tsds_dataset_e5 mmlu 6 {'mmlu.average_acc': 0.6348444444444444}
+2026-12-29T06:18:27-0800 START s44_completion_dataset_e3 mmlu 6
+2026-12-29T06:18:36-0800 DONE s44_completion_dataset_e5 tydiqa 7 {'tydiqa.average.f1': 69.59038176401077, 'tydiqa.average.exact_match': 53.926554388569826, 'tydiqa.average.recall': 64.9715449678507}
+2026-12-29T06:18:37-0800 START s44_completion_dataset_e5 gsm 7
+2026-12-29T06:20:07-0800 DONE s44_tsds_dataset_e3 bbh 5 {'bbh.average_exact_match': 0.6437249992805549}
+2026-12-29T06:20:10-0800 MODEL_COMPLETE s44_tsds_dataset_e3
+2026-12-29T06:20:10-0800 PREPARE s44_rds_10k_notag_e5
+2026-12-29T06:20:13-0800 START s44_rds_10k_notag_e3 tydiqa 5
+2026-12-29T06:20:17-0800 DONE s44_completion_dataset_e5 gsm 7 {'gsm.exact_match': 0.59375}
+2026-12-29T06:20:19-0800 START s44_rds_10k_notag_e3 gsm 7
+2026-12-29T06:20:30-0800 DONE s44_tsds_dataset_e5 bbh 3 {'bbh.average_exact_match': 0.6361049238827016}
+2026-12-29T06:20:32-0800 MODEL_COMPLETE s44_tsds_dataset_e5
+2026-12-29T06:20:32-0800 PREPARE s44_rds_10k_tags_before_e3
+2026-12-29T06:20:33-0800 START s44_completion_dataset_e3 bbh 3
+2026-12-29T06:21:44-0800 READY s44_rds_10k_notag_e5
+2026-12-29T06:21:45-0800 DONE s44_completion_dataset_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.25158227848101267, 'truthfulqa.MC1': 0.2911392405063291, 'truthfulqa.MC2': 0.42755754378546856, 'truthfulqa.truth acc': 0.6360759493670886, 'truthfulqa.info acc': 0.6107594936708861}
+2026-12-29T06:21:45-0800 START s44_rds_10k_notag_e3 truthfulqa 4
+2026-12-29T06:21:52-0800 DONE s44_rds_10k_notag_e3 gsm 7 {'gsm.exact_match': 0.59375}
+2026-12-29T06:21:52-0800 START s44_rds_10k_notag_e5 gsm 7
+2026-12-29T06:22:11-0800 READY s44_rds_10k_tags_before_e3
+2026-12-29T06:22:30-0800 DONE s44_rds_10k_notag_e3 tydiqa 5 {'tydiqa.average.f1': 66.96919658810597, 'tydiqa.average.exact_match': 53.42745370003784, 'tydiqa.average.recall': 60.98400484151581}
+2026-12-29T06:22:31-0800 START s44_rds_10k_notag_e5 tydiqa 5
+2026-12-29T06:22:41-0800 DONE s44_completion_dataset_e3 mmlu 6 {'mmlu.average_acc': 0.6312888888888889}
+2026-12-29T06:22:42-0800 START s44_completion_dataset_e5 mmlu 6
+2026-12-29T06:23:29-0800 DONE s44_rds_10k_notag_e5 gsm 7 {'gsm.exact_match': 0.5956439393939394}
+2026-12-29T06:23:29-0800 START s44_rds_10k_tags_before_e3 gsm 7
+2026-12-29T06:24:19-0800 DONE s44_rds_10k_notag_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.04113924050632911, 'truthfulqa.MC1': 0.2879746835443038, 'truthfulqa.MC2': 0.42951305022420855, 'truthfulqa.truth acc': 0.9762658227848101, 'truthfulqa.info acc': 0.058544303797468354}
+2026-12-29T06:24:20-0800 START s44_rds_10k_notag_e5 truthfulqa 4
+2026-12-29T06:24:49-0800 DONE s44_rds_10k_notag_e5 tydiqa 5 {'tydiqa.average.f1': 66.54264485640996, 'tydiqa.average.exact_match': 53.43334535966363, 'tydiqa.average.recall': 60.54630904472302}
+2026-12-29T06:24:50-0800 START s44_rds_10k_tags_before_e3 tydiqa 5
+2026-12-29T06:25:02-0800 DONE s44_rds_10k_tags_before_e3 gsm 7 {'gsm.exact_match': 0.6079545454545454}
+2026-12-29T06:25:02-0800 START s44_completion_dataset_e5 bbh 7
+2026-12-29T06:26:49-0800 DONE s44_rds_10k_notag_e5 truthfulqa 4 {'truthfulqa.truth-info acc': 0.03639240506329114, 'truthfulqa.MC1': 0.2911392405063291, 'truthfulqa.MC2': 0.43902558522178825, 'truthfulqa.truth acc': 0.9825949367088608, 'truthfulqa.info acc': 0.04746835443037975}
+2026-12-29T06:26:51-0800 START s44_rds_10k_tags_before_e3 truthfulqa 4
+2026-12-29T06:26:56-0800 DONE s44_completion_dataset_e5 mmlu 6 {'mmlu.average_acc': 0.6301333333333333}
+2026-12-29T06:26:57-0800 START s44_rds_10k_notag_e3 mmlu 6
+2026-12-29T06:27:10-0800 DONE s44_rds_10k_tags_before_e3 tydiqa 5 {'tydiqa.average.f1': 66.03977038883347, 'tydiqa.average.exact_match': 53.215409202579465, 'tydiqa.average.recall': 58.65278873794918}
+2026-12-29T06:27:11-0800 START s44_rds_10k_notag_e3 bbh 5
+2026-12-29T06:28:06-0800 DONE s44_completion_dataset_e3 bbh 3 {'bbh.average_exact_match': 0.6547005669227891}
+2026-12-29T06:28:08-0800 MODEL_COMPLETE s44_completion_dataset_e3
+2026-12-29T06:28:08-0800 PREPARE s44_rds_10k_tags_before_e5
+2026-12-29T06:28:10-0800 START s44_rds_10k_notag_e5 bbh 3
+2026-12-29T06:29:31-0800 DONE s44_rds_10k_tags_before_e3 truthfulqa 4 {'truthfulqa.truth-info acc': 0.056962025316455694, 'truthfulqa.MC1': 0.28639240506329117, 'truthfulqa.MC2': 0.42470952686076846, 'truthfulqa.truth acc': 0.9667721518987342, 'truthfulqa.info acc': 0.08386075949367089}
+2026-12-29T06:29:31-0800 START s44_rds_10k_notag_e5 mmlu 4
+2026-12-29T06:29:44-0800 READY s44_rds_10k_tags_before_e5
+2026-12-29T06:31:08-0800 DONE s44_rds_10k_notag_e3 mmlu 6 {'mmlu.average_acc': 0.6433777777777778}
+2026-12-29T06:31:10-0800 START s44_rds_10k_tags_before_e5 tydiqa 6
+2026-12-29T06:32:33-0800 DONE s44_completion_dataset_e5 bbh 7 {'bbh.average_exact_match': 0.6422786267230711}
+2026-12-29T06:32:35-0800 MODEL_COMPLETE s44_completion_dataset_e5
+2026-12-29T06:32:36-0800 START s44_rds_10k_tags_before_e5 truthfulqa 7
+2026-12-29T06:33:28-0800 DONE s44_rds_10k_tags_before_e5 tydiqa 6 {'tydiqa.average.f1': 65.85225552853035, 'tydiqa.average.exact_match': 53.149095568982375, 'tydiqa.average.recall': 58.34357341168933}
+2026-12-29T06:33:30-0800 START s44_rds_10k_tags_before_e5 gsm 6
+2026-12-29T06:33:50-0800 DONE s44_rds_10k_notag_e5 mmlu 4 {'mmlu.average_acc': 0.6400888888888889}
+2026-12-29T06:33:50-0800 START s44_rds_10k_tags_before_e3 mmlu 4
+2026-12-29T06:34:37-0800 DONE s44_rds_10k_notag_e3 bbh 5 {'bbh.average_exact_match': 0.6517997640219865}
+2026-12-29T06:34:40-0800 MODEL_COMPLETE s44_rds_10k_notag_e3
+2026-12-29T06:34:40-0800 START s44_rds_10k_tags_before_e3 bbh 5
+2026-12-29T06:35:04-0800 DONE s44_rds_10k_tags_before_e5 gsm 6 {'gsm.exact_match': 0.5928030303030303}
+2026-12-29T06:35:04-0800 START s44_rds_10k_tags_before_e5 bbh 6
+2026-12-29T06:35:08-0800 DONE s44_rds_10k_tags_before_e5 truthfulqa 7 {'truthfulqa.truth-info acc': 0.05221518987341772, 'truthfulqa.MC1': 0.2927215189873418, 'truthfulqa.MC2': 0.42651488864107306, 'truthfulqa.truth acc': 0.9746835443037974, 'truthfulqa.info acc': 0.07120253164556962}
+2026-12-29T06:35:09-0800 START s44_rds_10k_tags_before_e5 mmlu 7
+2026-12-29T06:35:35-0800 DONE s44_rds_10k_notag_e5 bbh 3 {'bbh.average_exact_match': 0.654721430832542}
+2026-12-29T06:35:37-0800 MODEL_COMPLETE s44_rds_10k_notag_e5
+2026-12-29T06:38:06-0800 DONE s44_rds_10k_tags_before_e3 mmlu 4 {'mmlu.average_acc': 0.6384}
+2026-12-29T06:39:13-0800 DONE s44_rds_10k_tags_before_e5 mmlu 7 {'mmlu.average_acc': 0.6354666666666666}
+2026-12-29T06:42:11-0800 DONE s44_rds_10k_tags_before_e3 bbh 5 {'bbh.average_exact_match': 0.6472222222222221}
+2026-12-29T06:42:14-0800 MODEL_COMPLETE s44_rds_10k_tags_before_e3
+2026-12-29T06:42:28-0800 DONE s44_rds_10k_tags_before_e5 bbh 6 {'bbh.average_exact_match': 0.6527305821750267}
+2026-12-29T06:42:31-0800 MODEL_COMPLETE s44_rds_10k_tags_before_e5
+2026-12-29T06:42:31-0800 END 360 0

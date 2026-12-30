@@ -1,0 +1,39 @@
+{
+  "scores": {
+    "tydiqa.average.f1": 67.13151353840121,
+    "tydiqa.average.exact_match": 54.145926212324824,
+    "tydiqa.average.recall": 59.996231473084904
+  },
+  "seconds": 144.5636956691742,
+  "gpu": "GPU-99d17ad8-ba4d-10e7-1d2b-37a706bb0f7e",
+  "rows": 4062,
+  "command": [
+    "/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python",
+    "-m",
+    "eval.tydiqa.run_eval",
+    "--model_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s43_rds_10k_tags_before_e5",
+    "--tokenizer_name_or_path",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s43_rds_10k_tags_before_e5",
+    "--data_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/tydiqa",
+    "--save_dir",
+    "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s43_rds_10k_tags_before_e5/tydiqa",
+    "--n_shot",
+    "1",
+    "--max_context_length",
+    "512",
+    "--use_vllm"
+  ],
+  "finished": 1798549173.62506,
+  "model": {
+    "seed": 43,
+    "group": "rds_10k_tags_before",
+    "epoch": 5,
+    "adapter": "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/seed_43/rds_10k_tags_before/epoch_5",
+    "train_sha256": "f2d9088fe20dc504fe55387dac11cde9e822d03ac164238b3aaf4993f7985732",
+    "model": "meta-llama/Meta-Llama-3.1-8B",
+    "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "sha256": "437ef90e40e070cd9154478a4070e6eec6c2cea83f8c4e983258569d37f18488"
+  }
+}

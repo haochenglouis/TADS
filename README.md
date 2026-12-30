@@ -1,5 +1,13 @@
 # Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Finetuning
 
+> ## Updates (2026.12)
+>
+> Following a self-audit of the camera-ready version, we identified some statistical issues in Table 2: during the rebuttal, a mean column of two runs was inadvertently included when computing `STDEV.P` in Excel, which underestimated the reported standard deviations; in addition, manual-entry and copy-paste errors affected several cells between Excel and Overleaf.
+>
+> To thoroughly correct Table 2, we re-ran all methods reported in Table 2 on an L40S server using three independent random seeds (`42, 43, 44`) on the full post-split evaluation benchmarks, and uploaded the complete training logs, evaluation logs, selection IDs, and summary spreadsheet in the [`correction/`](correction/) folder.
+>
+> **The updated results are highly consistent with our original paper, and all main conclusions remain unchanged (even stronger).** Further details, the full corrected Table 2, and clarifications for Tables 8 and 9 are provided in [`correction/README.md`](correction/README.md).
+
 This code is a PyTorch implementation of our ICLR'26 paper "Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Finetuning". [[paper]](https://openreview.net/pdf?id=R40WoYbYab)
 
 ## Overview
@@ -117,6 +125,13 @@ TADS/
 │   ├── consistency_human_eval.xlsx
 │   ├── precision_gpt_eval.xlsx
 │   └── precision_human_eval.xlsx
+├── correction/                     # Corrected 3-seed Table 2 & archived logs (2026.12)
+│   ├── README.md                   # Detailed clarification, corrected Table 2, and Table 8/9 notes
+│   ├── experiments.xlsx            # Summary spreadsheet (Table 2 and Table 9 expanded)
+│   ├── summarize_table2.py         # Recompute Table 2 directly from evaluation_logs/
+│   ├── training_logs/              # Complete 3-seed training logs (seeds 42, 43, 44)
+│   ├── evaluation_logs/            # Complete 3-seed full-benchmark evaluation logs
+│   └── selection_ids/              # Selected 10K sample IDs for all methods
 ├── pyproject.toml
 ├── requirements.txt
 └── README.md

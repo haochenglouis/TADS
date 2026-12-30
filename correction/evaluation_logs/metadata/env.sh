@@ -1,0 +1,7 @@
+source /home/ruizhang/miniconda3/etc/profile.d/conda.sh
+conda activate ds2-evolved
+export HF_HOME=/mnt/data1/ruizhang/hf_cache
+export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1 WANDB_DISABLED=true
+export TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1
+export VLLM_WORKER_MULTIPROC_METHOD=spawn PYTHONUNBUFFERED=1 PYTHONHASHSEED=42
+export CUDA_VISIBLE_DEVICES=""

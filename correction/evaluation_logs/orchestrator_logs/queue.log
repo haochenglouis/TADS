@@ -1,0 +1,84 @@
+2026-12-29T00:48:56-0800 PREPARE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T00:48:56-0800 PREPARE s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T00:48:56-0800 READY s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3
+2026-12-29T00:48:56-0800 PREPARE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T00:48:56-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 4
+2026-12-29T00:48:56-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 5
+2026-12-29T00:48:56-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 mmlu 6
+2026-12-29T00:48:56-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 truthfulqa 7
+2026-12-29T00:49:14-0800 ERROR s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 tydiqa 5 exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3/tydiqa/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 62, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3/tydiqa/eval.log
+2026-12-29T00:49:15-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 5
+2026-12-29T00:49:15-0800 ERROR s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 bbh 4 exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 62, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3/bbh/eval.log
+2026-12-29T00:49:32-0800 ERROR s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3 gsm 5 exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3/gsm/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 62, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e3/gsm/eval.log
+2026-12-29T00:50:41-0800 READY s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5
+2026-12-29T00:50:41-0800 PREPARE s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e5
+2026-12-29T00:50:41-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 4
+2026-12-29T00:50:41-0800 START s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 tydiqa 5
+2026-12-29T00:50:44-0800 READY s42_distribution_10k_Topic_all_scores_gte_7_refDS2_e3
+2026-12-29T00:50:56-0800 ERROR s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5 bbh 4 exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 85, in execute
+    metrics=future.result()
+            ^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/ruizhang/miniconda3/envs/ds2-evolved/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/bench.py", line 62, in evaluate
+    raise RuntimeError(f'exit={code}, check {log}')
+RuntimeError: exit=1, check /mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s42_distribution_10k_Task_all_scores_gte_7_refDS2_e5/bbh/eval.log
+Traceback (most recent call last):
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 99, in <module>
+    execute()
+  File "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/parallel.py", line 94, in execute
+    raise RuntimeError('Check first four jobs before dispatching further work')
+RuntimeError: Check first four jobs before dispatching further work

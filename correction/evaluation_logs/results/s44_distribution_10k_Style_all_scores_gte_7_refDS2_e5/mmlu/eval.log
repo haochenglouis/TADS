@@ -1,0 +1,568 @@
+["/home/ruizhang/miniconda3/envs/ds2-evolved/bin/python", "-m", "eval.mmlu.run_eval", "--model_name_or_path", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5", "--tokenizer_name_or_path", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/merged/s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5", "--data_dir", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/data/mmlu", "--save_dir", "/mnt/data1/ruizhang/DS2/model_finetune/output/modelscope_score7_controls_rank64_5epoch_gpu4567_20261226080641Z/eval_parallel_5bench_v1/results/s44_distribution_10k_Style_all_scores_gte_7_refDS2_e5/mmlu", "--ntrain", "0", "--eval_batch_size", "32"]
+Loading model and tokenizer...
+[2026-12-29 05:28:37,856] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.24it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.21it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.73it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.50it/s]
+The model's dtype is: torch.bfloat16, not 4-bit or 8-bit.
+MMLU--Evaluating subjects:   0%|          | 0/57 [00:00<?, ?it/s]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:02<00:03, 14.04it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:02<00:00, 29.14it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:02<00:00, 37.21it/s][AGetting Predictions: 100%|██████████| 80/80 [00:02<00:00, 29.66it/s]
+Average accuracy 0.375 - abstract_algebra
+MMLU--Evaluating subjects:   2%|▏         | 1/57 [00:02<02:37,  2.82s/it]
+Getting Predictions:   0%|          | 0/108 [00:00<?, ?it/s][A
+Getting Predictions:  30%|██▉       | 32/108 [00:00<00:00, 85.99it/s][A
+Getting Predictions:  59%|█████▉    | 64/108 [00:00<00:00, 93.27it/s][A
+Getting Predictions:  89%|████████▉ | 96/108 [00:01<00:00, 96.30it/s][A
+Getting Predictions: 100%|██████████| 108/108 [00:01<00:00, 98.81it/s][AGetting Predictions: 100%|██████████| 108/108 [00:01<00:00, 96.17it/s]
+Average accuracy 0.667 - anatomy
+MMLU--Evaluating subjects:   4%|▎         | 2/57 [00:03<01:41,  1.84s/it]
+Getting Predictions:   0%|          | 0/122 [00:00<?, ?it/s][A
+Getting Predictions:  26%|██▌       | 32/122 [00:00<00:01, 59.38it/s][A
+Getting Predictions:  52%|█████▏    | 64/122 [00:00<00:00, 72.40it/s][A
+Getting Predictions:  79%|███████▊  | 96/122 [00:02<00:00, 33.17it/s][A
+Getting Predictions: 100%|██████████| 122/122 [00:02<00:00, 42.48it/s][AGetting Predictions: 100%|██████████| 122/122 [00:02<00:00, 43.76it/s]
+Average accuracy 0.738 - astronomy
+MMLU--Evaluating subjects:   5%|▌         | 3/57 [00:06<02:03,  2.29s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 95.05it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:00<00:00, 80.66it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:00<00:00, 83.68it/s][AGetting Predictions: 100%|██████████| 80/80 [00:00<00:00, 84.23it/s]
+Average accuracy 0.600 - business_ethics
+MMLU--Evaluating subjects:   7%|▋         | 4/57 [00:07<01:33,  1.77s/it]
+Getting Predictions:   0%|          | 0/212 [00:00<?, ?it/s][A
+Getting Predictions:  15%|█▌        | 32/212 [00:00<00:01, 94.76it/s][A
+Getting Predictions:  30%|███       | 64/212 [00:00<00:01, 95.87it/s][A
+Getting Predictions:  45%|████▌     | 96/212 [00:00<00:01, 99.72it/s][A
+Getting Predictions:  60%|██████    | 128/212 [00:01<00:00, 87.28it/s][A
+Getting Predictions:  75%|███████▌  | 160/212 [00:01<00:00, 88.27it/s][A
+Getting Predictions:  91%|█████████ | 192/212 [00:02<00:00, 91.94it/s][A
+Getting Predictions: 100%|██████████| 212/212 [00:02<00:00, 94.34it/s][AGetting Predictions: 100%|██████████| 212/212 [00:02<00:00, 92.97it/s]
+Average accuracy 0.759 - clinical_knowledge
+MMLU--Evaluating subjects:   9%|▉         | 5/57 [00:10<01:42,  1.97s/it]
+Getting Predictions:   0%|          | 0/116 [00:00<?, ?it/s][A
+Getting Predictions:  28%|██▊       | 32/116 [00:00<00:01, 59.59it/s][A
+Getting Predictions:  55%|█████▌    | 64/116 [00:01<00:00, 53.87it/s][A
+Getting Predictions:  83%|████████▎ | 96/116 [00:01<00:00, 53.93it/s][A
+Getting Predictions: 100%|██████████| 116/116 [00:02<00:00, 59.59it/s][AGetting Predictions: 100%|██████████| 116/116 [00:02<00:00, 57.63it/s]
+Average accuracy 0.741 - college_biology
+MMLU--Evaluating subjects:  11%|█         | 6/57 [00:12<01:41,  2.00s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 76.24it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:01<00:00, 62.11it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:01<00:00, 61.17it/s][AGetting Predictions: 100%|██████████| 80/80 [00:01<00:00, 62.85it/s]
+Average accuracy 0.487 - college_chemistry
+MMLU--Evaluating subjects:  12%|█▏        | 7/57 [00:13<01:28,  1.77s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 55.30it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:02<00:00, 20.62it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:03<00:00, 25.34it/s][AGetting Predictions: 100%|██████████| 80/80 [00:03<00:00, 25.81it/s]
+Average accuracy 0.512 - college_computer_science
+MMLU--Evaluating subjects:  14%|█▍        | 8/57 [00:16<01:47,  2.20s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 72.58it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:00<00:00, 70.32it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:01<00:00, 78.49it/s][AGetting Predictions: 100%|██████████| 80/80 [00:01<00:00, 75.93it/s]
+Average accuracy 0.325 - college_mathematics
+MMLU--Evaluating subjects:  16%|█▌        | 9/57 [00:17<01:28,  1.85s/it]
+Getting Predictions:   0%|          | 0/139 [00:00<?, ?it/s][A
+Getting Predictions:  23%|██▎       | 32/139 [00:00<00:02, 49.31it/s][A
+Getting Predictions:  46%|████▌     | 64/139 [00:04<00:06, 11.60it/s][A
+Getting Predictions:  69%|██████▉   | 96/139 [00:07<00:03, 11.14it/s][A
+Getting Predictions:  92%|█████████▏| 128/139 [00:08<00:00, 16.47it/s][A
+Getting Predictions: 100%|██████████| 139/139 [00:09<00:00, 15.22it/s][AGetting Predictions: 100%|██████████| 139/139 [00:09<00:00, 14.76it/s]
+Average accuracy 0.662 - college_medicine
+MMLU--Evaluating subjects:  18%|█▊        | 10/57 [00:27<03:17,  4.20s/it]
+Getting Predictions:   0%|          | 0/82 [00:00<?, ?it/s][A
+Getting Predictions:  39%|███▉      | 32/82 [00:00<00:00, 94.62it/s][A
+Getting Predictions:  78%|███████▊  | 64/82 [00:00<00:00, 93.97it/s][A
+Getting Predictions: 100%|██████████| 82/82 [00:00<00:00, 91.82it/s][AGetting Predictions: 100%|██████████| 82/82 [00:00<00:00, 92.54it/s]
+Average accuracy 0.427 - college_physics
+MMLU--Evaluating subjects:  19%|█▉        | 11/57 [00:28<02:26,  3.19s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 54.25it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:01<00:00, 60.82it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:01<00:00, 72.17it/s][AGetting Predictions: 100%|██████████| 80/80 [00:01<00:00, 66.96it/s]
+Average accuracy 0.787 - computer_security
+MMLU--Evaluating subjects:  21%|██        | 12/57 [00:29<01:56,  2.59s/it]
+Getting Predictions:   0%|          | 0/188 [00:00<?, ?it/s][A
+Getting Predictions:  17%|█▋        | 32/188 [00:00<00:01, 129.68it/s][A
+Getting Predictions:  34%|███▍      | 64/188 [00:00<00:00, 127.82it/s][A
+Getting Predictions:  51%|█████     | 96/188 [00:00<00:00, 125.15it/s][A
+Getting Predictions:  68%|██████▊   | 128/188 [00:01<00:00, 122.88it/s][A
+Getting Predictions:  85%|████████▌ | 160/188 [00:01<00:00, 120.52it/s][A
+Getting Predictions: 100%|██████████| 188/188 [00:01<00:00, 125.72it/s][AGetting Predictions: 100%|██████████| 188/188 [00:01<00:00, 124.87it/s]
+Average accuracy 0.601 - conceptual_physics
+MMLU--Evaluating subjects:  23%|██▎       | 13/57 [00:30<01:40,  2.28s/it]
+Getting Predictions:   0%|          | 0/92 [00:00<?, ?it/s][A
+Getting Predictions:  35%|███▍      | 32/92 [00:00<00:00, 60.23it/s][A
+Getting Predictions:  70%|██████▉   | 64/92 [00:01<00:00, 59.13it/s][A
+Getting Predictions: 100%|██████████| 92/92 [00:01<00:00, 58.21it/s][AGetting Predictions: 100%|██████████| 92/92 [00:01<00:00, 58.57it/s]
+Average accuracy 0.457 - econometrics
+MMLU--Evaluating subjects:  25%|██▍       | 14/57 [00:32<01:29,  2.07s/it]
+Getting Predictions:   0%|          | 0/116 [00:00<?, ?it/s][A
+Getting Predictions:  28%|██▊       | 32/116 [00:00<00:00, 112.99it/s][A
+Getting Predictions:  55%|█████▌    | 64/116 [00:00<00:00, 125.60it/s][A
+Getting Predictions:  83%|████████▎ | 96/116 [00:00<00:00, 127.55it/s][A
+Getting Predictions: 100%|██████████| 116/116 [00:00<00:00, 125.87it/s][AGetting Predictions: 100%|██████████| 116/116 [00:00<00:00, 124.93it/s]
+Average accuracy 0.603 - electrical_engineering
+MMLU--Evaluating subjects:  26%|██▋       | 15/57 [00:33<01:12,  1.74s/it]
+Getting Predictions:   0%|          | 0/303 [00:00<?, ?it/s][A
+Getting Predictions:  11%|█         | 32/303 [00:00<00:02, 91.62it/s][A
+Getting Predictions:  21%|██        | 64/303 [00:00<00:02, 83.68it/s][A
+Getting Predictions:  32%|███▏      | 96/303 [00:01<00:02, 88.84it/s][A
+Getting Predictions:  42%|████▏     | 128/303 [00:01<00:02, 77.95it/s][A
+Getting Predictions:  53%|█████▎    | 160/303 [00:01<00:01, 80.24it/s][A
+Getting Predictions:  63%|██████▎   | 192/303 [00:02<00:01, 77.90it/s][A
+Getting Predictions:  74%|███████▍  | 224/303 [00:02<00:01, 78.10it/s][A
+Getting Predictions:  84%|████████▍ | 256/303 [00:03<00:00, 84.30it/s][A
+Getting Predictions:  95%|█████████▌| 288/303 [00:03<00:00, 84.83it/s][A
+Getting Predictions: 100%|██████████| 303/303 [00:03<00:00, 87.58it/s][AGetting Predictions: 100%|██████████| 303/303 [00:03<00:00, 83.52it/s]
+Average accuracy 0.459 - elementary_mathematics
+MMLU--Evaluating subjects:  28%|██▊       | 16/57 [00:37<01:35,  2.32s/it]
+Getting Predictions:   0%|          | 0/101 [00:00<?, ?it/s][A
+Getting Predictions:  32%|███▏      | 32/101 [00:00<00:01, 50.23it/s][A
+Getting Predictions:  63%|██████▎   | 64/101 [00:01<00:00, 45.75it/s][A
+Getting Predictions:  95%|█████████▌| 96/101 [00:02<00:00, 47.04it/s][AGetting Predictions: 100%|██████████| 101/101 [00:02<00:00, 47.79it/s]
+Average accuracy 0.485 - formal_logic
+MMLU--Evaluating subjects:  30%|██▉       | 17/57 [00:39<01:30,  2.27s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 96.91it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:00<00:00, 81.05it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:00<00:00, 88.41it/s][AGetting Predictions: 100%|██████████| 80/80 [00:00<00:00, 87.69it/s]
+Average accuracy 0.325 - global_facts
+MMLU--Evaluating subjects:  32%|███▏      | 18/57 [00:40<01:12,  1.87s/it]
+Getting Predictions:   0%|          | 0/248 [00:00<?, ?it/s][A
+Getting Predictions:  13%|█▎        | 32/248 [00:00<00:03, 70.72it/s][A
+Getting Predictions:  26%|██▌       | 64/248 [00:00<00:02, 69.03it/s][A
+Getting Predictions:  39%|███▊      | 96/248 [00:01<00:02, 64.90it/s][A
+Getting Predictions:  52%|█████▏    | 128/248 [00:02<00:01, 61.25it/s][A
+Getting Predictions:  65%|██████▍   | 160/248 [00:02<00:01, 61.45it/s][A
+Getting Predictions:  77%|███████▋  | 192/248 [00:02<00:00, 63.98it/s][A
+Getting Predictions:  90%|█████████ | 224/248 [00:03<00:00, 61.36it/s][A
+Getting Predictions: 100%|██████████| 248/248 [00:03<00:00, 67.80it/s][AGetting Predictions: 100%|██████████| 248/248 [00:03<00:00, 65.07it/s]
+Average accuracy 0.798 - high_school_biology
+MMLU--Evaluating subjects:  33%|███▎      | 19/57 [00:44<01:33,  2.47s/it]
+Getting Predictions:   0%|          | 0/163 [00:00<?, ?it/s][A
+Getting Predictions:  20%|█▉        | 32/163 [00:00<00:01, 69.10it/s][A
+Getting Predictions:  39%|███▉      | 64/163 [00:01<00:01, 58.74it/s][A
+Getting Predictions:  59%|█████▉    | 96/163 [00:01<00:01, 57.99it/s][A
+Getting Predictions:  79%|███████▊  | 128/163 [00:02<00:00, 58.29it/s][A
+Getting Predictions:  98%|█████████▊| 160/163 [00:02<00:00, 59.15it/s][AGetting Predictions: 100%|██████████| 163/163 [00:02<00:00, 59.37it/s]
+Average accuracy 0.528 - high_school_chemistry
+MMLU--Evaluating subjects:  35%|███▌      | 20/57 [00:46<01:34,  2.57s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:01, 47.10it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:01<00:00, 42.53it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:01<00:00, 48.92it/s][AGetting Predictions: 100%|██████████| 80/80 [00:01<00:00, 47.25it/s]
+Average accuracy 0.650 - high_school_computer_science
+MMLU--Evaluating subjects:  37%|███▋      | 21/57 [00:48<01:23,  2.31s/it]
+Getting Predictions:   0%|          | 0/132 [00:00<?, ?it/s][A
+Getting Predictions:  24%|██▍       | 32/132 [00:02<00:06, 15.96it/s][A
+Getting Predictions:  48%|████▊     | 64/132 [00:03<00:03, 17.70it/s][A
+Getting Predictions:  73%|███████▎  | 96/132 [00:05<00:02, 17.28it/s][A
+Getting Predictions:  97%|█████████▋| 128/132 [00:07<00:00, 16.90it/s][A
+Getting Predictions: 100%|██████████| 132/132 [00:07<00:00, 17.55it/s][AGetting Predictions: 100%|██████████| 132/132 [00:07<00:00, 17.28it/s]
+Average accuracy 0.750 - high_school_european_history
+MMLU--Evaluating subjects:  39%|███▊      | 22/57 [00:56<02:17,  3.94s/it]
+Getting Predictions:   0%|          | 0/159 [00:00<?, ?it/s][A
+Getting Predictions:  20%|██        | 32/159 [00:00<00:00, 129.87it/s][A
+Getting Predictions:  40%|████      | 64/159 [00:00<00:00, 129.51it/s][A
+Getting Predictions:  60%|██████    | 96/159 [00:00<00:00, 98.74it/s] [A
+Getting Predictions:  81%|████████  | 128/159 [00:01<00:00, 110.95it/s][A
+Getting Predictions: 100%|██████████| 159/159 [00:01<00:00, 114.18it/s][AGetting Predictions: 100%|██████████| 159/159 [00:01<00:00, 113.52it/s]
+Average accuracy 0.786 - high_school_geography
+MMLU--Evaluating subjects:  40%|████      | 23/57 [00:57<01:48,  3.19s/it]
+Getting Predictions:   0%|          | 0/155 [00:00<?, ?it/s][A
+Getting Predictions:  21%|██        | 32/155 [00:00<00:01, 85.98it/s][A
+Getting Predictions:  41%|████▏     | 64/155 [00:00<00:01, 81.47it/s][A
+Getting Predictions:  62%|██████▏   | 96/155 [00:01<00:00, 86.33it/s][A
+Getting Predictions:  83%|████████▎ | 128/155 [00:01<00:00, 93.59it/s][A
+Getting Predictions: 100%|██████████| 155/155 [00:01<00:00, 80.49it/s][AGetting Predictions: 100%|██████████| 155/155 [00:01<00:00, 83.51it/s]
+Average accuracy 0.871 - high_school_government_and_politics
+MMLU--Evaluating subjects:  42%|████▏     | 24/57 [00:59<01:32,  2.80s/it]
+Getting Predictions:   0%|          | 0/312 [00:00<?, ?it/s][A
+Getting Predictions:  10%|█         | 32/312 [00:00<00:03, 90.28it/s][A
+Getting Predictions:  21%|██        | 64/312 [00:00<00:02, 90.34it/s][A
+Getting Predictions:  31%|███       | 96/312 [00:01<00:02, 91.34it/s][A
+Getting Predictions:  41%|████      | 128/312 [00:01<00:02, 90.41it/s][A
+Getting Predictions:  51%|█████▏    | 160/312 [00:01<00:01, 88.91it/s][A
+Getting Predictions:  62%|██████▏   | 192/312 [00:02<00:01, 93.68it/s][A
+Getting Predictions:  72%|███████▏  | 224/312 [00:02<00:00, 92.17it/s][A
+Getting Predictions:  82%|████████▏ | 256/312 [00:02<00:00, 95.81it/s][A
+Getting Predictions:  92%|█████████▏| 288/312 [00:03<00:00, 95.74it/s][A
+Getting Predictions: 100%|██████████| 312/312 [00:03<00:00, 99.92it/s][AGetting Predictions: 100%|██████████| 312/312 [00:03<00:00, 94.59it/s]
+Average accuracy 0.619 - high_school_macroeconomics
+MMLU--Evaluating subjects:  44%|████▍     | 25/57 [01:02<01:35,  2.97s/it]
+Getting Predictions:   0%|          | 0/216 [00:00<?, ?it/s][A
+Getting Predictions:  15%|█▍        | 32/216 [00:00<00:02, 62.16it/s][A
+Getting Predictions:  30%|██▉       | 64/216 [00:00<00:02, 69.00it/s][A
+Getting Predictions:  44%|████▍     | 96/216 [00:01<00:01, 75.94it/s][A
+Getting Predictions:  59%|█████▉    | 128/216 [00:01<00:01, 67.97it/s][A
+Getting Predictions:  74%|███████▍  | 160/216 [00:02<00:00, 74.00it/s][A
+Getting Predictions:  89%|████████▉ | 192/216 [00:02<00:00, 77.19it/s][A
+Getting Predictions: 100%|██████████| 216/216 [00:02<00:00, 81.15it/s][AGetting Predictions: 100%|██████████| 216/216 [00:02<00:00, 75.55it/s]
+Average accuracy 0.389 - high_school_mathematics
+MMLU--Evaluating subjects:  46%|████▌     | 26/57 [01:05<01:31,  2.95s/it]
+Getting Predictions:   0%|          | 0/191 [00:00<?, ?it/s][A
+Getting Predictions:  17%|█▋        | 32/191 [00:00<00:02, 72.08it/s][A
+Getting Predictions:  34%|███▎      | 64/191 [00:00<00:01, 81.84it/s][A
+Getting Predictions:  50%|█████     | 96/191 [00:01<00:01, 82.97it/s][A
+Getting Predictions:  67%|██████▋   | 128/191 [00:01<00:00, 75.39it/s][A
+Getting Predictions:  84%|████████▍ | 160/191 [00:02<00:00, 69.16it/s][A
+Getting Predictions: 100%|██████████| 191/191 [00:02<00:00, 70.51it/s][AGetting Predictions: 100%|██████████| 191/191 [00:02<00:00, 73.06it/s]
+Average accuracy 0.733 - high_school_microeconomics
+MMLU--Evaluating subjects:  47%|████▋     | 27/57 [01:08<01:25,  2.86s/it]
+Getting Predictions:   0%|          | 0/121 [00:00<?, ?it/s][A
+Getting Predictions:  26%|██▋       | 32/121 [00:00<00:01, 58.55it/s][A
+Getting Predictions:  53%|█████▎    | 64/121 [00:01<00:01, 48.62it/s][A
+Getting Predictions:  79%|███████▉  | 96/121 [00:01<00:00, 47.96it/s][A
+Getting Predictions: 100%|██████████| 121/121 [00:02<00:00, 49.71it/s][AGetting Predictions: 100%|██████████| 121/121 [00:02<00:00, 49.82it/s]
+Average accuracy 0.430 - high_school_physics
+MMLU--Evaluating subjects:  49%|████▉     | 28/57 [01:10<01:19,  2.75s/it]
+Getting Predictions:   0%|          | 0/436 [00:00<?, ?it/s][A
+Getting Predictions:   7%|▋         | 32/436 [00:00<00:09, 41.18it/s][A
+Getting Predictions:  15%|█▍        | 64/436 [00:01<00:08, 44.38it/s][A
+Getting Predictions:  22%|██▏       | 96/436 [00:01<00:06, 53.97it/s][A
+Getting Predictions:  29%|██▉       | 128/436 [00:02<00:05, 60.72it/s][A
+Getting Predictions:  37%|███▋      | 160/436 [00:02<00:03, 69.37it/s][A
+Getting Predictions:  44%|████▍     | 192/436 [00:03<00:03, 72.12it/s][A
+Getting Predictions:  51%|█████▏    | 224/436 [00:03<00:03, 62.49it/s][A
+Getting Predictions:  59%|█████▊    | 256/436 [00:04<00:02, 68.64it/s][A
+Getting Predictions:  66%|██████▌   | 288/436 [00:04<00:02, 65.54it/s][A
+Getting Predictions:  73%|███████▎  | 320/436 [00:05<00:01, 61.78it/s][A
+Getting Predictions:  81%|████████  | 352/436 [00:05<00:01, 59.90it/s][A
+Getting Predictions:  88%|████████▊ | 384/436 [00:06<00:00, 67.41it/s][A
+Getting Predictions:  95%|█████████▌| 416/436 [00:06<00:00, 60.58it/s][A
+Getting Predictions: 100%|██████████| 436/436 [00:07<00:00, 63.91it/s][AGetting Predictions: 100%|██████████| 436/436 [00:07<00:00, 62.00it/s]
+Average accuracy 0.835 - high_school_psychology
+MMLU--Evaluating subjects:  51%|█████     | 29/57 [01:18<01:53,  4.06s/it]
+Getting Predictions:   0%|          | 0/173 [00:00<?, ?it/s][A
+Getting Predictions:  18%|█▊        | 32/173 [00:00<00:03, 45.13it/s][A
+Getting Predictions:  37%|███▋      | 64/173 [00:01<00:02, 45.92it/s][A
+Getting Predictions:  55%|█████▌    | 96/173 [00:02<00:01, 46.05it/s][A
+Getting Predictions:  74%|███████▍  | 128/173 [00:03<00:01, 37.32it/s][A
+Getting Predictions:  92%|█████████▏| 160/173 [00:03<00:00, 41.97it/s][A
+Getting Predictions: 100%|██████████| 173/173 [00:04<00:00, 44.35it/s][AGetting Predictions: 100%|██████████| 173/173 [00:04<00:00, 43.20it/s]
+Average accuracy 0.549 - high_school_statistics
+MMLU--Evaluating subjects:  53%|█████▎    | 30/57 [01:22<01:49,  4.06s/it]
+Getting Predictions:   0%|          | 0/164 [00:00<?, ?it/s][A
+Getting Predictions:  20%|█▉        | 32/164 [00:01<00:05, 24.30it/s][A
+Getting Predictions:  39%|███▉      | 64/164 [00:02<00:04, 21.55it/s][A
+Getting Predictions:  59%|█████▊    | 96/164 [00:04<00:03, 21.92it/s][A
+Getting Predictions:  78%|███████▊  | 128/164 [00:05<00:01, 22.17it/s][A
+Getting Predictions:  98%|█████████▊| 160/164 [00:07<00:00, 21.24it/s][A
+Getting Predictions: 100%|██████████| 164/164 [00:07<00:00, 21.55it/s][AGetting Predictions: 100%|██████████| 164/164 [00:07<00:00, 21.78it/s]
+Average accuracy 0.848 - high_school_us_history
+MMLU--Evaluating subjects:  54%|█████▍    | 31/57 [01:29<02:13,  5.13s/it]
+Getting Predictions:   0%|          | 0/190 [00:00<?, ?it/s][A
+Getting Predictions:  17%|█▋        | 32/190 [00:02<00:10, 15.30it/s][A
+Getting Predictions:  34%|███▎      | 64/190 [00:04<00:07, 15.77it/s][A
+Getting Predictions:  51%|█████     | 96/190 [00:06<00:06, 15.66it/s][A
+Getting Predictions:  67%|██████▋   | 128/190 [00:07<00:03, 16.45it/s][A
+Getting Predictions:  84%|████████▍ | 160/190 [00:09<00:01, 16.71it/s][A
+Getting Predictions: 100%|██████████| 190/190 [00:11<00:00, 16.81it/s][AGetting Predictions: 100%|██████████| 190/190 [00:11<00:00, 16.44it/s]
+Average accuracy 0.842 - high_school_world_history
+MMLU--Evaluating subjects:  56%|█████▌    | 32/57 [01:41<02:57,  7.10s/it]
+Getting Predictions:   0%|          | 0/179 [00:00<?, ?it/s][A
+Getting Predictions:  18%|█▊        | 32/179 [00:00<00:01, 113.20it/s][A
+Getting Predictions:  36%|███▌      | 64/179 [00:00<00:00, 122.77it/s][A
+Getting Predictions:  54%|█████▎    | 96/179 [00:00<00:00, 124.49it/s][A
+Getting Predictions:  72%|███████▏  | 128/179 [00:01<00:00, 124.96it/s][A
+Getting Predictions:  89%|████████▉ | 160/179 [00:01<00:00, 123.53it/s][A
+Getting Predictions: 100%|██████████| 179/179 [00:01<00:00, 125.02it/s][AGetting Predictions: 100%|██████████| 179/179 [00:01<00:00, 123.81it/s]
+Average accuracy 0.698 - human_aging
+MMLU--Evaluating subjects:  58%|█████▊    | 33/57 [01:42<02:09,  5.41s/it]
+Getting Predictions:   0%|          | 0/105 [00:00<?, ?it/s][A
+Getting Predictions:  30%|███       | 32/105 [00:00<00:00, 105.37it/s][A
+Getting Predictions:  61%|██████    | 64/105 [00:00<00:00, 98.62it/s] [A
+Getting Predictions:  91%|█████████▏| 96/105 [00:01<00:00, 71.30it/s][AGetting Predictions: 100%|██████████| 105/105 [00:01<00:00, 78.92it/s]
+Average accuracy 0.810 - human_sexuality
+MMLU--Evaluating subjects:  60%|█████▉    | 34/57 [01:44<01:36,  4.20s/it]
+Getting Predictions:   0%|          | 0/97 [00:00<?, ?it/s][A
+Getting Predictions:  33%|███▎      | 32/97 [00:00<00:00, 67.88it/s][A
+Getting Predictions:  66%|██████▌   | 64/97 [00:00<00:00, 71.63it/s][A
+Getting Predictions:  99%|█████████▉| 96/97 [00:01<00:00, 66.83it/s][AGetting Predictions: 100%|██████████| 97/97 [00:01<00:00, 66.68it/s]
+Average accuracy 0.835 - international_law
+MMLU--Evaluating subjects:  61%|██████▏   | 35/57 [01:45<01:14,  3.38s/it]
+Getting Predictions:   0%|          | 0/87 [00:00<?, ?it/s][A
+Getting Predictions:  37%|███▋      | 32/87 [00:00<00:00, 60.59it/s][A
+Getting Predictions:  74%|███████▎  | 64/87 [00:00<00:00, 69.72it/s][A
+Getting Predictions: 100%|██████████| 87/87 [00:01<00:00, 79.18it/s][AGetting Predictions: 100%|██████████| 87/87 [00:01<00:00, 74.74it/s]
+Average accuracy 0.736 - jurisprudence
+MMLU--Evaluating subjects:  63%|██████▎   | 36/57 [01:47<00:57,  2.73s/it]
+Getting Predictions:   0%|          | 0/131 [00:00<?, ?it/s][A
+Getting Predictions:  24%|██▍       | 32/131 [00:00<00:01, 76.11it/s][A
+Getting Predictions:  49%|████▉     | 64/131 [00:00<00:00, 76.66it/s][A
+Getting Predictions:  73%|███████▎  | 96/131 [00:01<00:00, 80.47it/s][A
+Getting Predictions:  98%|█████████▊| 128/131 [00:01<00:00, 73.03it/s][AGetting Predictions: 100%|██████████| 131/131 [00:01<00:00, 74.37it/s]
+Average accuracy 0.817 - logical_fallacies
+MMLU--Evaluating subjects:  65%|██████▍   | 37/57 [01:48<00:48,  2.45s/it]
+Getting Predictions:   0%|          | 0/90 [00:00<?, ?it/s][A
+Getting Predictions:  36%|███▌      | 32/90 [00:00<00:00, 71.77it/s][A
+Getting Predictions:  71%|███████   | 64/90 [00:00<00:00, 68.69it/s][A
+Getting Predictions: 100%|██████████| 90/90 [00:01<00:00, 58.03it/s][AGetting Predictions: 100%|██████████| 90/90 [00:01<00:00, 60.98it/s]
+Average accuracy 0.411 - machine_learning
+MMLU--Evaluating subjects:  67%|██████▋   | 38/57 [01:50<00:41,  2.16s/it]
+Getting Predictions:   0%|          | 0/83 [00:00<?, ?it/s][A
+Getting Predictions:  39%|███▊      | 32/83 [00:00<00:00, 129.17it/s][A
+Getting Predictions:  77%|███████▋  | 64/83 [00:00<00:00, 133.59it/s][A
+Getting Predictions: 100%|██████████| 83/83 [00:00<00:00, 141.18it/s][AGetting Predictions: 100%|██████████| 83/83 [00:00<00:00, 138.11it/s]
+Average accuracy 0.831 - management
+MMLU--Evaluating subjects:  68%|██████▊   | 39/57 [01:50<00:30,  1.70s/it]
+Getting Predictions:   0%|          | 0/188 [00:00<?, ?it/s][A
+Getting Predictions:  17%|█▋        | 32/188 [00:00<00:01, 97.19it/s][A
+Getting Predictions:  34%|███▍      | 64/188 [00:00<00:01, 98.25it/s][A
+Getting Predictions:  51%|█████     | 96/188 [00:00<00:00, 103.12it/s][A
+Getting Predictions:  68%|██████▊   | 128/188 [00:01<00:00, 103.92it/s][A
+Getting Predictions:  85%|████████▌ | 160/188 [00:01<00:00, 105.07it/s][A
+Getting Predictions: 100%|██████████| 188/188 [00:01<00:00, 106.77it/s][AGetting Predictions: 100%|██████████| 188/188 [00:01<00:00, 104.42it/s]
+Average accuracy 0.899 - marketing
+MMLU--Evaluating subjects:  70%|███████   | 40/57 [01:52<00:29,  1.74s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 112.60it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:00<00:00, 107.53it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:00<00:00, 114.02it/s][AGetting Predictions: 100%|██████████| 80/80 [00:00<00:00, 112.43it/s]
+Average accuracy 0.775 - medical_genetics
+MMLU--Evaluating subjects:  72%|███████▏  | 41/57 [01:53<00:23,  1.44s/it]
+Getting Predictions:   0%|          | 0/627 [00:00<?, ?it/s][A
+Getting Predictions:   5%|▌         | 32/627 [00:00<00:04, 119.94it/s][A
+Getting Predictions:  10%|█         | 64/627 [00:00<00:06, 89.76it/s] [A
+Getting Predictions:  15%|█▌        | 96/627 [00:01<00:07, 70.45it/s][A
+Getting Predictions:  20%|██        | 128/627 [00:01<00:06, 80.97it/s][A
+Getting Predictions:  26%|██▌       | 160/627 [00:02<00:06, 76.49it/s][A
+Getting Predictions:  31%|███       | 192/627 [00:02<00:05, 74.69it/s][A
+Getting Predictions:  36%|███▌      | 224/627 [00:03<00:05, 67.55it/s][A
+Getting Predictions:  41%|████      | 256/627 [00:03<00:04, 78.35it/s][A
+Getting Predictions:  46%|████▌     | 288/627 [00:03<00:03, 87.72it/s][A
+Getting Predictions:  51%|█████     | 320/627 [00:03<00:03, 90.04it/s][A
+Getting Predictions:  56%|█████▌    | 352/627 [00:04<00:02, 93.80it/s][A
+Getting Predictions:  61%|██████    | 384/627 [00:04<00:02, 96.50it/s][A
+Getting Predictions:  66%|██████▋   | 416/627 [00:04<00:02, 88.02it/s][A
+Getting Predictions:  71%|███████▏  | 448/627 [00:05<00:02, 75.07it/s][A
+Getting Predictions:  77%|███████▋  | 480/627 [00:06<00:02, 59.72it/s][A
+Getting Predictions:  82%|████████▏ | 512/627 [00:07<00:02, 54.53it/s][A
+Getting Predictions:  87%|████████▋ | 544/627 [00:07<00:01, 51.78it/s][A
+Getting Predictions:  92%|█████████▏| 576/627 [00:08<00:00, 60.46it/s][A
+Getting Predictions:  97%|█████████▋| 608/627 [00:08<00:00, 64.27it/s][A
+Getting Predictions: 100%|██████████| 627/627 [00:08<00:00, 69.17it/s][AGetting Predictions: 100%|██████████| 627/627 [00:08<00:00, 72.40it/s]
+Average accuracy 0.818 - miscellaneous
+MMLU--Evaluating subjects:  74%|███████▎  | 42/57 [02:02<00:54,  3.64s/it]
+Getting Predictions:   0%|          | 0/277 [00:00<?, ?it/s][A
+Getting Predictions:  12%|█▏        | 32/277 [00:00<00:03, 69.96it/s][A
+Getting Predictions:  23%|██▎       | 64/277 [00:00<00:02, 73.87it/s][A
+Getting Predictions:  35%|███▍      | 96/277 [00:01<00:02, 82.08it/s][A
+Getting Predictions:  46%|████▌     | 128/277 [00:01<00:01, 86.09it/s][A
+Getting Predictions:  58%|█████▊    | 160/277 [00:02<00:01, 80.02it/s][A
+Getting Predictions:  69%|██████▉   | 192/277 [00:02<00:00, 86.80it/s][A
+Getting Predictions:  81%|████████  | 224/277 [00:02<00:00, 80.24it/s][A
+Getting Predictions:  92%|█████████▏| 256/277 [00:03<00:00, 85.30it/s][A
+Getting Predictions: 100%|██████████| 277/277 [00:03<00:00, 85.99it/s][AGetting Predictions: 100%|██████████| 277/277 [00:03<00:00, 83.01it/s]
+Average accuracy 0.718 - moral_disputes
+MMLU--Evaluating subjects:  75%|███████▌  | 43/57 [02:05<00:49,  3.57s/it]
+Getting Predictions:   0%|          | 0/716 [00:00<?, ?it/s][A
+Getting Predictions:   4%|▍         | 32/716 [00:00<00:08, 76.26it/s][A
+Getting Predictions:   9%|▉         | 64/716 [00:00<00:07, 82.71it/s][A
+Getting Predictions:  13%|█▎        | 96/716 [00:01<00:07, 82.81it/s][A
+Getting Predictions:  18%|█▊        | 128/716 [00:01<00:07, 79.70it/s][A
+Getting Predictions:  22%|██▏       | 160/716 [00:02<00:07, 78.59it/s][A
+Getting Predictions:  27%|██▋       | 192/716 [00:02<00:06, 81.59it/s][A
+Getting Predictions:  31%|███▏      | 224/716 [00:02<00:05, 82.51it/s][A
+Getting Predictions:  36%|███▌      | 256/716 [00:03<00:05, 80.54it/s][A
+Getting Predictions:  40%|████      | 288/716 [00:03<00:05, 81.96it/s][A
+Getting Predictions:  45%|████▍     | 320/716 [00:03<00:04, 84.08it/s][A
+Getting Predictions:  49%|████▉     | 352/716 [00:04<00:04, 85.06it/s][A
+Getting Predictions:  54%|█████▎    | 384/716 [00:04<00:03, 84.89it/s][A
+Getting Predictions:  58%|█████▊    | 416/716 [00:05<00:03, 80.80it/s][A
+Getting Predictions:  63%|██████▎   | 448/716 [00:05<00:03, 82.46it/s][A
+Getting Predictions:  67%|██████▋   | 480/716 [00:05<00:02, 79.39it/s][A
+Getting Predictions:  72%|███████▏  | 512/716 [00:06<00:02, 81.47it/s][A
+Getting Predictions:  76%|███████▌  | 544/716 [00:06<00:02, 83.37it/s][A
+Getting Predictions:  80%|████████  | 576/716 [00:07<00:01, 81.70it/s][A
+Getting Predictions:  85%|████████▍ | 608/716 [00:07<00:01, 83.66it/s][A
+Getting Predictions:  89%|████████▉ | 640/716 [00:07<00:00, 83.98it/s][A
+Getting Predictions:  94%|█████████▍| 672/716 [00:08<00:00, 84.53it/s][A
+Getting Predictions:  98%|█████████▊| 704/716 [00:08<00:00, 85.60it/s][A
+Getting Predictions: 100%|██████████| 716/716 [00:08<00:00, 86.36it/s][AGetting Predictions: 100%|██████████| 716/716 [00:08<00:00, 82.82it/s]
+Average accuracy 0.330 - moral_scenarios
+MMLU--Evaluating subjects:  77%|███████▋  | 44/57 [02:14<01:06,  5.14s/it]
+Getting Predictions:   0%|          | 0/245 [00:00<?, ?it/s][A
+Getting Predictions:  13%|█▎        | 32/245 [00:00<00:02, 71.74it/s][A
+Getting Predictions:  26%|██▌       | 64/245 [00:00<00:02, 79.21it/s][A
+Getting Predictions:  39%|███▉      | 96/245 [00:01<00:01, 77.40it/s][A
+Getting Predictions:  52%|█████▏    | 128/245 [00:01<00:01, 73.72it/s][A
+Getting Predictions:  65%|██████▌   | 160/245 [00:02<00:01, 71.58it/s][A
+Getting Predictions:  78%|███████▊  | 192/245 [00:02<00:00, 76.02it/s][A
+Getting Predictions:  91%|█████████▏| 224/245 [00:02<00:00, 75.69it/s][A
+Getting Predictions: 100%|██████████| 245/245 [00:03<00:00, 77.51it/s][AGetting Predictions: 100%|██████████| 245/245 [00:03<00:00, 75.90it/s]
+Average accuracy 0.751 - nutrition
+MMLU--Evaluating subjects:  79%|███████▉  | 45/57 [02:17<00:55,  4.59s/it]
+Getting Predictions:   0%|          | 0/249 [00:00<?, ?it/s][A
+Getting Predictions:  13%|█▎        | 32/249 [00:00<00:03, 60.81it/s][A
+Getting Predictions:  26%|██▌       | 64/249 [00:01<00:03, 59.81it/s][A
+Getting Predictions:  39%|███▊      | 96/249 [00:01<00:02, 57.52it/s][A
+Getting Predictions:  51%|█████▏    | 128/249 [00:02<00:02, 53.40it/s][A
+Getting Predictions:  64%|██████▍   | 160/249 [00:02<00:01, 60.27it/s][A
+Getting Predictions:  77%|███████▋  | 192/249 [00:03<00:00, 61.89it/s][A
+Getting Predictions:  90%|████████▉ | 224/249 [00:03<00:00, 61.09it/s][A
+Getting Predictions: 100%|██████████| 249/249 [00:04<00:00, 60.64it/s][AGetting Predictions: 100%|██████████| 249/249 [00:04<00:00, 59.67it/s]
+Average accuracy 0.667 - philosophy
+MMLU--Evaluating subjects:  81%|████████  | 46/57 [02:21<00:49,  4.48s/it]
+Getting Predictions:   0%|          | 0/260 [00:00<?, ?it/s][A
+Getting Predictions:  12%|█▏        | 32/260 [00:00<00:02, 76.27it/s][A
+Getting Predictions:  25%|██▍       | 64/260 [00:00<00:02, 71.23it/s][A
+Getting Predictions:  37%|███▋      | 96/260 [00:01<00:02, 73.49it/s][A
+Getting Predictions:  49%|████▉     | 128/260 [00:01<00:01, 79.17it/s][A
+Getting Predictions:  62%|██████▏   | 160/260 [00:02<00:01, 73.67it/s][A
+Getting Predictions:  74%|███████▍  | 192/260 [00:02<00:00, 78.15it/s][A
+Getting Predictions:  86%|████████▌ | 224/260 [00:02<00:00, 83.98it/s][A
+Getting Predictions:  98%|█████████▊| 256/260 [00:03<00:00, 89.63it/s][AGetting Predictions: 100%|██████████| 260/260 [00:03<00:00, 81.42it/s]
+Average accuracy 0.746 - prehistory
+MMLU--Evaluating subjects:  82%|████████▏ | 47/57 [02:25<00:41,  4.11s/it]
+Getting Predictions:   0%|          | 0/226 [00:00<?, ?it/s][A
+Getting Predictions:  14%|█▍        | 32/226 [00:00<00:03, 50.54it/s][A
+Getting Predictions:  28%|██▊       | 64/226 [00:01<00:03, 52.97it/s][A
+Getting Predictions:  42%|████▏     | 96/226 [00:01<00:02, 56.10it/s][A
+Getting Predictions:  57%|█████▋    | 128/226 [00:02<00:01, 55.30it/s][A
+Getting Predictions:  71%|███████   | 160/226 [00:02<00:01, 57.10it/s][A
+Getting Predictions:  85%|████████▍ | 192/226 [00:03<00:00, 56.88it/s][A
+Getting Predictions:  99%|█████████▉| 224/226 [00:04<00:00, 55.59it/s][AGetting Predictions: 100%|██████████| 226/226 [00:04<00:00, 55.47it/s]
+Average accuracy 0.509 - professional_accounting
+MMLU--Evaluating subjects:  84%|████████▍ | 48/57 [02:29<00:37,  4.12s/it]
+Getting Predictions:   0%|          | 0/1228 [00:00<?, ?it/s][A
+Getting Predictions:   3%|▎         | 32/1228 [00:01<00:56, 21.27it/s][A
+Getting Predictions:   5%|▌         | 64/1228 [00:03<01:02, 18.65it/s][A
+Getting Predictions:   8%|▊         | 96/1228 [00:05<01:02, 18.01it/s][A
+Getting Predictions:  10%|█         | 128/1228 [00:06<00:56, 19.33it/s][A
+Getting Predictions:  13%|█▎        | 160/1228 [00:08<00:51, 20.64it/s][A
+Getting Predictions:  16%|█▌        | 192/1228 [00:10<00:58, 17.83it/s][A
+Getting Predictions:  18%|█▊        | 224/1228 [00:11<00:53, 18.61it/s][A
+Getting Predictions:  21%|██        | 256/1228 [00:13<00:52, 18.59it/s][A
+Getting Predictions:  23%|██▎       | 288/1228 [00:15<00:50, 18.75it/s][A
+Getting Predictions:  26%|██▌       | 320/1228 [00:16<00:43, 20.69it/s][A
+Getting Predictions:  29%|██▊       | 352/1228 [00:17<00:39, 22.27it/s][A
+Getting Predictions:  31%|███▏      | 384/1228 [00:19<00:39, 21.47it/s][A
+Getting Predictions:  34%|███▍      | 416/1228 [00:20<00:35, 22.61it/s][A
+Getting Predictions:  36%|███▋      | 448/1228 [00:21<00:33, 23.02it/s][A
+Getting Predictions:  39%|███▉      | 480/1228 [00:23<00:31, 24.04it/s][A
+Getting Predictions:  42%|████▏     | 512/1228 [00:24<00:31, 22.91it/s][A
+Getting Predictions:  44%|████▍     | 544/1228 [00:26<00:30, 22.73it/s][A
+Getting Predictions:  47%|████▋     | 576/1228 [00:27<00:27, 23.30it/s][A
+Getting Predictions:  50%|████▉     | 608/1228 [00:28<00:27, 22.91it/s][A
+Getting Predictions:  52%|█████▏    | 640/1228 [00:30<00:26, 22.04it/s][A
+Getting Predictions:  55%|█████▍    | 672/1228 [00:31<00:25, 22.17it/s][A
+Getting Predictions:  57%|█████▋    | 704/1228 [00:33<00:25, 20.79it/s][A
+Getting Predictions:  60%|█████▉    | 736/1228 [00:34<00:23, 21.33it/s][A
+Getting Predictions:  63%|██████▎   | 768/1228 [00:37<00:24, 19.12it/s][A
+Getting Predictions:  65%|██████▌   | 800/1228 [00:38<00:20, 21.25it/s][A
+Getting Predictions:  68%|██████▊   | 832/1228 [00:40<00:20, 19.58it/s][A
+Getting Predictions:  70%|███████   | 864/1228 [00:41<00:18, 19.51it/s][A
+Getting Predictions:  73%|███████▎  | 896/1228 [00:43<00:16, 20.00it/s][A
+Getting Predictions:  76%|███████▌  | 928/1228 [00:44<00:15, 19.90it/s][A
+Getting Predictions:  78%|███████▊  | 960/1228 [00:45<00:12, 22.31it/s][A
+Getting Predictions:  81%|████████  | 992/1228 [00:47<00:11, 20.38it/s][A
+Getting Predictions:  83%|████████▎ | 1024/1228 [00:49<00:09, 21.52it/s][A
+Getting Predictions:  86%|████████▌ | 1056/1228 [00:50<00:08, 21.25it/s][A
+Getting Predictions:  89%|████████▊ | 1088/1228 [00:52<00:06, 20.56it/s][A
+Getting Predictions:  91%|█████████ | 1120/1228 [00:53<00:05, 21.52it/s][A
+Getting Predictions:  94%|█████████▍| 1152/1228 [00:55<00:03, 20.96it/s][A
+Getting Predictions:  96%|█████████▋| 1184/1228 [00:56<00:02, 21.82it/s][A
+Getting Predictions:  99%|█████████▉| 1216/1228 [00:58<00:00, 18.82it/s][A
+Getting Predictions: 100%|██████████| 1228/1228 [00:59<00:00, 19.51it/s][AGetting Predictions: 100%|██████████| 1228/1228 [00:59<00:00, 20.71it/s]
+Average accuracy 0.472 - professional_law
+MMLU--Evaluating subjects:  86%|████████▌ | 49/57 [03:29<02:46, 20.84s/it]
+Getting Predictions:   0%|          | 0/218 [00:00<?, ?it/s][A
+Getting Predictions:  15%|█▍        | 32/218 [00:01<00:07, 26.17it/s][A
+Getting Predictions:  29%|██▉       | 64/218 [00:02<00:05, 28.13it/s][A
+Getting Predictions:  44%|████▍     | 96/218 [00:03<00:03, 31.40it/s][A
+Getting Predictions:  59%|█████▊    | 128/218 [00:04<00:02, 30.64it/s][A
+Getting Predictions:  73%|███████▎  | 160/218 [00:05<00:01, 29.63it/s][A
+Getting Predictions:  88%|████████▊ | 192/218 [00:06<00:00, 30.36it/s][A
+Getting Predictions: 100%|██████████| 218/218 [00:07<00:00, 30.91it/s][AGetting Predictions: 100%|██████████| 218/218 [00:07<00:00, 30.23it/s]
+Average accuracy 0.706 - professional_medicine
+MMLU--Evaluating subjects:  88%|████████▊ | 50/57 [03:36<01:57, 16.78s/it]
+Getting Predictions:   0%|          | 0/490 [00:00<?, ?it/s][A
+Getting Predictions:   7%|▋         | 32/490 [00:00<00:07, 59.22it/s][A
+Getting Predictions:  13%|█▎        | 64/490 [00:01<00:07, 59.02it/s][A
+Getting Predictions:  20%|█▉        | 96/490 [00:01<00:06, 65.34it/s][A
+Getting Predictions:  26%|██▌       | 128/490 [00:02<00:05, 61.23it/s][A
+Getting Predictions:  33%|███▎      | 160/490 [00:02<00:05, 63.42it/s][A
+Getting Predictions:  39%|███▉      | 192/490 [00:03<00:04, 64.40it/s][A
+Getting Predictions:  46%|████▌     | 224/490 [00:03<00:04, 63.52it/s][A
+Getting Predictions:  52%|█████▏    | 256/490 [00:04<00:03, 61.01it/s][A
+Getting Predictions:  59%|█████▉    | 288/490 [00:04<00:03, 53.94it/s][A
+Getting Predictions:  65%|██████▌   | 320/490 [00:05<00:02, 60.78it/s][A
+Getting Predictions:  72%|███████▏  | 352/490 [00:06<00:02, 53.17it/s][A
+Getting Predictions:  78%|███████▊  | 384/490 [00:06<00:01, 56.38it/s][A
+Getting Predictions:  85%|████████▍ | 416/490 [00:07<00:01, 57.50it/s][A
+Getting Predictions:  91%|█████████▏| 448/490 [00:07<00:00, 61.45it/s][A
+Getting Predictions:  98%|█████████▊| 480/490 [00:07<00:00, 65.57it/s][A
+Getting Predictions: 100%|██████████| 490/490 [00:08<00:00, 66.82it/s][AGetting Predictions: 100%|██████████| 490/490 [00:08<00:00, 61.10it/s]
+Average accuracy 0.702 - professional_psychology
+MMLU--Evaluating subjects:  89%|████████▉ | 51/57 [03:44<01:25, 14.19s/it]
+Getting Predictions:   0%|          | 0/88 [00:00<?, ?it/s][A
+Getting Predictions:  36%|███▋      | 32/88 [00:00<00:01, 54.63it/s][A
+Getting Predictions:  73%|███████▎  | 64/88 [00:00<00:00, 66.49it/s][A
+Getting Predictions: 100%|██████████| 88/88 [00:01<00:00, 73.62it/s][AGetting Predictions: 100%|██████████| 88/88 [00:01<00:00, 69.59it/s]
+Average accuracy 0.693 - public_relations
+MMLU--Evaluating subjects:  91%|█████████ | 52/57 [03:45<00:51, 10.32s/it]
+Getting Predictions:   0%|          | 0/196 [00:00<?, ?it/s][A
+Getting Predictions:  16%|█▋        | 32/196 [00:01<00:05, 31.75it/s][A
+Getting Predictions:  33%|███▎      | 64/196 [00:01<00:03, 33.51it/s][A
+Getting Predictions:  49%|████▉     | 96/196 [00:02<00:02, 34.11it/s][A
+Getting Predictions:  65%|██████▌   | 128/196 [00:03<00:01, 34.69it/s][A
+Getting Predictions:  82%|████████▏ | 160/196 [00:04<00:01, 33.96it/s][A
+Getting Predictions:  98%|█████████▊| 192/196 [00:05<00:00, 35.63it/s][A
+Getting Predictions: 100%|██████████| 196/196 [00:05<00:00, 35.66it/s][AGetting Predictions: 100%|██████████| 196/196 [00:05<00:00, 34.74it/s]
+Average accuracy 0.740 - security_studies
+MMLU--Evaluating subjects:  93%|█████████▎| 53/57 [03:51<00:35,  8.94s/it]
+Getting Predictions:   0%|          | 0/161 [00:00<?, ?it/s][A
+Getting Predictions:  20%|█▉        | 32/161 [00:00<00:01, 95.58it/s][A
+Getting Predictions:  40%|███▉      | 64/161 [00:00<00:01, 82.03it/s][A
+Getting Predictions:  60%|█████▉    | 96/161 [00:01<00:00, 87.67it/s][A
+Getting Predictions:  80%|███████▉  | 128/161 [00:01<00:00, 88.39it/s][A
+Getting Predictions:  99%|█████████▉| 160/161 [00:01<00:00, 88.54it/s][AGetting Predictions: 100%|██████████| 161/161 [00:01<00:00, 87.12it/s]
+Average accuracy 0.876 - sociology
+MMLU--Evaluating subjects:  95%|█████████▍| 54/57 [03:53<00:20,  6.82s/it]
+Getting Predictions:   0%|          | 0/80 [00:00<?, ?it/s][A
+Getting Predictions:  40%|████      | 32/80 [00:00<00:00, 119.29it/s][A
+Getting Predictions:  80%|████████  | 64/80 [00:00<00:00, 104.20it/s][A
+Getting Predictions: 100%|██████████| 80/80 [00:00<00:00, 104.43it/s][AGetting Predictions: 100%|██████████| 80/80 [00:00<00:00, 105.94it/s]
+Average accuracy 0.875 - us_foreign_policy
+MMLU--Evaluating subjects:  96%|█████████▋| 55/57 [03:54<00:10,  5.01s/it]
+Getting Predictions:   0%|          | 0/133 [00:00<?, ?it/s][A
+Getting Predictions:  24%|██▍       | 32/133 [00:00<00:00, 126.34it/s][A
+Getting Predictions:  48%|████▊     | 64/133 [00:00<00:00, 85.52it/s] [A
+Getting Predictions:  72%|███████▏  | 96/133 [00:00<00:00, 101.37it/s][A
+Getting Predictions:  96%|█████████▌| 128/133 [00:01<00:00, 53.76it/s][AGetting Predictions: 100%|██████████| 133/133 [00:02<00:00, 65.28it/s]
+Average accuracy 0.519 - virology
+MMLU--Evaluating subjects:  98%|█████████▊| 56/57 [03:56<00:04,  4.13s/it]
+Getting Predictions:   0%|          | 0/137 [00:00<?, ?it/s][A
+Getting Predictions:  23%|██▎       | 32/137 [00:00<00:00, 156.20it/s][A
+Getting Predictions:  47%|████▋     | 64/137 [00:00<00:00, 139.37it/s][A
+Getting Predictions:  70%|███████   | 96/137 [00:00<00:00, 139.53it/s][A
+Getting Predictions:  93%|█████████▎| 128/137 [00:00<00:00, 147.17it/s][AGetting Predictions: 100%|██████████| 137/137 [00:00<00:00, 145.92it/s]
+Average accuracy 0.825 - world_religions
+MMLU--Evaluating subjects: 100%|██████████| 57/57 [03:57<00:00,  3.18s/it]MMLU--Evaluating subjects: 100%|██████████| 57/57 [03:57<00:00,  4.16s/it]
+Average accuracy 0.439 - math
+Average accuracy 0.699 - health
+Average accuracy 0.565 - physics
+Average accuracy 0.815 - business
+Average accuracy 0.780 - biology
+Average accuracy 0.514 - chemistry
+Average accuracy 0.585 - computer science
+Average accuracy 0.630 - economics
+Average accuracy 0.603 - engineering
+Average accuracy 0.540 - philosophy
+Average accuracy 0.701 - other
+Average accuracy 0.794 - history
+Average accuracy 0.786 - geography
+Average accuracy 0.792 - politics
+Average accuracy 0.765 - psychology
+Average accuracy 0.850 - culture
+Average accuracy 0.513 - law
+Average accuracy 0.553 - STEM
+Average accuracy 0.580 - humanities
+Average accuracy 0.748 - social sciences
+Average accuracy 0.716 - other (business, health, misc.)
+Average accuracy: 0.642

@@ -40,3 +40,7 @@ The values in Table 8 are computed from the `consistency_precision_result/` fold
 ### Table 9
 
 During the rebuttal, we reran all Table 9 experiments from scratch (`min score ≥ 6`). The reported numbers are averaged across the four label domains. We did not previously include the per-label-domain breakdown in the paper; we now provide the complete per-domain results in `experiments.xlsx` (sheet: `Table 9 (expand)`).
+
+### Evaluation Size
+
+In the original paper, we used `open-instruct` (via `model_finetune/run_pipeline.sh`) to evaluate model performance on the benchmarks. Following `open-instruct`'s default evaluation script, several benchmarks were evaluated on randomly sampled subsets rather than the full splits (`--max_num_examples 200` on GSM8K, `--max_num_examples_per_task 40` on BBH, and `--max_num_examples_per_lang 100` on TyDiQA). Although these settings were specified in our repository scripts, we did not describe them explicitly in the paper; we apologize for this lack of clarity. In the corrected Table 2 above, all benchmarks are evaluated on their full post-split evaluation sets without subsampling.
